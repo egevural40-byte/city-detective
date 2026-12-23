@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fifty_fifty",
+    "label": "50/50 Eliminate",
+    "shortLabel": "50/50",
+    "description": "Crosses out 2 false leads from the suspect list.",
+    "charmCost": 15,
+    "adEligible": true
+  },
+  {
+    "id": "detective_clue",
+    "label": "Detective Clue",
+    "shortLabel": "Clue",
+    "description": "Reveals a field-agent cultural or geographic intel note.",
+    "charmCost": 20,
+    "adEligible": true
+  },
+  {
+    "id": "second_chance",
+    "label": "Second Chance",
+    "shortLabel": "Shield",
+    "description": "Protects 1 Heart if your next guess misses the mark.",
+    "charmCost": 30,
+    "adEligible": true
+  }
+]

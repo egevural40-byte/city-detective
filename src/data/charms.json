@@ -1,0 +1,107 @@
+[
+  {
+    "id": "magnifying_glass",
+    "name": "Magnifying Glass",
+    "rarity": "common",
+    "modelPath": "/assets/charms/magnifying_glass.glb",
+    "description": "Every rookie sleuth's first field tool. Scratched from reading tiny passport micro-print.",
+    "unlockHint": "Issued free on your first case file.",
+    "unlockRule": { "type": "starter" },
+    "accentColor": "#2DD4BF"
+  },
+  {
+    "id": "brass_compass",
+    "name": "Brass Compass",
+    "rarity": "common",
+    "modelPath": "/assets/charms/brass_compass.glb",
+    "description": "A heavy pocket dial tuned to magnetic north and stubborn border lines.",
+    "unlockHint": "Complete 1 Case dossier.",
+    "unlockRule": { "type": "cases", "target": 1 },
+    "accentColor": "#F5B942"
+  },
+  {
+    "id": "airplane_ticket",
+    "name": "Airplane Ticket",
+    "rarity": "common",
+    "modelPath": "/assets/charms/airplane_ticket.glb",
+    "description": "A tattered red-eye boarding stub stamped across two hemispheres.",
+    "unlockHint": "Collect 3 Passport Stamps.",
+    "unlockRule": { "type": "stamps", "target": 3 },
+    "accentColor": "#6EE7DA"
+  },
+  {
+    "id": "tokyo_torii",
+    "name": "Tokyo Torii Gate",
+    "rarity": "rare",
+    "modelPath": "/assets/charms/tokyo_torii.glb",
+    "description": "Lacquered vermilion gate marking the threshold between ordinary travel and stealth mastery.",
+    "unlockHint": "Stamp Japan in your passport.",
+    "unlockRule": { "type": "country", "target": "JP" },
+    "accentColor": "#FF5D5D",
+    "countryCode": "JP"
+  },
+  {
+    "id": "paris_croissant_tower",
+    "name": "Paris Croissant & Tower",
+    "rarity": "rare",
+    "modelPath": "/assets/charms/paris_croissant_tower.glb",
+    "description": "Gilded iron lattice paired with a suspiciously buttery breakfast alibi.",
+    "unlockHint": "Stamp France in your passport.",
+    "unlockRule": { "type": "country", "target": "FR" },
+    "accentColor": "#F5B942",
+    "countryCode": "FR"
+  },
+  {
+    "id": "london_phone_booth",
+    "name": "London Phone Booth",
+    "rarity": "rare",
+    "modelPath": "/assets/charms/london_phone_booth.glb",
+    "description": "Glossy crimson box reserved for encrypted midnight dispatches in the rain.",
+    "unlockHint": "Stamp United Kingdom in your passport.",
+    "unlockRule": { "type": "country", "target": "GB" },
+    "accentColor": "#FF5D5D",
+    "countryCode": "GB"
+  },
+  {
+    "id": "istanbul_galata",
+    "name": "Istanbul Galata Emblem",
+    "rarity": "rare",
+    "modelPath": "/assets/charms/istanbul_galata.glb",
+    "description": "A watchtower charm bridging two continents with sweeping Bosphorus sightlines.",
+    "unlockHint": "Stamp Turkey in your passport.",
+    "unlockRule": { "type": "country", "target": "TR" },
+    "accentColor": "#2DD4BF",
+    "countryCode": "TR"
+  },
+  {
+    "id": "holo_passport_seal",
+    "name": "Holo Passport Seal",
+    "rarity": "epic",
+    "modelPath": "/assets/charms/holo_passport_seal.glb",
+    "description": "An iridescent wax-and-titanium diplomatic seal granted only to veteran globetrotters.",
+    "unlockHint": "Collect 8 Passport Stamps or clear Field Agent.",
+    "unlockRule": { "type": "stamps", "target": 8 },
+    "accentColor": "#A78BFA"
+  },
+  {
+    "id": "stealth_agent_badge",
+    "name": "Stealth Agent Badge",
+    "rarity": "epic",
+    "modelPath": "/assets/charms/stealth_agent_badge.glb",
+    "description": "Matte obsidian crest awarded for cracking cryptic street-rule cases under pressure.",
+    "unlockHint": "Clear a Master Detective case or reach a 5-day streak.",
+    "unlockRule": { "type": "tier_clear", "target": "master_detective" },
+    "accentColor": "#38BDF8"
+  },
+  {
+    "id": "golden_spinning_globe",
+    "name": "Golden Spinning Globe",
+    "rarity": "legendary",
+    "modelPath": "/assets/charms/golden_spinning_globe.glb",
+    "description": "The Agency's supreme armillary trophy forged in 24k gold over sapphire enamel.",
+    "unlockHint": "VIP Pass exclusive or unlock for 120 Gold Charms.",
+    "unlockRule": { "type": "gold_shop", "target": 120 },
+    "accentColor": "#F5B942",
+    "goldPrice": 120
+  }
+]

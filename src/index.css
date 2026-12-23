@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0e172a;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Nunito', system-ui, sans-serif;
+    background-image:
+      radial-gradient(ellipse 85% 50% at 50% -12%, rgba(6, 182, 212, 0.16), transparent 62%),
+      radial-gradient(ellipse 55% 40% at 92% 8%, rgba(245, 158, 11, 0.1), transparent 58%),
+      radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1.2px);
+    background-size: auto, auto, 22px 22px;
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .bg-atlas-grid {
+    background-image:
+      radial-gradient(rgba(103, 232, 249, 0.08) 1px, transparent 1.2px);
+    background-size: 24px 24px;
+  }
+
+  /* Primary tactile surface language: chunky 2px border + 4px 3D bottom lip */
+  .tactile-card {
+    background: linear-gradient(180deg, #1c2c4d 0%, #16223b 100%);
+    border: 2px solid #2a3f66;
+    border-bottom-width: 4px;
+    border-bottom-color: #0b1324;
+    box-shadow: 0 8px 20px rgba(3, 7, 18, 0.35);
+  }
+
+  .tactile-card-gold {
+    background: linear-gradient(180deg, #2c3247 0%, #1c2842 100%);
+    border: 2px solid #b45309;
+    border-bottom-width: 4px;
+    border-bottom-color: #6b3209;
+    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.14);
+  }
+
+  .tactile-pill {
+    background: #16223b;
+    border: 2px solid #2a3f66;
+    border-bottom-width: 4px;
+    border-bottom-color: #0b1324;
+  }
+
+  /* Upgraded chunky aliases so unrefactored Wave 2 screens stay cohesive */
+  .glass-card {
+    background: linear-gradient(180deg, #1c2c4d 0%, #16223b 100%);
+    border: 2px solid #2a3f66;
+    border-bottom-width: 4px;
+    border-bottom-color: #0b1324;
+    box-shadow: 0 8px 20px rgba(3, 7, 18, 0.35);
+  }
+
+  .glass-card-gold {
+    background: linear-gradient(180deg, #2c3247 0%, #1c2842 100%);
+    border: 2px solid #b45309;
+    border-bottom-width: 4px;
+    border-bottom-color: #6b3209;
+    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.14);
+  }
+
+  .stamp-ink {
+    mix-blend-mode: screen;
+    filter: contrast(1.1) saturate(1.15);
+  }
+
+  .foil-holo {
+    background: linear-gradient(
+      125deg,
+      rgba(255, 255, 255, 0.04) 0%,
+      rgba(6, 182, 212, 0.18) 28%,
+      rgba(245, 158, 11, 0.2) 50%,
+      rgba(167, 139, 250, 0.18) 72%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+  }
+
+  .ticket-edge {
+    mask-image: radial-gradient(circle 6px at 0 50%, transparent 98%, black 100%),
+      radial-gradient(circle 6px at 100% 50%, transparent 98%, black 100%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 10px);
+}

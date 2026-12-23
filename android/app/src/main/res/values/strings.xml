@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">City Detective</string>
+    <string name="title_activity_main">City Detective</string>
+    <string name="package_name">com.citydetective.app</string>
+    <string name="custom_url_scheme">com.citydetective.app</string>
+</resources>

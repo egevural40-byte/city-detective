@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tourist",
+    "title": "Tourist",
+    "minXp": 0,
+    "badgeCode": "CLR-01",
+    "accentColor": "#2DD4BF",
+    "perk": "Starter passport clearance"
+  },
+  {
+    "id": "backpacker",
+    "title": "Backpacker",
+    "minXp": 180,
+    "badgeCode": "CLR-02",
+    "accentColor": "#6EE7DA",
+    "perk": "+10% bonus XP on Traveler cases"
+  },
+  {
+    "id": "city_scout",
+    "title": "City Scout",
+    "minXp": 460,
+    "badgeCode": "CLR-03",
+    "accentColor": "#38BDF8",
+    "perk": "Unlocks Recon stamp glow"
+  },
+  {
+    "id": "field_agent",
+    "title": "Field Agent",
+    "minXp": 900,
+    "badgeCode": "CLR-04",
+    "accentColor": "#F5B942",
+    "perk": "High-value Visa decryption dossiers"
+  },
+  {
+    "id": "global_sleuth",
+    "title": "Global Sleuth",
+    "minXp": 1500,
+    "badgeCode": "CLR-05",
+    "accentColor": "#A78BFA",
+    "perk": "Priority Gold Charm drop boost"
+  },
+  {
+    "id": "master_detective",
+    "title": "Master Detective",
+    "minXp": 2300,
+    "badgeCode": "CLR-06",
+    "accentColor": "#FFD479",
+    "perk": "Apex Agency clearance"
+  }
+]

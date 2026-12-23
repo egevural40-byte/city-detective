@@ -1,0 +1,62 @@
+{
+  "idle": [
+    "Fresh passport, sharp monocle. Pick a case node and let's explore!",
+    "Every great detective starts with one stamp. Your journey awaits.",
+    "HQ is quiet today... suspiciously quiet. Take a look at the map."
+  ],
+  "happy": [
+    "Hot trail, agent! That streak is practically glowing.",
+    "Monocle polished, stamps inked. Let's crack another border!",
+    "HQ just bumped your clearance vibe. Keep rolling!",
+    "Sharp instincts today—most tourists wouldn't survive question two."
+  ],
+  "angry": [
+    "WHOA! Your streak is on the ledge! Solve a case NOW!",
+    "Feather-ruffling silence detected! Save the streak before midnight!",
+    "My coffee went cold waiting for your next stamp. Move, agent!",
+    "A broken streak hurts my owl soul. Grab a Streak Freeze or play!"
+  ],
+  "hyped": [
+    "Hot trail, agent! That streak is practically glowing.",
+    "Monocle polished, stamps inked. Let's crack another border!",
+    "HQ just bumped your clearance vibe. Keep rolling!",
+    "Sharp instincts today—most tourists wouldn't survive question two."
+  ],
+  "suspicious": [
+    "No case cracked yet today... Don't make me tap my talons.",
+    "Your passport ink is drying out. One quick dossier?",
+    "I'm watching that streak clock closely, agent.",
+    "Quiet shift so far. Something fishy on the map—check it."
+  ],
+  "furious": [
+    "WHOA! Your streak is on the ledge! Solve a case NOW!",
+    "Feather-ruffling silence detected! Save the streak before midnight!",
+    "My coffee went cold waiting for your next stamp. Move, agent!",
+    "A broken streak hurts my owl soul. Grab a Streak Freeze or play!"
+  ],
+  "secondChanceSaved": [
+    "Phew! Shield absorbed that blunder. Don't push your luck!",
+    "Hmph—I burned your Second Chance shield. Focus up!",
+    "Heart saved! Read the clue twice next time, rookie."
+  ],
+  "correct": [
+    "Clean deduction! Stamp locked.",
+    "Right on target—barely broke a sweat.",
+    "Textbook fieldwork, detective!",
+    "Suspiciously accurate. I like it."
+  ],
+  "wrong": [
+    "Oof! That's a classic tourist trap.",
+    "Not quite—check the intel brief below.",
+    "Wrong border, agent. Remember that trap!"
+  ],
+  "stampSlam": [
+    "New ink in the book! Fresh border cleared.",
+    "THUMP! That stamp sounds like victory.",
+    "Official entry granted. Add it to the vault!"
+  ],
+  "outOfHearts": [
+    "Boarding passes depleted! Refill, wait, or watch a quick brief.",
+    "All 5 Heart tickets punched. Regroup and jump right back in."
+  ]
+}
