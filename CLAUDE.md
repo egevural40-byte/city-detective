@@ -3,7 +3,7 @@
 Offline-first, mobile-first geography, culture-trap & passport-detective game (8 languages, Google Play target, zero paid backend).
 
 ## Stack
-- React 18 + TypeScript + Vite 6 + Tailwind CSS 3 + Capacitor 6 (Android APK & native widgets)
+- React 18 + TypeScript + Vite 6 + Tailwind CSS 3 + Capacitor (Android APK & native widgets)
 - Framer Motion (tactile spring juice), `lucide-react` (utility icons), `canvas-confetti` (combos, victory & chest bursts)
 - `d3-geo` + `topojson-client` + `world-atlas` (offline SVG world map & silhouettes)
 - `three` + `@react-three/fiber` v8 + `@react-three/drei` v9 (lazy-loaded **only** inside Charm 3D Inspector)

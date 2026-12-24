@@ -12,7 +12,7 @@ import android.widget.RemoteViews;
 public class CityDetectiveWidgetProvider extends AppWidgetProvider {
 
     @Override
-    public void onUpdate(Context context, Intent intent, int[] appWidgetIds) {
+    public void onUpdate(Context context, AppWidgetManager appWidgetManager, int[] appWidgetIds) {
         updateAllWidgets(context);
     }
 

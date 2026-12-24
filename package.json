@@ -12,7 +12,7 @@
   "dependencies": {
     "@capacitor/android": "^9.2.1",
     "@capacitor/core": "^9.2.1",
-    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/local-notifications": "7.0.7",
     "@react-three/drei": "^9.117.3",
     "@react-three/fiber": "^8.17.10",
     "canvas-confetti": "^1.9.4",
