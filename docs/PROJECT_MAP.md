@@ -8,6 +8,7 @@ Quick one-line index so future sessions jump straight to the exact file without 
 | Claude Permissions | `.claude/settings.json` | Workspace auto-approval configuration |
 | Ignore Rules | `.claudeignore` | Keeps node_modules, builds, binaries, lockfiles out of context |
 | 3D Charm Prompts | `docs/CHARM_3D_PROMPTS.md` | Ready-to-paste Tripo/Meshy/Hunyuan3D prompts & filenames |
+| Studio Art Assets | `public/assets/art/` | High-res 3D WebP mascot & charm renders |
 | 3D Drop Folder | `public/assets/charms/` | Drop optional `.glb` charm models here |
 | Manifest | `public/assets/charms/manifest.json` | Index of usable `.glb` assets |
 | Entry / Fonts | `index.html` | App metadata, mobile viewport, Google Fonts |
@@ -34,8 +35,7 @@ Quick one-line index so future sessions jump straight to the exact file without 
 | World Map Utils | `src/utils/worldMapData.ts` | Memoized `world-atlas` TopoJSON parser & silhouettes |
 | Mascot SVG | `src/components/ui/MascotSvg.tsx` | Flat-vector Agent Hoot owl with 4 animated moods |
 | Tactile Button | `src/components/ui/TactileButton.tsx` | Chunky 3D pressable button (6 variants, spring physics) |
-| Flag Icons | `src/components/ui/FlagIcon.tsx` | Crisp inline SVG flags (zero emoji breakage) |
-| Flag Data | `src/components/ui/flagData.tsx` | Inline SVG flag geometry data |
+| Flag Icons | `src/components/ui/FlagIcon.tsx` | Vector flags utilizing `country-flag-icons` |
 | Charm Artwork | `src/components/ui/CharmArtwork.tsx` | Multi-layer SVG artwork for all 10 charms |
 | Top HUD | `src/components/layout/TopHud.tsx` | Hearts + timer, Charms, Gold, Streak, Audio toggle |
 | Bottom Nav | `src/components/layout/BottomNav.tsx` | Thumb-friendly Play / Map / Passport / Shop tabs |

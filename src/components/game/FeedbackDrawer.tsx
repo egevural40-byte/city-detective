@@ -27,10 +27,10 @@ export const FeedbackDrawer: React.FC<FeedbackDrawerProps> = ({
         animate={{ y: 0 }}
         exit={{ y: '100%' }}
         transition={{ type: 'spring', stiffness: 420, damping: 28 }}
-        className={`fixed inset-x-0 bottom-0 z-40 mx-auto max-w-md rounded-t-3xl p-5 safe-bottom ${
+        className={`fixed inset-x-0 bottom-0 z-40 mx-auto max-w-md rounded-t-3xl p-5 safe-bottom shadow-[0_-12px_36px_rgba(15,23,42,0.12)] ${
           wasCorrect
-            ? 'bg-[#0B2E1E]/95 border-t-4 border-emerald shadow-[0_-12px_40px_rgba(34,197,94,0.28)]'
-            : 'bg-[#331014]/95 border-t-4 border-coral shadow-[0_-12px_40px_rgba(239,68,68,0.28)]'
+            ? 'bg-[#ECFDF5] border-t-2 border-emerald-300'
+            : 'bg-[#FEF2F2] border-t-2 border-red-300'
         }`}
       >
         {wasCorrect && <ConfettiBurst triggerKey={title} charmsEarned={charmsEarned} goldEarned={goldEarned} />}
@@ -42,26 +42,26 @@ export const FeedbackDrawer: React.FC<FeedbackDrawerProps> = ({
               <motion.div
                 animate={{ scale: [1, 1.2, 1] }}
                 transition={{ repeat: Infinity, duration: 1.5 }}
-                className="absolute -top-2 -right-2 text-coral-light"
+                className="absolute -top-2 -right-2"
               >
-                {shieldSaved ? <Shield size={24} className="text-gold" /> : <HeartCrack size={24} />}
+                {shieldSaved ? <Shield size={24} className="text-amber-500" /> : <HeartCrack size={24} className="text-red-500" />}
               </motion.div>
             )}
           </div>
           <div className="flex-1">
-            <h3 className={`font-display text-lg font-bold ${wasCorrect ? 'text-emerald-light' : 'text-coral-light'}`}>
+            <h3 className={`font-display text-lg font-bold ${wasCorrect ? 'text-emerald-800' : 'text-red-800'}`}>
               {wasCorrect && <CheckCircle2 size={20} className="inline mr-2" />}
               {title}
             </h3>
             {!wasCorrect && shieldSaved && (
-              <span className="inline-block px-2 py-0.5 bg-gold-dark/30 text-gold-light text-[10px] font-bold uppercase rounded-md border border-gold-dark/50 mt-1">
+              <span className="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold uppercase rounded-md border border-amber-200 mt-1">
                 Second Chance shield saved your Heart!
               </span>
             )}
           </div>
         </div>
 
-        <p className={`text-xs leading-relaxed mb-6 ${wasCorrect ? 'text-emerald-50/90' : 'text-coral-50/90'}`}>
+        <p className={`text-xs leading-relaxed mb-6 ${wasCorrect ? 'text-emerald-900/80' : 'text-red-900/80'}`}>
           {explanation}
         </p>
 

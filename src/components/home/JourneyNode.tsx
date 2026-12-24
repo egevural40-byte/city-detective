@@ -32,40 +32,40 @@ const NODE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = 
 };
 
 interface JourneyNodeProps {
+  title: string;
   iconKey: string;
   status: JourneyNodeStatus;
   selected: boolean;
   shaking: boolean;
-  label: string;
   onPress: () => void;
 }
 
 export const JourneyNode: React.FC<JourneyNodeProps> = ({
+  title,
   iconKey,
   status,
   selected,
   shaking,
-  label,
   onPress,
 }) => {
   const Icon = status === 'completed' ? Crown : status === 'locked' ? Lock : NODE_ICONS[iconKey] ?? Stamp;
 
-  const face =
+  const faceCls =
     status === 'completed'
-      ? 'bg-gradient-to-b from-emerald to-emerald-dark border-emerald-dark text-navy-950 shadow-[0_0_18px_rgba(34,197,94,0.4)]'
+      ? 'bg-gradient-to-b from-emerald-400 to-emerald-500 border-emerald-600 text-white shadow-[0_8px_18px_rgba(34,197,94,0.28)]'
       : status === 'active'
-        ? 'bg-gradient-to-b from-emerald-light to-emerald border-emerald-dark text-navy-950 shadow-glow-emerald'
-        : 'bg-gradient-to-b from-navy-800 to-navy-900 border-navy-950 text-slate-500';
+        ? 'bg-gradient-to-b from-emerald-300 to-emerald-400 border-emerald-500 text-white shadow-card-sm'
+        : 'bg-gradient-to-b from-stone-100 to-stone-200 border-stone-300 text-stone-400 shadow-card-sm';
 
   return (
     <motion.button
       type="button"
       onClick={onPress}
-      aria-label={label}
+      aria-label={title}
       whileTap={{ scale: 0.92 }}
       animate={
         shaking
-          ? { x: [0, -7, 7, -5, 5, 0], rotate: [0, -4, 4, -2, 2, 0] }
+          ? { x: [0, -5, 5, -3, 3, 0], rotate: [0, -3, 3, -2, 2, 0] }
           : status === 'active'
             ? { scale: [1, 1.05, 1] }
             : { scale: 1 }
@@ -75,37 +75,40 @@ export const JourneyNode: React.FC<JourneyNodeProps> = ({
           ? { duration: 0.4 }
           : { repeat: status === 'active' ? Infinity : 0, duration: 1.5, ease: 'easeInOut' }
       }
-      className="relative flex flex-col items-center"
+      className="relative flex flex-col items-center gap-2"
     >
-      {/* Floating PLAY badge + pulsing ring for the current unlocked node */}
       {status === 'active' && (
         <motion.span
-          className="absolute -top-6 z-10 rounded-full border-2 border-b-4 border-emerald-dark bg-gold px-2 py-0.5 font-display text-[10px] font-bold text-navy-950 shadow-md"
-          animate={{ y: [0, -5, 0] }}
-          transition={{ repeat: Infinity, duration: 1.1, ease: 'easeInOut' }}
+          className="absolute -top-8 z-10 rounded-full bg-white px-2 py-0.5 text-[10px] font-bold text-emerald-600 shadow-card-sm border border-emerald-100"
+          animate={{ y: [0, -4, 0] }}
+          transition={{ repeat: Infinity, duration: 1.2, ease: 'easeInOut' }}
         >
-          PLAY
+          Start
         </motion.span>
       )}
 
       <span
-        className={`relative flex h-[68px] w-[68px] items-center justify-center rounded-full border-[3px] border-b-[7px] transition ${
-          selected ? 'ring-4 ring-gold ring-offset-2 ring-offset-navy-950' : ''
-        } ${face}`}
+        className={`relative flex h-16 w-16 items-center justify-center rounded-full border-2 transition ${
+          selected ? 'ring-4 ring-emerald-200 ring-offset-2 ring-offset-transparent' : ''
+        } ${faceCls}`}
       >
         {status === 'active' && (
           <motion.span
-            className="pointer-events-none absolute inset-0 rounded-full border-4 border-emerald-light"
-            animate={{ scale: [1, 1.5], opacity: [0.75, 0] }}
+            className="pointer-events-none absolute inset-0 rounded-full border-2 border-emerald-400"
+            animate={{ scale: [1, 1.4], opacity: [0.6, 0] }}
             transition={{ repeat: Infinity, duration: 1.5, ease: 'easeOut' }}
           />
         )}
         <Icon className="h-7 w-7" />
         {status === 'completed' && (
-          <span className="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full border-2 border-gold-dark bg-gold text-navy-950">
-            <BadgeCheck className="h-3.5 w-3.5" />
+          <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-yellow-400 text-white border border-yellow-600 shadow-sm">
+            <BadgeCheck className="h-3 w-3" />
           </span>
         )}
+      </span>
+
+      <span className="max-w-[144px] leading-tight text-center line-clamp-2 rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-semibold text-slate-700 shadow-sm border border-stone-200/70">
+        {title}
       </span>
     </motion.button>
   );

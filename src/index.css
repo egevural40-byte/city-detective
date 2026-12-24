@@ -7,73 +7,57 @@
   body,
   #root {
     height: 100%;
-    background-color: #0e172a;
+    background-color: #F6F4EF;
+    color: #1E293B;
     overflow-x: hidden;
     -webkit-tap-highlight-color: transparent;
   }
 
   body {
     font-family: 'Nunito', system-ui, sans-serif;
-    background-image:
-      radial-gradient(ellipse 85% 50% at 50% -12%, rgba(6, 182, 212, 0.16), transparent 62%),
-      radial-gradient(ellipse 55% 40% at 92% 8%, rgba(245, 158, 11, 0.1), transparent 58%),
-      radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1.2px);
-    background-size: auto, auto, 22px 22px;
+    background-image: linear-gradient(180deg, #E8F2FC 0%, #F6F4EF 26%, #F6F4EF 100%);
     background-attachment: fixed;
   }
 }
 
 @layer utilities {
   .bg-atlas-grid {
-    background-image:
-      radial-gradient(rgba(103, 232, 249, 0.08) 1px, transparent 1.2px);
+    background-image: radial-gradient(rgba(15, 23, 42, 0.03) 1px, transparent 1.2px);
     background-size: 24px 24px;
   }
 
-  /* Primary tactile surface language: chunky 2px border + 4px 3D bottom lip */
-  .tactile-card {
-    background: linear-gradient(180deg, #1c2c4d 0%, #16223b 100%);
-    border: 2px solid #2a3f66;
-    border-bottom-width: 4px;
-    border-bottom-color: #0b1324;
-    box-shadow: 0 8px 20px rgba(3, 7, 18, 0.35);
+  .surface-card {
+    background: #FFFFFF;
+    border: 1.5px solid #E7E2D7;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05), 0 12px 28px -8px rgba(15, 23, 42, 0.10);
   }
 
-  .tactile-card-gold {
-    background: linear-gradient(180deg, #2c3247 0%, #1c2842 100%);
-    border: 2px solid #b45309;
-    border-bottom-width: 4px;
-    border-bottom-color: #6b3209;
-    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.14);
+  .surface-card-warm {
+    background: linear-gradient(160deg, #FFFDF8 0%, #FEF5DF 100%);
+    border: 1.5px solid #F0D9A3;
+    box-shadow: 0 2px 6px rgba(180, 83, 9, 0.06), 0 12px 28px -8px rgba(180, 83, 9, 0.12);
   }
 
+  .surface-pill {
+    background: #FFFFFF;
+    border: 1px solid #E5E0D5;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05), 0 6px 16px -4px rgba(15, 23, 42, 0.08);
+  }
+
+  /* Aliases for backward compatibility */
+  .tactile-card, .glass-card {
+    @apply surface-card;
+  }
+  .tactile-card-gold, .glass-card-gold {
+    @apply surface-card-warm;
+  }
   .tactile-pill {
-    background: #16223b;
-    border: 2px solid #2a3f66;
-    border-bottom-width: 4px;
-    border-bottom-color: #0b1324;
-  }
-
-  /* Upgraded chunky aliases so unrefactored Wave 2 screens stay cohesive */
-  .glass-card {
-    background: linear-gradient(180deg, #1c2c4d 0%, #16223b 100%);
-    border: 2px solid #2a3f66;
-    border-bottom-width: 4px;
-    border-bottom-color: #0b1324;
-    box-shadow: 0 8px 20px rgba(3, 7, 18, 0.35);
-  }
-
-  .glass-card-gold {
-    background: linear-gradient(180deg, #2c3247 0%, #1c2842 100%);
-    border: 2px solid #b45309;
-    border-bottom-width: 4px;
-    border-bottom-color: #6b3209;
-    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.14);
+    @apply surface-pill;
   }
 
   .stamp-ink {
-    mix-blend-mode: screen;
-    filter: contrast(1.1) saturate(1.15);
+    mix-blend-mode: multiply;
+    filter: contrast(1.06) saturate(1.1);
   }
 
   .foil-holo {
@@ -100,6 +84,10 @@
   .scrollbar-none {
     -ms-overflow-style: none;
     scrollbar-width: none;
+  }
+
+  .safe-top {
+    padding-top: max(env(safe-area-inset-top, 0px), 8px);
   }
 }
 

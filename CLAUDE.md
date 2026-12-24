@@ -21,7 +21,7 @@ Offline-first, mobile-first geography, culture-trap & passport-detective game (E
   - `soundService.ts` — Synthesized SFX with persisted mute flag (`audioService.ts` re-exports legacy names)
 - `src/context/GameContext.tsx` — Thin state provider connecting services to UI (incl. journey node progress)
 - `src/components/` — Organized by domain: `ui/`, `layout/`, `modals/`, `home/`, `map/`, `game/`, `passport/`, `charms/`, `shop/`
-- `public/assets/charms/` — Optional free AI `.glb` models (`<id>.glb`); missing files fall back gracefully to CSS/Framer Motion 3D foil cards
+- `public/assets/art/` — Studio 3D WebP mascot & charm renders; `.glb` models in `public/assets/charms/`
 
 ## Strict Token-Saving Rules
 1. **Check `docs/PROJECT_MAP.md` first** before searching the repo.
@@ -30,15 +30,16 @@ Offline-first, mobile-first geography, culture-trap & passport-detective game (E
 4. Keep styling in Tailwind utility classes and design tokens in `tailwind.config.js` / `src/index.css`.
 5. Keep Three.js imports **strictly** inside `src/components/charms/CharmModel3D.tsx` (lazy-loaded).
 
-## Design Tokens (Duolingo-Grade Tactile Midnight Explorer)
-- Base `#0E172A` (`navy.950`), surface `#16223B` (`navy.900`), elevated `#1E2E4D` (`navy.800`), highlight `#2A3F66` (`navy.700`)
-- Accents with matching 3D bottom lips (`border-b-4`, `active:translate-y-1 active:border-b-0`):
-  - Emerald `#22C55E` / dark `#15803D` / light `#4ADE80`
-  - Gold `#F59E0B` / dark `#B45309` / light `#FCD34D`
-  - Coral `#EF4444` / dark `#B91C1C` / light `#FCA5A5`
-  - Teal `#06B6D4` / dark `#0E7490` / light `#67E8F9`
+## Design Tokens (Sunlit Travel Journal Light Mode)
+- Canvas `#F6F4EF` (alabaster), White `#FFFFFF` cards, Paper `#FFFDF7`, Ink `#1E293B`
+- Accents:
+  - Emerald `#22C55E` / `#16A34A`
+  - Gold `#F59E0B` / `#D97706`
+  - Sky-Teal `#0EA5E9` / `#0284C7`
+  - Coral `#EF4444` / `#DC2626`
+- Shadows: `shadow-card`, `shadow-card-sm`, `shadow-dock`
 - Fonts: `Fredoka` (display), `Nunito` (body), `JetBrains Mono` (passport codes, coords, timers)
-- Surfaces: `.tactile-card`, `.tactile-card-gold`, `.tactile-pill` (bold 2px border + `border-b-4` depth). `.glass-card` / `.glass-card-gold` are upgraded aliases kept for Wave 2 compatibility.
+- Surfaces: `.tactile-card`, `.tactile-card-gold`, `.tactile-pill` (bold 2px border + shadow).
 - Motion: Framer Motion springs (`stiffness: 420, damping: 22`) for pops, bounces, and card nudges.
 
 ## Verification

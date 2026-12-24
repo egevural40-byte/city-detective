@@ -4,6 +4,10 @@ export default {
   theme: {
     extend: {
       colors: {
+        canvas: '#F6F4EF',
+        paper: '#FFFDF7',
+        ink: '#1E293B',
+        muted: '#64748B',
         navy: {
           950: '#0E172A',
           900: '#16223B',
@@ -13,25 +17,28 @@ export default {
         },
         emerald: {
           DEFAULT: '#22C55E',
-          dark: '#15803D',
           light: '#4ADE80',
+          dark: '#16A34A',
+          soft: '#ECFDF5',
         },
         gold: {
           DEFAULT: '#F59E0B',
-          dark: '#B45309',
           light: '#FCD34D',
+          dark: '#D97706',
+          soft: '#FFFBEB',
+        },
+        teal: {
+          DEFAULT: '#0EA5E9',
+          light: '#38BDF8',
+          dark: '#0284C7',
+          soft: '#F0F9FF',
         },
         coral: {
           DEFAULT: '#EF4444',
-          dark: '#B91C1C',
           light: '#FCA5A5',
+          dark: '#DC2626',
+          soft: '#FEF2F2',
         },
-        teal: {
-          DEFAULT: '#06B6D4',
-          dark: '#0E7490',
-          light: '#67E8F9',
-        },
-        parchment: '#F4F1EA',
       },
       fontFamily: {
         display: ['"Fredoka"', 'system-ui', 'sans-serif'],
@@ -39,12 +46,15 @@ export default {
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
-        glass: '0 8px 32px rgba(4, 9, 20, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
-        'glow-gold': '0 0 24px rgba(245, 158, 11, 0.35)',
-        'glow-teal': '0 0 24px rgba(6, 182, 212, 0.32)',
-        'glow-coral': '0 0 24px rgba(239, 68, 68, 0.35)',
-        'glow-emerald': '0 0 26px rgba(34, 197, 94, 0.4)',
-        tactile: '0 10px 0 rgba(0, 0, 0, 0.35)',
+        card: '0 2px 6px rgba(15, 23, 42, 0.05), 0 12px 28px -8px rgba(15, 23, 42, 0.10)',
+        'card-sm': '0 1px 3px rgba(15, 23, 42, 0.06), 0 6px 16px -4px rgba(15, 23, 42, 0.08)',
+        dock: '0 8px 30px rgba(15, 23, 42, 0.12)',
+        'btn-3d': '0 6px 14px rgba(15, 23, 42, 0.10)',
+        'glow-gold': '0 0 24px rgba(245, 158, 11, 0.2)',
+        'glow-teal': '0 0 24px rgba(14, 165, 233, 0.2)',
+        'glow-coral': '0 0 24px rgba(239, 68, 68, 0.2)',
+        'glow-emerald': '0 0 26px rgba(34, 197, 94, 0.2)',
+        tactile: '0 4px 0 rgba(0, 0, 0, 0.15)',
       },
       keyframes: {
         shimmer: {

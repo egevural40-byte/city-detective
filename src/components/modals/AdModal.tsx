@@ -27,33 +27,33 @@ export const AdModal: React.FC = () => {
     <AnimatePresence>
       {activeAd && (
         <motion.div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-5 backdrop-blur-md"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-5 backdrop-blur-md"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
         >
           <motion.div
-            className="tactile-card w-full max-w-xs rounded-3xl p-6 text-center"
+            className="surface-card w-full max-w-xs rounded-3xl p-6 text-center bg-white shadow-xl border border-slate-100"
             initial={{ scale: 0.9, y: 16 }}
             animate={{ scale: 1, y: 0 }}
             exit={{ scale: 0.92, opacity: 0 }}
           >
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-teal/15 border border-teal/35">
+            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-50 border border-sky-200">
               {remaining > 0 ? (
-                <Tv className="h-7 w-7 text-teal-light animate-pulse" />
+                <Tv className="h-7 w-7 text-sky-500 animate-pulse" />
               ) : (
-                <CheckCircle2 className="h-7 w-7 text-gold-light" />
+                <CheckCircle2 className="h-7 w-7 text-amber-500" />
               )}
             </div>
-            <p className="font-mono text-[10px] uppercase tracking-widest text-teal-light/80">
+            <p className="font-mono text-[10px] uppercase tracking-widest text-slate-400">
               Mock Ad Preview • Offline Test
             </p>
-            <h3 className="mt-1 font-display text-lg font-bold text-white">{activeAd.title}</h3>
-            <p className="mt-1 text-xs text-slate-300">Reward: {activeAd.rewardLabel}</p>
+            <h3 className="mt-1 font-display text-lg font-bold text-slate-800">{activeAd.title}</h3>
+            <p className="mt-1 text-xs text-slate-500">Reward: {activeAd.rewardLabel}</p>
 
-            <div className="mt-5 h-2 w-full overflow-hidden rounded-full bg-navy-800">
+            <div className="mt-5 h-2 w-full overflow-hidden rounded-full bg-slate-100">
               <motion.div
-                className="h-full rounded-full bg-gradient-to-r from-teal to-gold"
+                className="h-full rounded-full bg-gradient-to-r from-teal-400 to-amber-400"
                 initial={{ width: '0%' }}
                 animate={{ width: '100%' }}
                 transition={{ duration: activeAd.durationSec, ease: 'linear' }}

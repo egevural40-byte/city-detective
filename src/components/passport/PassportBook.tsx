@@ -12,44 +12,38 @@ export const PassportBook: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      {/* Dossier Header */}
-      <div className="tactile-card-gold relative overflow-hidden rounded-3xl p-5 border-2 border-b-4 border-gold-dark shadow-xl">
+      <div className="surface-card-warm bg-[#FFFDF7] border border-amber-200 rounded-3xl p-5 shadow-sm">
         <div className="flex items-start justify-between">
           <div>
-            <p className="font-mono text-[9px] font-bold uppercase tracking-[0.2em] text-gold-light/85">
-               Agency Official Document
-            </p>
-            <h3 className="mt-1 font-display text-2xl font-black text-white uppercase italic">{rank.title}</h3>
-            <p className="mt-1 font-mono text-xs font-bold text-slate-200">ID: {progress.passportId}</p>
+            <p className="text-xs font-medium text-amber-800/70">Traveler Passport</p>
+            <h3 className="mt-1 font-display text-2xl font-bold text-slate-800">{rank.title}</h3>
+            <p className="mt-1 font-mono text-xs text-slate-600">ID: {progress.passportId}</p>
           </div>
-          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border-2 border-b-4 border-gold-dark bg-gold text-navy-950 shadow-md">
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-100 text-amber-700 border border-amber-300 shadow-sm">
             <Shield className="h-6 w-6 fill-current" />
           </div>
         </div>
-
-        <div className="mt-5 grid grid-cols-3 gap-3 divide-gold/25 border-gold/25 pt-4 text-center">
+        <div className="mt-6 grid grid-cols-3 gap-3 text-center">
           {[
-            { label: 'STAMPS', val: `${stampCount}/${COUNTRIES.length}`, color: 'text-teal-light' },
-            { label: 'ACCURACY', val: `${accuracy}%`, color: 'text-gold-light' },
-            { label: 'CASES', val: progress.casesCompleted, color: 'text-white' },
+            { label: 'Stamps', val: `${stampCount}/${COUNTRIES.length}`, color: 'text-sky-700' },
+            { label: 'Accuracy', val: `${accuracy}%`, color: 'text-amber-700' },
+            { label: 'Cases', val: progress.casesCompleted, color: 'text-slate-800' },
           ].map((stat) => (
             <div key={stat.label}>
-              <p className={`font-mono text-lg font-black ${stat.color}`}>{stat.val}</p>
-              <p className="text-[8px] font-black uppercase tracking-wider text-gold-light/70">{stat.label}</p>
+              <p className={`font-mono text-lg font-bold ${stat.color}`}>{stat.val}</p>
+              <p className="text-[10px] font-medium text-slate-500">{stat.label}</p>
             </div>
           ))}
         </div>
       </div>
 
-      {/* Stamps Grid */}
-      <div className="tactile-card relative rounded-3xl p-5 border-2 border-b-4 border-navy-800 bg-navy-900 shadow-lg">
+      <div className="bg-[#FFFDF7] border border-stone-200 rounded-3xl p-5 shadow-card">
         <div className="mb-4 flex items-center justify-between">
-          <h4 className="flex items-center gap-2 font-display text-sm font-black text-white uppercase">
-            <Stamp className="h-4 w-4 text-teal-light" /> Field Stamps
+          <h4 className="flex items-center gap-2 font-display text-sm font-bold text-slate-800">
+            <Stamp className="h-4 w-4 text-sky-600" /> World Collection
           </h4>
-          <span className="font-mono text-[10px] font-bold text-slate-400">{stampCount} COLLECTED</span>
+          <span className="font-mono text-[10px] font-medium text-slate-400">{stampCount} collected</span>
         </div>
-
         <div className="grid grid-cols-3 gap-4">
           {COUNTRIES.map((country) => {
             const stamp = progress.stamps[country.code];
@@ -57,21 +51,16 @@ export const PassportBook: React.FC = () => {
               <div key={country.code} className="flex items-center justify-center aspect-square">
                 {stamp ? (
                   <div
-                    className="group relative flex h-20 w-20 flex-col items-center justify-center rounded-full border-4 border-double border-dashed text-center transition-transform hover:scale-110 cursor-help"
-                    style={{
-                      borderColor: country.stampColor,
-                      transform: `rotate(${stamp.rotationDeg || (Math.random() * 18 - 9)}deg)`,
-                      boxShadow: `0 0 15px ${country.stampColor}44`,
-                    }}
+                    className="group relative flex h-20 w-20 flex-col items-center justify-center rounded-full border-4 border-double border-dashed text-center transition-transform hover:scale-105 cursor-help mix-blend-multiply"
+                    style={{ borderColor: country.stampColor, transform: `rotate(${stamp.rotationDeg || 0}deg)` }}
                   >
-                    <span className="font-mono text-[7px] font-black tracking-widest uppercase" style={{ color: country.stampColor }}>Cleared</span>
-                    <span className="font-display text-sm font-black text-white leading-none my-0.5">{country.passportCode}</span>
-                    <span className="max-w-[68px] text-[7px] leading-tight line-clamp-2 font-bold text-slate-300">{country.name}</span>
+                    <span className="font-mono text-[7px] font-bold tracking-widest uppercase" style={{ color: country.stampColor }}>Cleared</span>
+                    <span className="font-display text-sm font-black text-slate-800 leading-none my-0.5">{country.passportCode}</span>
+                    <span className="max-w-[60px] text-[7px] leading-tight font-semibold text-slate-600">{country.name}</span>
                   </div>
                 ) : (
-                  <div className="flex h-20 w-20 flex-col items-center justify-center rounded-full border-2 border-dashed border-white/10 text-center grayscale opacity-30 group-hover:opacity-50 transition-opacity">
-                    <span className="font-mono text-xs font-black text-slate-500">{country.passportCode}</span>
-                    <span className="mt-1 text-[8px] font-bold text-slate-600 uppercase">Locked</span>
+                  <div className="flex h-20 w-20 flex-col items-center justify-center rounded-full border-2 border-dashed border-stone-200 text-center opacity-40">
+                    <span className="font-mono text-xs font-medium text-stone-400">{country.passportCode}</span>
                   </div>
                 )}
               </div>

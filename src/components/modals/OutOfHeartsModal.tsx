@@ -31,14 +31,14 @@ export const OutOfHeartsModal: React.FC = () => {
     <AnimatePresence>
       {outOfHeartsOpen && (
         <motion.div
-          className="fixed inset-0 z-40 flex items-end sm:items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-40 flex items-end sm:items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={() => setOutOfHeartsOpen(false)}
         >
           <motion.div
-            className="tactile-card w-full max-w-sm rounded-3xl p-5"
+            className="surface-card w-full max-w-sm rounded-3xl p-6 bg-white shadow-xl border border-slate-100"
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 40, opacity: 0 }}
@@ -46,31 +46,31 @@ export const OutOfHeartsModal: React.FC = () => {
           >
             <div className="flex items-start justify-between">
               <div className="flex items-center gap-3">
-                <MascotSvg mood={progress.hearts === 0 ? 'angry' : 'suspicious'} size={54} />
+                <MascotSvg mood="suspicious" size={54} />
                 <div>
-                  <h3 className="font-display text-lg font-bold text-white">
+                  <h3 className="font-display text-lg font-bold text-slate-800">
                     {progress.hearts === 0 ? 'Out of Hearts!' : 'Boarding Pass Hearts'}
                   </h3>
-                  <p className="font-mono text-xs text-coral-light flex items-center gap-1">
-                    <Heart className="h-3 w-3 fill-coral" />
+                  <p className="font-mono text-xs text-red-500 flex items-center gap-1">
+                    <Heart className="h-3 w-3 fill-red-500" />
                     {progress.hearts}/{MAX_HEARTS} active
                   </p>
                 </div>
               </div>
               <button
                 onClick={() => setOutOfHeartsOpen(false)}
-                className="rounded-full p-1.5 text-slate-400 hover:bg-white/10"
+                className="rounded-full p-1.5 text-slate-400 hover:bg-slate-100"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
             {progress.hearts < MAX_HEARTS && (
-              <div className="mt-4 flex items-center justify-between rounded-2xl border border-white/10 bg-navy-900/80 px-3.5 py-2.5 text-xs">
-                <span className="flex items-center gap-1.5 text-slate-300">
-                  <Clock className="h-4 w-4 text-teal" /> Next heart regenerates in
+              <div className="mt-4 flex items-center justify-between rounded-2xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs">
+                <span className="flex items-center gap-1.5 text-slate-600">
+                  <Clock className="h-4 w-4 text-sky-500" /> Next heart regenerates in
                 </span>
-                <span className="font-mono font-bold text-teal-light">
+                <span className="font-mono font-bold text-sky-600">
                   {formatCountdown(msUntilNextHeart)}
                 </span>
               </div>
@@ -100,7 +100,7 @@ export const OutOfHeartsModal: React.FC = () => {
                 <span className="flex items-center gap-2">
                   <Sparkles className="h-4 w-4 text-teal" /> Refill 1 Heart
                 </span>
-                <span className="font-mono text-xs text-teal-light">40 Charms</span>
+                <span className="font-mono text-xs text-teal-600">40 Charms</span>
               </TactileButton>
 
               <TactileButton

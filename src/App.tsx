@@ -16,7 +16,7 @@ const AppShell: React.FC = () => {
   const { activeTab, activeTier, toast } = useGame();
 
   return (
-    <div className="min-h-screen w-full bg-atlas-grid text-slate-100">
+    <div className="min-h-screen w-full text-slate-800">
       <TopHud />
 
       <main className="mx-auto w-full max-w-md px-3.5 pt-4">
@@ -53,14 +53,14 @@ const AppShell: React.FC = () => {
             initial={{ opacity: 0, y: -16 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
-            className={`fixed left-1/2 top-16 z-50 -translate-x-1/2 rounded-full border px-4 py-1.5 text-xs font-bold shadow-xl backdrop-blur-md whitespace-nowrap ${
+            className={`fixed left-1/2 top-16 z-50 -translate-x-1/2 rounded-full border px-4 py-1.5 text-xs font-bold shadow-dock bg-white text-slate-800 whitespace-nowrap ${
               toast.tone === 'gold'
-                ? 'border-gold/50 bg-navy-900/95 text-gold-light'
+                ? 'border-amber-300 text-amber-800'
                 : toast.tone === 'teal'
-                  ? 'border-teal/50 bg-navy-900/95 text-teal-light'
+                  ? 'border-sky-300 text-sky-800'
                   : toast.tone === 'coral'
-                    ? 'border-coral/50 bg-navy-900/95 text-coral-light'
-                    : 'border-white/20 bg-navy-900/95 text-white'
+                    ? 'border-red-300 text-red-700'
+                    : 'border-stone-200 text-slate-800'
             }`}
           >
             {toast.message}

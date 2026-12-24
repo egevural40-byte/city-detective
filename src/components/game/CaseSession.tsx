@@ -96,18 +96,18 @@ export const CaseSession: React.FC<{ tier: DifficultyTier }> = ({ tier }) => {
     <div className={`space-y-3.5 ${revealed ? 'pb-40' : 'pb-10'} ${shake ? 'animate-shake' : ''}`}>
       <CaseHeader index={index} total={questions.length} revealed={revealed} timeLeft={timeLeft} onExit={exitCase} />
       <AnimatePresence mode="wait">
-        <motion.div key={q.id} initial={{ opacity: 0, x: 28 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -28 }} transition={{ type: 'spring', stiffness: 420, damping: 28 }} className="tactile-card rounded-3xl p-4 space-y-3">
-          <div className="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider">
-            <span className="text-teal-light">{q.type.replace('_', ' ')}</span>
-            <span className="flex items-center gap-1 text-gold-light"><Sparkles className="h-3 w-3" /> +{q.rewardCharms} {q.rewardGoldCharms > 0 ? `+ ${q.rewardGoldCharms}G` : ''}</span>
+        <motion.div key={q.id} initial={{ opacity: 0, x: 28 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -28 }} transition={{ type: 'spring', stiffness: 420, damping: 28 }} className="surface-card bg-white shadow-sm border border-stone-100 rounded-3xl p-5 space-y-3.5">
+          <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider">
+            <span className="bg-sky-50 text-sky-700 px-2.5 py-0.5 rounded-full">{q.type.replace('_', ' ')}</span>
+            <span className="flex items-center gap-1 text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full"><Sparkles className="h-3 w-3" /> +{q.rewardCharms} {q.rewardGoldCharms > 0 ? `+ ${q.rewardGoldCharms}G` : ''}</span>
           </div>
-          <p className="font-display text-base font-bold leading-snug text-white">{q.prompt}</p>
-          {clueVisible && <div className="rounded-xl border border-gold/35 bg-gold/10 px-3 py-2 text-xs text-gold-light"><strong>Clue:</strong> {q.clue}</div>}
+          <p className="font-display text-lg font-bold leading-snug text-slate-800">{q.prompt}</p>
+          {clueVisible && <div className="bg-amber-50 border border-amber-200 text-amber-900 rounded-2xl px-3.5 py-2.5 text-xs"><strong>Clue:</strong> {q.clue}</div>}
           <QuestionVisual question={q} revealed={revealed} selectedCountryCode={selectedCountry} droppedPin={droppedPin} onSelectCountry={(code) => { if (!revealed) { setSelectedCountry(code); resolveAnswer(code === q.countryCode); } }} onDropPin={(coords) => { setDroppedPin(coords); if (q.targetCoords) { const km = haversineKm(coords.lat, coords.lng, q.targetCoords.lat, q.targetCoords.lng); const scored = scorePinDrop(km); setPinScore(scored); resolveAnswer(scored.isCorrect, scored.multiplier); } }} />
         </motion.div>
       </AnimatePresence>
       {q.options && <OptionGrid options={q.options} correctIndex={q.correctIndex!} selectedOpt={selectedOpt} revealed={revealed} hiddenOpts={hiddenOpts} onSelect={(i) => { setSelectedOpt(i); resolveAnswer(i === q.correctIndex); }} />}
-      {!revealed && (q.type === 'map_tap' || q.type === 'pin_drop') && <p className="text-center text-xs text-slate-400">{q.type === 'map_tap' ? 'Zoom & tap the target country directly on the map.' : 'Zoom & tap to drop your tracking pin near the target city.'}</p>}
+      {!revealed && (q.type === 'map_tap' || q.type === 'pin_drop') && <p className="text-center text-xs text-slate-500">{q.type === 'map_tap' ? 'Zoom & tap the target country directly on the map.' : 'Zoom & tap to drop your tracking pin near the target city.'}</p>}
       <HintBar hasMultipleChoice={Boolean(q.options)} usedHints={usedHints} shieldActive={shieldActive} disabled={revealed} onUseHint={handleUseHint} />
       <FeedbackDrawer open={revealed} wasCorrect={wasCorrect} title={pinScore ? `${pinScore.label} (${pinScore.distanceKm} km)` : wasCorrect ? 'Case Cracked!' : 'Tourist Trap!'} explanation={q.explanation} charmsEarned={wasCorrect ? Math.round(q.rewardCharms) : 0} goldEarned={wasCorrect ? q.rewardGoldCharms : 0} shieldSaved={shieldSaved} isLast={index + 1 >= questions.length} onNext={handleNext} />
       <StampSlamOverlay countryName={stampOverlay?.name ?? null} passportCode={stampOverlay?.code ?? null} color={stampOverlay?.color} />

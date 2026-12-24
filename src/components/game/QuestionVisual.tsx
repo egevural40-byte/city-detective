@@ -16,18 +16,13 @@ interface QuestionVisualProps {
 }
 
 export const QuestionVisual: React.FC<QuestionVisualProps> = ({
-  question,
-  revealed,
-  selectedCountryCode,
-  droppedPin,
-  onSelectCountry,
-  onDropPin,
+  question, revealed, selectedCountryCode, droppedPin, onSelectCountry, onDropPin,
 }) => {
   const country = COUNTRY_BY_CODE.get(question.countryCode);
 
   if (question.type === 'flag_trap' && question.flagCodes?.length) {
     return (
-      <div className="flex items-center justify-center gap-4 rounded-2xl border border-white/10 bg-navy-900/70 py-5 px-4">
+      <div className="flex items-center justify-center gap-4 rounded-2xl border border-stone-200/80 bg-stone-50 py-6 px-4">
         {question.flagCodes.map((code, idx) => (
           <div key={code} className="flex flex-col items-center gap-1.5">
             <FlagIcon
@@ -35,8 +30,8 @@ export const QuestionVisual: React.FC<QuestionVisualProps> = ({
               className={question.flagCodes!.length === 1 ? 'w-36 h-24' : 'w-24 h-16'}
             />
             {question.flagCodes!.length > 1 && (
-              <span className="font-mono text-[9px] uppercase tracking-wider text-slate-400">
-                {idx === 0 ? 'TARGET' : 'LOOKALIKE'}
+              <span className="text-[11px] font-semibold text-slate-500 uppercase">
+                {idx === 0 ? 'Target' : 'Lookalike'}
               </span>
             )}
           </div>
@@ -52,19 +47,19 @@ export const QuestionVisual: React.FC<QuestionVisualProps> = ({
   if (question.type === 'passport_visa' && question.visaMeta) {
     const v = question.visaMeta;
     return (
-      <div className="relative overflow-hidden rounded-2xl border border-dashed border-gold/45 bg-gradient-to-br from-[#16233D] to-[#0D1628] p-4 font-mono">
-        <div className="flex items-center justify-between text-[10px] text-gold-light">
+      <div className="rounded-2xl border-2 border-dashed border-amber-300 bg-[#FFFDF7] p-4 shadow-sm text-slate-800 font-mono">
+        <div className="flex items-center justify-between text-[10px]">
           <span className="flex items-center gap-1 font-bold">
             <Stamp className="h-3.5 w-3.5" /> {v.code}
           </span>
           <span>YR {v.stampYear}</span>
         </div>
-        <p className="mt-2 text-xs font-bold tracking-wider text-white">{v.entryPort}</p>
-        <p className="mt-2 rounded-lg bg-navy-950/70 px-2.5 py-2 text-[11px] tracking-wide text-teal-light">
+        <p className="mt-2 text-xs font-bold tracking-wider">{v.entryPort}</p>
+        <p className="mt-2 rounded-lg border border-sky-200 bg-sky-50 px-2.5 py-2 text-[11px] tracking-wide text-sky-800">
           {v.cipher}
         </p>
-        <div className="mt-2 flex items-center gap-1 text-[9px] uppercase tracking-widest text-slate-500">
-          <ShieldAlert className="h-3 w-3 text-coral/70" /> Classified border clearance
+        <div className="mt-2 flex items-center gap-1 text-[9px] uppercase tracking-widest text-slate-400">
+          <ShieldAlert className="h-3 w-3" /> Classified border clearance
         </div>
       </div>
     );

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Flame, Gem, Heart, Sparkles, Volume2, VolumeX } from 'lucide-react';
 import { useGame } from '../../context/GameContext';
 import { formatCountdown, MAX_HEARTS } from '../../services/heartsService';
-import { TactileButton } from '../ui/TactileButton';
+
 
 const POP_SPRING = { type: 'spring' as const, stiffness: 420, damping: 22 };
 
@@ -19,80 +19,59 @@ const PopValue: React.FC<{ children: React.ReactNode; className?: string }> = ({
 );
 
 export const TopHud: React.FC = () => {
-  const {
-    progress,
-    msUntilNextHeart,
-    mascotMood,
-    toggleMute,
-    setOutOfHeartsOpen,
-    setActiveTab,
-  } = useGame();
-
-  const streakPill =
-    mascotMood === 'angry'
-      ? 'border-coral/40 border-b-coral-dark bg-coral/15 text-coral-light'
-      : mascotMood === 'happy'
-        ? 'border-emerald/40 border-b-emerald-dark bg-emerald/15 text-emerald-light'
-        : 'border-gold/40 border-b-gold-dark bg-gold/10 text-gold-light';
+  const { progress, msUntilNextHeart, toggleMute, setOutOfHeartsOpen, setActiveTab } = useGame();
 
   return (
-    <header className="sticky top-0 z-30 w-full border-b-2 border-navy-800 bg-navy-950/95 backdrop-blur-md">
-      <div className="mx-auto flex max-w-md items-center justify-between gap-1.5 px-3 py-2">
-        {/* Hearts + live regen timer */}
+    <header className="safe-top sticky top-0 z-30 border-b border-stone-200/80 bg-white/85 backdrop-blur-md shadow-[0_2px_10px_rgba(15,23,42,0.04)]">
+      <div className="mx-auto flex max-w-md items-center justify-between gap-2 px-3 py-2">
+        {/* Hearts */}
         <button
           onClick={() => (progress.isVip ? setActiveTab('shop') : setOutOfHeartsOpen(true))}
-          className="flex items-center gap-1.5 rounded-full border-2 border-b-4 border-coral/40 border-b-coral-dark bg-coral/15 px-2.5 py-1 font-mono text-xs font-bold text-coral-light active:translate-y-0.5 active:border-b-2"
-          title="Boarding Pass Hearts"
+          className="flex items-center gap-1.5 rounded-full border shadow-card-sm bg-rose-50 border-rose-200 px-2.5 py-1 font-mono text-xs font-bold text-rose-600"
         >
-          <Heart className="h-3.5 w-3.5 fill-coral text-coral" />
+          <Heart className="h-3.5 w-3.5 fill-rose-600 text-rose-600" />
           <PopValue key={`hearts-${progress.hearts}`}>
             {progress.isVip ? '∞' : `${progress.hearts}/${MAX_HEARTS}`}
           </PopValue>
           {!progress.isVip && progress.hearts < MAX_HEARTS && msUntilNextHeart > 0 && (
-            <span className="font-mono text-[10px] text-coral-light/80">{formatCountdown(msUntilNextHeart)}</span>
+            <span className="ml-1 font-mono text-[10px] opacity-70">{formatCountdown(msUntilNextHeart)}</span>
           )}
         </button>
 
-        {/* Currency pills */}
-        <div className="flex items-center gap-1.5">
+        {/* Currencies */}
+        <div className="flex items-center gap-2">
           <button
             onClick={() => setActiveTab('shop')}
-            className="flex items-center gap-1 rounded-full border-2 border-b-4 border-teal/40 border-b-teal-dark bg-teal/15 px-2.5 py-1 font-mono text-xs font-bold text-teal-light active:translate-y-0.5 active:border-b-2"
-            title="Soft Charms"
+            className="flex items-center gap-1 rounded-full border shadow-card-sm bg-sky-50 border-sky-200 px-2.5 py-1 font-mono text-xs font-bold text-sky-700"
           >
-            <Sparkles className="h-3.5 w-3.5 text-teal" />
+            <Sparkles className="h-3.5 w-3.5" />
             <PopValue key={`charms-${progress.charms}`}>{progress.charms}</PopValue>
           </button>
           <button
             onClick={() => setActiveTab('shop')}
-            className="flex items-center gap-1 rounded-full border-2 border-b-4 border-gold/40 border-b-gold-dark bg-gold/15 px-2.5 py-1 font-mono text-xs font-bold text-gold-light active:translate-y-0.5 active:border-b-2"
-            title="Gold Charms"
+            className="flex items-center gap-1 rounded-full border shadow-card-sm bg-amber-50 border-amber-200 px-2.5 py-1 font-mono text-xs font-bold text-amber-700"
           >
-            <Gem className="h-3.5 w-3.5 text-gold" />
+            <Gem className="h-3.5 w-3.5" />
             <PopValue key={`gold-${progress.goldCharms}`}>{progress.goldCharms}</PopValue>
           </button>
         </div>
 
-        {/* Streak + audio toggle */}
-        <div className="flex items-center gap-1.5">
+        {/* Streak + Mute */}
+        <div className="flex items-center gap-2">
           <button
             onClick={() => setActiveTab('play')}
-            className={`flex items-center gap-1 rounded-full border-2 border-b-4 px-2 py-1 font-mono text-xs font-bold active:translate-y-0.5 active:border-b-2 ${streakPill}`}
-            title="Daily Streak"
+            className="flex items-center gap-1 rounded-full border shadow-card-sm bg-orange-50 border-orange-200 px-2.5 py-1 font-mono text-xs font-bold text-orange-600"
           >
             <Flame className="h-3.5 w-3.5" />
             <PopValue key={`streak-${progress.streakCount}`}>{progress.streakCount}</PopValue>
           </button>
-          <TactileButton
-            variant="navy"
-            size="sm"
-            sound={false}
+          <button
             onClick={toggleMute}
-            aria-label={progress.muted ? 'Unmute audio' : 'Mute audio'}
-            className="h-8 w-8 !rounded-xl !p-0"
+            className="flex h-8 w-8 items-center justify-center rounded-full border border-stone-200 bg-white text-slate-600 shadow-card-sm"
+            aria-label={progress.muted ? 'Unmute' : 'Mute'}
           >
             {progress.muted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
-          </TactileButton>
+          </button>
         </div>
       </div>
     </header>

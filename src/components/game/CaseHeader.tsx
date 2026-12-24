@@ -27,15 +27,15 @@ export const CaseHeader: React.FC<CaseHeaderProps> = ({
       </TactileButton>
 
       <div className="flex-1 flex items-center gap-3">
-        <div className="h-3.5 flex-1 rounded-full border-2 border-navy-950 bg-navy-800 overflow-hidden">
+        <div className="h-3 flex-1 rounded-full bg-stone-200/90 overflow-hidden">
           <motion.div
             initial={{ width: 0 }}
             animate={{ width: `${progress}%` }}
             transition={{ type: 'spring', stiffness: 420, damping: 22 }}
-            className="h-full bg-gradient-to-r from-emerald via-teal to-gold"
+            className="h-full bg-gradient-to-r from-emerald-400 to-sky-400"
           />
         </div>
-        <span className="font-mono text-xs font-bold text-slate-300 whitespace-nowrap">
+        <span className="bg-white text-slate-800 shadow-sm border border-stone-200 px-2 py-0.5 rounded-full text-[11px] font-bold whitespace-nowrap">
           {index + 1}/{total}
         </span>
       </div>
@@ -43,8 +43,8 @@ export const CaseHeader: React.FC<CaseHeaderProps> = ({
       {timeLeft !== null && (
         <div className={`flex items-center gap-1.5 px-3 py-1 rounded-full border-2 font-mono text-sm font-bold transition-colors ${
           timeLeft <= 6
-            ? 'bg-coral border-coral-dark text-white animate-pulse'
-            : 'bg-navy-900 border-navy-950 text-gold'
+            ? 'bg-rose-50 border-rose-200 text-rose-600'
+            : 'bg-amber-50 border-amber-200 text-amber-600'
         }`}>
           <Clock className="h-3.5 w-3.5" />
           <span>{timeLeft}s</span>

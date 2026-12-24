@@ -16,11 +16,7 @@ interface HintBarProps {
 }
 
 export const HintBar: React.FC<HintBarProps> = ({
-  hasMultipleChoice,
-  usedHints,
-  shieldActive,
-  disabled,
-  onUseHint,
+  hasMultipleChoice, usedHints, shieldActive, disabled, onUseHint,
 }) => {
   const iconFor = (id: HintId) => {
     if (id === 'fifty_fifty') return Scissors;
@@ -46,24 +42,20 @@ export const HintBar: React.FC<HintBarProps> = ({
               playClick();
               onUseHint(hint);
             }}
-            className={`relative flex flex-col items-center justify-center p-2 text-center transition border-2 border-b-4 rounded-2xl active:translate-y-1 active:border-b-0 font-display font-bold ${
+            className={`relative flex flex-col items-center justify-center p-2 text-center transition border-2 border-b-4 rounded-2xl active:translate-y-[3px] active:border-b-2 font-display font-bold ${
               isArmed
-                ? 'bg-gold border-gold-dark text-navy-950 animate-pulse ring-4 ring-gold/30'
+                ? 'bg-amber-50 border-amber-400 border-b-amber-600 text-amber-800 animate-pulse ring-4 ring-amber-200/50'
                 : blocked
-                ? 'bg-navy-900 border-navy-950 text-slate-600 opacity-60 cursor-not-allowed'
-                : 'bg-navy-800 border-navy-950 text-slate-200 hover:border-teal/50'
+                ? 'bg-stone-100 border-stone-200 text-stone-400 opacity-70 cursor-not-allowed'
+                : 'bg-white border-stone-200 border-b-stone-300 text-slate-700 shadow-card-sm hover:border-stone-300'
             }`}
           >
             <Icon className="h-5 w-5 mb-1" />
             <span className="text-[11px] uppercase leading-tight">{hint.shortLabel}</span>
-            <div className="mt-1.5 flex items-center gap-1 font-mono text-[9px] px-1.5 py-0.5 rounded-full bg-black/20 text-slate-300">
-              {isArmed ? (
-                'ARMED'
-              ) : used ? (
-                'USED'
-              ) : (
+            <div className="mt-1.5 flex items-center gap-1 font-mono text-[9px] px-1.5 py-0.5 rounded-full bg-slate-100 text-slate-500">
+              {isArmed ? 'ARMED' : used ? 'USED' : (
                 <>
-                  <Sparkles className="h-2 w-2 text-teal-light" /> {hint.charmCost}
+                  <Sparkles className="h-2 w-2 text-amber-500" /> {hint.charmCost}
                 </>
               )}
             </div>

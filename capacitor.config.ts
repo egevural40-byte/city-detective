@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'City Detective',
   webDir: 'dist',
   android: {
-    backgroundColor: '#0E172A',
+    backgroundColor: '#F6F4EF',
   },
 };
 

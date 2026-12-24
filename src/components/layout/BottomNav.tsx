@@ -16,32 +16,30 @@ export const BottomNav: React.FC = () => {
   const { activeTab, setActiveTab } = useGame();
 
   return (
-    <nav className="safe-bottom fixed bottom-0 left-0 right-0 z-30 border-t-2 border-navy-800 bg-navy-950/95 backdrop-blur-md">
-      <div className="mx-auto grid max-w-md grid-cols-4 gap-2 px-3 pt-2">
+    <nav className="safe-bottom fixed bottom-0 left-0 right-0 z-30 px-3 pb-2 pointer-events-none">
+      <div className="pointer-events-auto mx-auto grid max-w-md grid-cols-4 gap-1 rounded-2xl border border-stone-200/90 bg-white/95 p-1.5 shadow-dock backdrop-blur-md">
         {TABS.map(({ id, label, icon: Icon }) => {
           const active = activeTab === id;
           return (
             <motion.button
               key={id}
-              whileTap={{ scale: 0.94 }}
+              whileTap={{ scale: 0.92 }}
               transition={{ type: 'spring', stiffness: 420, damping: 22 }}
               onClick={() => {
                 playClick();
                 setActiveTab(id);
               }}
-              className={`relative flex flex-col items-center justify-center rounded-2xl border-2 px-2 pb-2 pt-2 text-[11px] font-bold transition-colors ${
-                active
-                  ? 'border-emerald-dark border-b-4 bg-emerald text-navy-950 shadow-[inset_0_2px_0_rgba(255,255,255,0.3)]'
-                  : 'border-navy-800 border-b-4 border-b-navy-950 bg-navy-900 text-slate-400'
+              className={`relative flex flex-col items-center justify-center rounded-xl py-2 text-[10px] font-bold transition-colors ${
+                active ? 'bg-emerald-50 text-emerald-700' : 'text-slate-400'
               }`}
             >
               <motion.span
-                animate={active ? { scale: [1, 1.22, 1], y: [0, -2, 0] } : { scale: 1, y: 0 }}
+                animate={active ? { scale: [1, 1.15, 1], y: [0, -1, 0] } : { scale: 1, y: 0 }}
                 transition={{ type: 'spring', stiffness: 420, damping: 22 }}
               >
-                <Icon className={`h-5 w-5 ${active ? 'text-navy-950' : 'text-slate-400'}`} />
+                <Icon className={`h-5 w-5 ${active ? 'text-emerald-700' : 'text-slate-400'}`} />
               </motion.span>
-              <span className={`mt-0.5 tracking-wide ${active ? 'text-navy-950' : 'text-slate-400'}`}>{label}</span>
+              <span className="mt-1">{label}</span>
             </motion.button>
           );
         })}

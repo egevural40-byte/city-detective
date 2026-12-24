@@ -11,14 +11,20 @@ interface JourneyPathProps {
   onLockedTap: () => void;
 }
 
-/** Local x/y coords (viewBox 300x340) creating a winding S-curve per tier. */
 const NODE_COORDS = [
-  { x: 78, y: 68 },
-  { x: 222, y: 170 },
-  { x: 100, y: 272 },
+  { x: 86, y: 66 },
+  { x: 234, y: 166 },
+  { x: 102, y: 264 },
 ];
 
-const CONNECTOR_D = 'M 30 4 C 55 22, 78 40, 78 68 C 78 120, 240 112, 222 170 C 205 226, 86 222, 100 272 C 108 300, 140 320, 150 336';
+const CONNECTOR_D = 'M 86 66 C 86 118, 234 110, 234 166 C 234 220, 102 214, 102 264';
+
+const TIER_STYLES: Record<string, { bg: string; text: string }> = {
+  tourist: { bg: 'bg-sky-50', text: 'text-sky-700' },
+  traveler: { bg: 'bg-emerald-50', text: 'text-emerald-700' },
+  field_agent: { bg: 'bg-amber-50', text: 'text-amber-700' },
+  master_detective: { bg: 'bg-violet-50', text: 'text-violet-700' },
+};
 
 export const JourneyPath: React.FC<JourneyPathProps> = ({
   completedNodeIds,
@@ -35,11 +41,11 @@ export const JourneyPath: React.FC<JourneyPathProps> = ({
   }, [shakeId]);
 
   return (
-    <div className="space-y-5 pb-28">
+    <div className="space-y-6 pb-28">
       <div className="flex items-center justify-between px-1">
-        <h2 className="font-display text-base font-bold text-white">Passport Journey</h2>
-        <span className="rounded-full border-2 border-navy-700 bg-navy-900 px-2.5 py-0.5 font-mono text-[10px] font-bold text-emerald-light">
-          {completedNodeIds.length}/12 CLEARED
+        <h2 className="font-display text-lg font-bold text-slate-800">Your Journey</h2>
+        <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 font-mono text-[10px] font-bold text-emerald-600 border border-emerald-200">
+          {completedNodeIds.length}/12
         </span>
       </div>
 
@@ -49,64 +55,53 @@ export const JourneyPath: React.FC<JourneyPathProps> = ({
         const cleared = nodes.filter((node) => completedNodeIds.includes(node.id)).length;
         if (!meta) return null;
 
+        const style = TIER_STYLES[tierId] || TIER_STYLES.tourist;
+
         return (
-          <section key={tierId} className="space-y-2">
-            {/* Tactile tier banner */}
-            <div
-              className="tactile-pill flex items-center justify-between rounded-2xl px-3 py-2"
-              style={{ borderColor: `${meta.accent}55`, borderBottomColor: `${meta.accent}99` }}
-            >
+          <section key={tierId} className="space-y-3">
+            <div className={`flex items-center justify-between rounded-2xl p-2 shadow-sm border border-stone-200 ${style.bg}`}>
               <div className="flex items-center gap-2">
-                <span
-                  className="flex h-7 w-7 items-center justify-center rounded-xl border-2 border-b-4 border-navy-950 font-mono text-[10px] font-bold text-navy-950"
-                  style={{ background: meta.accent }}
-                >
-                  0{TIER_LIST.indexOf(meta) + 1}
+                <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-white border border-stone-200 font-mono text-[10px] font-bold text-slate-600">
+                  {TIER_LIST.indexOf(meta) + 1}
                 </span>
-                <div>
-                  <h3 className="font-display text-sm font-bold leading-none text-white">{meta.title}</h3>
-                  <p className="mt-0.5 text-[10px] text-slate-400">{meta.subtitle}</p>
-                </div>
+                <h3 className={`font-display text-sm font-bold ${style.text}`}>{meta.title}</h3>
               </div>
-              <span className="font-mono text-[11px] font-bold" style={{ color: meta.accent }}>
+              <span className={`font-mono text-[11px] font-bold ${style.text}`}>
                 {cleared}/3
               </span>
             </div>
 
-            {/* Winding trail canvas */}
-            <div className="relative h-[340px] w-full">
+            <div className="relative mx-auto h-[330px] w-[320px]">
               <svg
                 className="pointer-events-none absolute inset-0 h-full w-full"
-                viewBox="0 0 300 340"
-                preserveAspectRatio="none"
+                viewBox="0 0 320 330"
                 aria-hidden="true"
               >
                 <path
                   d={CONNECTOR_D}
                   fill="none"
-                  stroke="#3B5587"
-                  strokeWidth="5"
+                  stroke="#CBD5E1"
+                  strokeWidth="6"
+                  strokeDasharray="2 14"
                   strokeLinecap="round"
-                  strokeDasharray="1 11"
-                  vectorEffect="non-scaling-stroke"
                 />
               </svg>
 
               {nodes.map((node, i) => {
-                const coord = NODE_COORDS[i];
+                const coord = NODE_COORDS[i % NODE_COORDS.length];
                 const status = getJourneyStatus(node.id, completedNodeIds);
                 return (
                   <div
                     key={node.id}
                     className="absolute -translate-x-1/2 -translate-y-1/2"
-                    style={{ left: `${(coord.x / 300) * 100}%`, top: `${(coord.y / 340) * 100}%` }}
+                    style={{ left: `${(coord.x / 320) * 100}%`, top: `${(coord.y / 330) * 100}%` }}
                   >
                     <JourneyNode
+                      title={node.title}
                       iconKey={node.iconKey}
                       status={status}
                       selected={selectedNodeId === node.id}
                       shaking={shakeId === node.id}
-                      label={`${node.title} (${status})`}
                       onPress={() => {
                         if (status === 'locked') {
                           setShakeId(node.id);

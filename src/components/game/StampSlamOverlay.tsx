@@ -20,13 +20,13 @@ export const StampSlamOverlay: React.FC<StampSlamOverlayProps> = ({ countryName,
             animate={{ scale: 1, rotate: -8, opacity: 1 }}
             exit={{ scale: 0.9, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 480, damping: 20 }}
-            className="relative flex h-44 w-44 flex-col items-center justify-center rounded-full border-[6px] border-dashed bg-navy-950/75 text-center shadow-2xl"
+            className="relative flex h-44 w-44 flex-col items-center justify-center rounded-full border-4 border-dashed bg-white/95 text-center shadow-lg"
             style={{ borderColor: color }}
           >
             <div className="absolute inset-3 rounded-full border-2 border-dashed" style={{ borderColor: color }} />
             <span className="font-mono text-[10px] font-black tracking-[0.2em] uppercase" style={{ color }}>Verified</span>
-            <span className="font-display text-3xl font-black tracking-tighter text-white">{passportCode}</span>
-            <span className="max-w-[120px] truncate text-xs font-bold uppercase text-slate-200">{countryName}</span>
+            <span className="font-display text-3xl font-black tracking-tighter" style={{ color }}>{passportCode}</span>
+            <span className="max-w-[120px] truncate text-xs font-bold uppercase text-slate-600">{countryName}</span>
             {[...Array(12)].map((_, i) => (
               <motion.div
                 key={i}

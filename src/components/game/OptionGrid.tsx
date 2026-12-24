@@ -17,7 +17,7 @@ export const OptionGrid: React.FC<OptionGridProps> = ({
       {options.map((opt, i) => {
         if (hiddenOpts.has(i)) {
           return (
-            <div key={opt} className="rounded-2xl border border-white/5 bg-navy-900/20 py-3.5 text-center text-xs text-slate-600 line-through">
+            <div key={opt} className="rounded-2xl border border-stone-200 bg-stone-50 py-3.5 text-center text-xs text-stone-400 line-through">
               {opt}
             </div>
           );
@@ -26,18 +26,18 @@ export const OptionGrid: React.FC<OptionGridProps> = ({
         const isCorrect = i === correctIndex;
         const styles = revealed
           ? isCorrect
-            ? 'border-emerald-dark bg-emerald/25 text-emerald-light'
+            ? 'bg-emerald-50 border-emerald-400 border-b-emerald-600 text-emerald-800'
             : selectedOpt === i
-            ? 'border-coral-dark bg-coral/25 text-coral-light'
-            : 'border-white/5 bg-navy-900/40 text-slate-500'
-          : 'border-white/12 bg-navy-900 text-white hover:border-gold/40';
+            ? 'bg-red-50 border-red-400 border-b-red-600 text-red-800'
+            : 'bg-stone-100 border-stone-200 text-stone-400'
+          : 'bg-white border-stone-200 border-b-stone-300 text-slate-800 hover:border-sky-300 hover:bg-sky-50/40';
 
         return (
           <button
             key={opt}
             disabled={revealed}
             onClick={() => onSelect(i)}
-            className={`rounded-2xl border-2 border-b-4 px-3 py-3.5 text-xs font-bold transition active:translate-y-1 active:border-b-0 ${styles}`}
+            className={`rounded-2xl border-2 border-b-4 px-3.5 py-3.5 text-sm font-semibold shadow-card-sm active:translate-y-[3px] active:border-b-2 transition ${styles}`}
           >
             {opt}
           </button>
