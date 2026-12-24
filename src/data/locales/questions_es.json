@@ -1,0 +1,377 @@
+{
+  "t01": {
+    "prompt": "Un brillante disco solar carmesí centrado sobre seda blanca pura. ¿Qué nación selló este manifiesto?",
+    "clue": "Su nombre local significa literalmente 'Origen del Sol'.",
+    "explanation": "La bandera Nisshōki de Japón representa el sol naciente sobre el Pacífico: uno de los diseños más limpios de la Tierra.",
+    "options": ["Corea del Sur", "Japón", "Indonesia", "Tailandia"]
+  },
+  "t02": {
+    "prompt": "Toca Francia en el atlas: nuestro sospechoso huyó junto a la silueta de la torre Eiffel a lo largo del Sena.",
+    "clue": "Busca en Europa Occidental, limitando con España al sur y con Alemania al este.",
+    "explanation": "El clásico hexágono de Francia ancla Europa Occidental entre el Atlántico y el Mediterráneo."
+  },
+  "t03": {
+    "prompt": "¿Dónde pedir un capuchino después de las 11:00 a. m. te gana una mirada de reojo juguetona de cada barista?",
+    "clue": "Piensa en un espresso en la barra, Vespas y una península con forma de bota.",
+    "explanation": "En Italia, el café con leche es estrictamente un ritual del desayuno; después del almuerzo los locales pasan al espresso solo.",
+    "options": ["Grecia", "Italia", "Portugal", "Francia"]
+  },
+  "t04": {
+    "prompt": "Tres cruces históricas —Inglaterra, Escocia e Irlanda— superpuestas en una icónica bandera de la Unión. Nombra el país.",
+    "clue": "Los taxis con volante a la derecha y los autobuses rojos de dos pisos dominan su capital.",
+    "explanation": "La Union Jack fusiona la cruz roja de san Jorge, el aspa blanca de san Andrés y el aspa roja de san Patricio.",
+    "options": ["Australia", "Nueva Zelanda", "Reino Unido", "Noruega"]
+  },
+  "t05": {
+    "prompt": "Ubica a Brasil en el mapa para interceptar a un mensajero que cruza la cuenca del Amazonas.",
+    "clue": "Es la nación más grande de Sudamérica y da al océano Atlántico.",
+    "explanation": "Brasil ocupa casi la mitad de Sudamérica y comparte fronteras con 10 países vecinos."
+  },
+  "t06": {
+    "prompt": "Un sospechoso cruzó de Europa a Asia con un solo boleto de ferri sin salir de los límites de la ciudad. ¿Dónde está?",
+    "clue": "Busca vasos de té con forma de tulipán y el estrecho del Bósforo.",
+    "explanation": "Estambul, en Turquía, une Europa y Asia: los pasajeros cambian de continente a diario en ferri, puente o tren submarino.",
+    "options": ["Egipto", "Grecia", "Turquía", "Marruecos"]
+  },
+  "t07": {
+    "prompt": "Identifica a esta potencia del desierto que enmarca el delta del Nilo y el mar Rojo.",
+    "clue": "Su frontera noreste conecta África directamente con la península del Sinaí.",
+    "explanation": "Egipto ocupa la estratégica esquina del norte de África donde el canal de Suez enlaza Europa con Asia.",
+    "options": ["Marruecos", "Egipto", "Kenia", "Omán"]
+  },
+  "t08": {
+    "prompt": "Toca Australia: las señales aparecieron cerca del puerto de Sídney y el vasto Outback rojizo.",
+    "clue": "El país isla del tamaño de un continente situado al sureste de Indonesia.",
+    "explanation": "Australia es el continente más pequeño del mundo y el sexto país más grande por superficie total."
+  },
+  "t09": {
+    "prompt": "Solo dos naciones soberanas izan una bandera cuadrada. Señala la alpina con una cruz blanca sobre fondo carmesí.",
+    "clue": "Famosa por sus relojes de precisión, trenes de montaña y cuatro idiomas oficiales.",
+    "explanation": "La bandera cuadrada de Suiza (proporción 1:1) solo tiene par en la Ciudad del Vaticano entre los Estados soberanos.",
+    "options": ["Noruega", "Suiza", "Canadá", "Georgia"]
+  },
+  "t10": {
+    "prompt": "¿En qué país mediterráneo puedes ver cúpulas blancas y azules en los acantilados sobre el mar Egeo?",
+    "clue": "Su capital alberga la Acrópolis y los olivares cubren sus laderas.",
+    "explanation": "Grecia combina historia clásica con más de 6.000 islas repartidas por los mares Egeo y Jónico.",
+    "options": ["Italia", "Portugal", "Grecia", "Turquía"]
+  },
+  "t11": {
+    "prompt": "¿Qué museo parisino resguarda miles de tesoros, incluida la enigmática Mona Lisa?",
+    "clue": "Fue un palacio real y hoy es la galería de arte más visitada del mundo.",
+    "explanation": "El Louvre es el corazón de París y la casa por excelencia del patrimonio artístico mundial.",
+    "options": ["Reino Unido", "Francia", "Italia", "España"]
+  },
+  "t12": {
+    "prompt": "De guardia en el puerto de Nueva York, esta dama de cobre fue un regalo de Francia. ¿Qué nación la acoge hoy?",
+    "clue": "Conocida como la tierra de las oportunidades, con cincuenta estados diversos.",
+    "explanation": "La Estatua de la Libertad es un símbolo perdurable de libertad ubicado en los Estados Unidos.",
+    "options": ["Canadá", "Estados Unidos", "México", "Francia"]
+  },
+  "t13": {
+    "prompt": "Construido como monumento al amor eterno en Agra, este mausoleo de mármol blanco marfil define el horizonte de ¿qué país?",
+    "clue": "La democracia más grande del mundo, célebre por sus mercados de especias y el yoga.",
+    "explanation": "El Taj Mahal es una joya arquitectónica de la India mogol.",
+    "options": ["Pakistán", "India", "Bangladés", "Sri Lanka"]
+  },
+  "t14": {
+    "prompt": "Un oro dulce cosechado de árboles helados al final del invierno hace legendarios los panqueques de esta nación. ¿Dónde estamos?",
+    "clue": "Limita con Estados Unidos al sur y se caracteriza por sus inmensos bosques de arces.",
+    "explanation": "El jarabe de arce es el oro líquido de Canadá, producido principalmente en Quebec y Ontario.",
+    "options": ["EE. UU.", "Noruega", "Suecia", "Canadá"]
+  },
+  "t15": {
+    "prompt": "Tambores de samba, lentejuelas elaboradas y carrozas gigantes convergen en una fiesta callejera que paraliza Río de Janeiro. ¿Qué país es?",
+    "clue": "La mayor nación lusófona, hogar de la selva amazónica.",
+    "explanation": "El Carnaval es la celebración brasileña por excelencia del ritmo y el color.",
+    "options": ["Argentina", "Colombia", "Brasil", "Perú"]
+  },
+  "t16": {
+    "prompt": "Los buzos descienden al sistema de arrecifes de coral más grande del mundo, con más de 2.300 km. ¿Qué nación oceánica lo reclama?",
+    "clue": "Continente isla con canguros y una capital llamada Canberra.",
+    "explanation": "La Gran Barrera de Coral es una maravilla biológica situada frente a la costa de Queensland, en Australia.",
+    "options": ["Indonesia", "Filipinas", "Australia", "Nueva Zelanda"]
+  },
+  "v01": {
+    "prompt": "¡TRAMPA CLÁSICA DE BANDERAS! Fíjate bien en la franja junto al asta (lado izquierdo). ¿Qué nación es esta?",
+    "clue": "Aquí el verde está junto al asta (izquierda); Costa de Marfil lleva el naranja a la izquierda.",
+    "explanation": "Irlanda ondea Verde-Blanco-Naranja de izquierda a derecha. ¡Si la inviertes aterrizas por error en Costa de Marfil!",
+    "options": ["Costa de Marfil", "Irlanda", "Italia", "India"]
+  },
+  "v02": {
+    "prompt": "¡Otra trampa en espejo! El naranja se abraza al asta y el verde ondea en el borde derecho. Nombra a esta potencia del cacao.",
+    "clue": "Situada en África Occidental, limitando con Ghana y Liberia.",
+    "explanation": "Costa de Marfil (Côte d'Ivoire) coloca el naranja en el asta, mientras que Irlanda empieza con el verde.",
+    "options": ["Irlanda", "Italia", "Costa de Marfil", "Perú"]
+  },
+  "v03": {
+    "prompt": "Duelo de banderas gemelas: azul cobalto, amarillo y rojo. ¿A qué nación europea pertenece el tricolor vertical de azul ligeramente más claro?",
+    "clue": "Hogar de los montes Cárpatos y Transilvania.",
+    "explanation": "La bandera de Rumanía es casi idéntica a la de Chad; Chad usa un azul índigo más oscuro en la franja izquierda.",
+    "options": ["Chad", "Rumanía", "Francia", "Georgia"]
+  },
+  "v04": {
+    "prompt": "Encuentra la diferencia: pabellón azul oscuro, la Union Jack en la esquina y CUATRO estrellas rojas con borde blanco. ¿Qué país es?",
+    "clue": "La bandera de Australia lleva 6 estrellas blancas, incluida una enorme Estrella de la Mancomunidad de 7 puntas.",
+    "explanation": "Nueva Zelanda ondea 4 estrellas de centro rojo por la Cruz del Sur, sin la gran estrella de la Mancomunidad bajo la Union Jack.",
+    "options": ["Australia", "Nueva Zelanda", "Reino Unido", "Islandia"]
+  },
+  "v05": {
+    "prompt": "¡Trampa de etiqueta! ¿Dónde dejar una generosa propina en efectivo en un restaurante suele resultar confuso o incluso algo descortés?",
+    "clue": "Aquí tampoco claves nunca los palillos en vertical dentro del cuenco de arroz.",
+    "explanation": "En Japón, la hospitalidad de primer nivel ya viene incluida en el precio: el personal puede perseguirte por la calle para devolverte el dinero 'olvidado'.",
+    "options": ["Estados Unidos", "Egipto", "Japón", "Canadá"]
+  },
+  "v06": {
+    "prompt": "¿En qué país tocarle la cabeza a un desconocido —o apuntar con las plantas de los pies a una estatua de Buda— es una grave falta de respeto?",
+    "clue": "Su bulliciosa capital se asienta junto al río Chao Phraya y sirve picante sopa tom yum.",
+    "explanation": "En la cultura tailandesa, la cabeza es la parte más sagrada del cuerpo y los pies la más baja.",
+    "options": ["Tailandia", "Corea del Sur", "Marruecos", "Brasil"]
+  },
+  "v07": {
+    "prompt": "¿Qué nación posee una costa inconfundible con forma de bota de tacón pateando una isla triangular?",
+    "clue": "Dos microestados —San Marino y la Ciudad del Vaticano— están completamente dentro de sus fronteras.",
+    "explanation": "La península de Italia se adentra en el Mediterráneo con Sicilia posada justo en la punta.",
+    "options": ["Grecia", "Chile", "Italia", "Noruega"]
+  },
+  "v08": {
+    "prompt": "Dos franjas llamativas: rojo arriba y blanco abajo (proporción 2:3 más ancha que el 4:5 de Mónaco). Identifica a este gigante insular.",
+    "clue": "Se extiende sobre el ecuador entre los océanos Índico y Pacífico.",
+    "explanation": "La Sang Saka Merah Putih de Indonesia comparte colores con Mónaco; solo su proporción más ancha la delata.",
+    "options": ["Polonia", "Indonesia", "Suiza", "Perú"]
+  },
+  "v09": {
+    "prompt": "Revisa la silueta en el radar. Fiordos profundos y escarpados abrazan el borde occidental de Escandinavia. ¿Quién es?",
+    "clue": "Su vecina Suecia se extiende con suavidad al este; su capital es Oslo.",
+    "explanation": "La costa esculpida de Noruega cruza el círculo polar ártico, custodiando célebres fiordos y auroras boreales.",
+    "options": ["Islandia", "Noruega", "Canadá", "Chile"]
+  },
+  "v10": {
+    "prompt": "Recibe siempre una tarjeta de presentación o una bebida con DOS manos, y nunca escribas el nombre de alguien en tinta roja. ¿Qué nación?",
+    "clue": "Su capital llena de neón, Seúl, descansa junto al río Han.",
+    "explanation": "En Corea del Sur, la tinta roja se reserva tradicionalmente para escribir el nombre de personas fallecidas, una trampa cultural clara.",
+    "options": ["Corea del Sur", "India", "Argentina", "Portugal"]
+  },
+  "v11": {
+    "prompt": "Más allá del sushi, esta ceremonia del té verde en polvo celebra la atención plena y la armonía. ¿Qué nación la perfeccionó?",
+    "clue": "Asociada habitualmente con el budismo zen y las casas de té tradicionales.",
+    "explanation": "El matcha japonés se muele meticulosamente y se bate hasta lograr espuma para su consumo ceremonial.",
+    "options": ["China", "Japón", "Vietnam", "Corea"]
+  },
+  "v12": {
+    "prompt": "Aunque el helado es universal, la versión artesanal más densa y cremosa nacida en Florencia es pura tradición aquí. Nombra el país.",
+    "clue": "Se sirve en conos o tarrinas y prioriza ingredientes naturales como el pistacho y la avellana.",
+    "explanation": "El gelato italiano se distingue del helado convencional por tener menos grasa y menos aire incorporado.",
+    "options": ["España", "Italia", "Francia", "Austria"]
+  },
+  "v13": {
+    "prompt": "Tartaletas cremosas de natilla espolvoreadas con canela, horneadas en hornos centenarios en Belém. ¿Qué nación marítima las creó?",
+    "clue": "Los pastéis de nata son un clásico querido en los cafés de Lisboa.",
+    "explanation": "El pastel de nata nació de manos de los monjes del monasterio de los Jerónimos en Portugal.",
+    "options": ["España", "Portugal", "Italia", "Brasil"]
+  },
+  "v14": {
+    "prompt": "Láminas finísimas de masa filo con capas de miel y pistachos definen la repostería de ¿qué enclave transcontinental?",
+    "clue": "A menudo se sirve acompañado de un intenso café turco.",
+    "explanation": "La baklava es un pilar de la cultura del postre en toda Turquía y el Levante.",
+    "options": ["Grecia", "Irán", "Siria", "Turquía"]
+  },
+  "v15": {
+    "prompt": "Pasión, tensión y un abrazo dramático definen el baile rítmico nacido en los puertos de Buenos Aires. ¿Qué nación es?",
+    "clue": "Caracterizado por movimientos improvisados y melancólicas melodías de bandoneón.",
+    "explanation": "El tango surgió del crisol de inmigrantes en las ciudades portuarias de Argentina.",
+    "options": ["Brasil", "Uruguay", "Chile", "Argentina"]
+  },
+  "v16": {
+    "prompt": "Verduras fermentadas guardadas en tinajas de barro desde tiempos antiguos son el alma de cada comida en ¿qué nación de Asia Oriental?",
+    "clue": "El kimchi existe en cientos de variedades más allá de la col china.",
+    "explanation": "El kimchi es esencial en la identidad y la tradición alimentaria coreana en toda la península.",
+    "options": ["China", "Japón", "Corea del Sur", "Tailandia"]
+  },
+  "f01": {
+    "prompt": "Descifra esta visa de entrada del Himalaya manchada. ¿Qué reino custodia este sello?",
+    "clue": "Mide el progreso mediante la Felicidad Nacional Bruta en lugar del mero PIB.",
+    "explanation": "El código aeroportuario PBH de Bután corresponde al valle de Paro, escondido en el Himalaya oriental.",
+    "options": ["Nepal", "Bután", "Mongolia", "India"]
+  },
+  "f02": {
+    "prompt": "Coloca tu pin de rastreo directamente sobre Tokio, Japón, el área metropolitana más poblada del mundo.",
+    "clue": "Borde oriental de la isla de Honshu, frente a la bahía de Tokio en la vertiente del Pacífico.",
+    "explanation": "Tokio ancla la llanura de Kanto en Honshu (35,68° N, 139,65° E)."
+  },
+  "f03": {
+    "prompt": "Una visa digital e-Residency activó una alerta en el servidor de la Agencia. Descifra la nación báltica tras esta entrada.",
+    "clue": "Su capital, Tallin, está justo al otro lado del golfo de Finlandia frente a Helsinki.",
+    "explanation": "Estonia fue pionera en la e-Residency nacional y el voto en línea, convirtiendo a TLL en el bastión digital de Europa.",
+    "options": ["Noruega", "Islandia", "Estonia", "Georgia"]
+  },
+  "f04": {
+    "prompt": "Coloca tu pin en Estambul, Turquía, justo donde Europa y Asia se separan a través del Bósforo.",
+    "clue": "Extremo noroeste de Turquía, entre el mar Negro y el mar de Mármara.",
+    "explanation": "Estambul se ubica en 41,01° N, 28,98° E, uniendo Tracia y Anatolia."
+  },
+  "f05": {
+    "prompt": "¡Permiso portuario del Golfo interceptado! ¿Qué sultanato supervisa este sello carmesí?",
+    "clue": "Se ubica en el extremo sureste de la península arábiga junto al estrecho de Ormuz.",
+    "explanation": "El exclave de Musandam y la capital, Mascate, permiten a Omán controlar rutas marítimas vitales en el mar Arábigo.",
+    "options": ["Marruecos", "Egipto", "Omán", "Kenia"]
+  },
+  "f06": {
+    "prompt": "Marca El Cairo, Egipto, justo al sur del delta del Nilo con forma de abanico.",
+    "clue": "Sigue la costa mediterránea del norte de África hacia el este rumbo al Sinaí.",
+    "explanation": "El Cairo descansa en el vértice del delta del Nilo (30,04° N, 31,24° E)."
+  },
+  "f07": {
+    "prompt": "Descifra este sello fronterizo del Cáucaso hallado dentro de una caja de ánforas de arcilla.",
+    "clue": "Encajado entre el mar Negro y el corredor del Caspio; su capital es Tiflis.",
+    "explanation": "La vinificación en vasijas de barro qvevri en Georgia se remonta a unos 8.000 años.",
+    "options": ["Georgia", "Grecia", "Rumanía", "Turquía"]
+  },
+  "f08": {
+    "prompt": "Coloca tu pin de rastreo en Río de Janeiro, a lo largo de la amplia curva atlántica de Brasil.",
+    "clue": "Costa sureste de Brasil, bastante al sur de la desembocadura del Amazonas.",
+    "explanation": "Río de Janeiro se resguarda frente a la bahía de Guanabara (-22,91° S, -43,17° O)."
+  },
+  "f09": {
+    "prompt": "El radar fijó una compacta república sudamericana enclavada entre Brasil y Argentina. Nómbrala.",
+    "clue": "Su capital, Montevideo, se asoma al amplio estuario del Río de la Plata.",
+    "explanation": "Uruguay es la segunda nación soberana más pequeña de Sudamérica y organizó el primer Mundial en 1930.",
+    "options": ["Chile", "Uruguay", "Portugal", "Perú"]
+  },
+  "f10": {
+    "prompt": "Solo una bandera en la Tierra se niega a ser rectangular: dos triángulos carmesí superpuestos con borde azul. Nómbrala.",
+    "clue": "Alberga el monte Everest en su frontera norte.",
+    "explanation": "La bandera de doble banderín de Nepal representa el Himalaya y dos linajes gobernantes históricos.",
+    "options": ["Bután", "Nepal", "India", "Tailandia"]
+  },
+  "f11": {
+    "prompt": "En lo profundo de la meseta de Guiza, tres colosales estructuras son las únicas supervivientes de las Siete Maravillas del Mundo Antiguo. ¿Qué nación las protege?",
+    "clue": "Situada en el noreste de África, regida por las corrientes del Nilo.",
+    "explanation": "Las Grandes Pirámides de Guiza son logros monumentales de la ingeniería egipcia.",
+    "options": ["Sudán", "Jordania", "Egipto", "Libia"]
+  },
+  "f12": {
+    "prompt": "En la cima rocosa de la Acrópolis, un templo dedicado a Atenea contempla Atenas. ¿Qué cuna de la democracia es esta?",
+    "clue": "Territorio balcánico definido por las costas del Egeo y el espíritu olímpico.",
+    "explanation": "El Partenón es la joya máxima de la arquitectura griega clásica.",
+    "options": ["Italia", "Grecia", "Chipre", "Turquía"]
+  },
+  "f13": {
+    "prompt": "Los glaciares tallaron profundamente las costas de granito, creando ensenadas de paredes escarpadas sobre aguas turquesas. ¿Qué reino nórdico es?",
+    "clue": "Su accidentado litoral es muchísimo más largo de lo que sugiere una línea recta.",
+    "explanation": "Los fiordos de Noruega son maravillas geológicas excavadas por glaciares prehistóricos.",
+    "options": ["Dinamarca", "Finlandia", "Islandia", "Noruega"]
+  },
+  "f14": {
+    "prompt": "Cortinas celestiales de verde esmeralda y violeta ondean en un cielo iluminado por cráteres volcánicos y géiseres humeantes. ¿Qué nación insular es?",
+    "clue": "Conocida como la tierra del fuego y el hielo.",
+    "explanation": "La combinación islandesa de auroras boreales y actividad volcánica crea un paisaje surrealista.",
+    "options": ["Groenlandia", "Islas Feroe", "Islandia", "Noruega"]
+  },
+  "f15": {
+    "prompt": "Miles de ñus truenan por las sabanas doradas en una peregrinación estacional observada cerca de las alturas del Serengueti. ¿Qué nación?",
+    "clue": "Situada en África Oriental, famosa por sus enormes reservas de fauna salvaje.",
+    "explanation": "El Masái Mara en Kenia acoge cada año la épica Gran Migración.",
+    "options": ["Tanzania", "Uganda", "Etiopía", "Kenia"]
+  },
+  "f16": {
+    "prompt": "Llanuras de grava azotadas por el viento y arenas cantoras se extienden por el interior de ¿qué imperio nómada de jinetes?",
+    "clue": "Situada entre dos gigantes: Rusia y China.",
+    "explanation": "El desierto de Gobi domina las regiones meridionales de Mongolia.",
+    "options": ["Kazajistán", "Uzbekistán", "Mongolia", "Kirguistán"]
+  },
+  "m01": {
+    "prompt": "REGLA CRÍPTICA: 'Nunca tires de la cadena ruidosa del piso ni cortes el césped en domingo: tu vecino podría denunciarte'. ¿Dónde?",
+    "clue": "El orden alpino se toma en serio: estrictas horas de silencio Ruhestunden rigen el país.",
+    "explanation": "Suiza aplica una legendaria etiqueta de silencio dominical (Ruhezeit) en sus cantones residenciales.",
+    "options": ["Noruega", "Suiza", "Estonia", "Islandia"]
+  },
+  "m02": {
+    "prompt": "¡RADAR ROTADO! Esta silueta finísima ha girado 115° respecto al norte real. ¡Identifícala antes de que se agote el tiempo!",
+    "clue": "La franja norte-sur más larga del mundo, encajada entre los Andes y el Pacífico.",
+    "explanation": "Chile se extiende 4.270 km, desde el desierto de Atacama hasta la gélida Tierra del Fuego.",
+    "options": ["Noruega", "Perú", "Chile", "Japón"]
+  },
+  "m03": {
+    "prompt": "DESPLIEGUE DE ALTO RIESGO: Marca Cusco / Machu Picchu en lo profundo de los Andes del sur de Perú.",
+    "clue": "Centro-sur de Perú, tierra adentro desde la costa del Pacífico y al oeste de Bolivia.",
+    "explanation": "Machu Picchu se alza sobre el Valle Sagrado cerca de Cusco (-13,16° S, -72,55° O)."
+  },
+  "m04": {
+    "prompt": "PISTA CALLEJERA: 'Algunos revisan una app oficial antes de tener una cita para confirmar que no son parientes, y las casas se calientan con tuberías de lava'.",
+    "clue": "Isla subártica a caballo entre dos placas tectónicas que se separan.",
+    "explanation": "Islandia depende en gran medida de la calefacción geotérmica y tiene una población pequeña y muy emparentada.",
+    "options": ["Noruega", "Islandia", "Canadá", "Estonia"]
+  },
+  "m05": {
+    "prompt": "¡RADAR ROTADO! Girada 140°: este rectángulo del Atlántico occidental exporta la mitad del corcho natural del planeta.",
+    "clue": "Comparte la península ibérica exclusivamente con España.",
+    "explanation": "Portugal ocupa la soleada franja occidental de Iberia, anclada por Lisboa y Oporto.",
+    "options": ["Portugal", "Uruguay", "Irlanda", "Omán"]
+  },
+  "m06": {
+    "prompt": "SELLO CLASIFICADO: Descifra esta entrada de estepa donde los caballos superan en número a los humanos en llanuras sin vallas.",
+    "clue": "Sin salida al mar entre Rusia y China; su capital promedia -20 °C en enero.",
+    "explanation": "Ulán Bator, en Mongolia, es la capital nacional más fría de la Tierra y la puerta al desierto de Gobi.",
+    "options": ["Bután", "Mongolia", "Chad", "Nepal"]
+  },
+  "m07": {
+    "prompt": "MARCA DE PRECISIÓN: Señala Nairobi, Kenia, la capital del safari justo junto al ecuador.",
+    "clue": "África Oriental, tierra adentro desde la costa del océano Índico y al sur de Etiopía.",
+    "explanation": "Nairobi se sitúa en las verdes tierras altas de Kenia, justo al sur del ecuador (-1,29° S, 36,82° E)."
+  },
+  "m08": {
+    "prompt": "REGLA CRÍPTICA: 'Nunca cebes el mate removiéndolo a medias: devuelve la bombilla enseguida sin decir gracias hasta que termines'.",
+    "clue": "Decir 'gracias' en Buenos Aires indica que ya no quieres otra cebada.",
+    "explanation": "En el ritual argentino de la yerba mate, 'gracias' pone fin a tu turno en la ronda.",
+    "options": ["Brasil", "Argentina", "Portugal", "Marruecos"]
+  },
+  "m09": {
+    "prompt": "¡RADAR ROTADO! Girada 200°: ¿qué reino norteafricano se encuentra a solo 14 km de Europa al otro lado del estrecho?",
+    "clue": "Olas del Atlántico por un lado y dunas del Sáhara tras la cordillera del Atlas.",
+    "explanation": "Marruecos custodia el estrecho de Gibraltar frente al sur de España.",
+    "options": ["Egipto", "Marruecos", "Kenia", "Omán"]
+  },
+  "m10": {
+    "prompt": "TRAMPA DEL JEFE FINAL: Un azul índigo más oscuro junto al asta distingue a esta nación de África Central de Rumanía. ¡Nómbrala!",
+    "clue": "Sin litoral en el corazón del Sahel, lleva el nombre de un histórico lago en retroceso.",
+    "explanation": "El tricolor índigo-amarillo-rojo de Chad desató en 2004 una célebre disputa ante la ONU por su similitud con la bandera de Rumanía.",
+    "options": ["Rumanía", "Chad", "Costa de Marfil", "Georgia"]
+  },
+  "m11": {
+    "prompt": "Escondida entre las nubes andinas, una ciudadela de piedra seca se alza como la obra maestra perdida del Imperio inca. ¿Qué nación?",
+    "clue": "Ubicada en las tierras altas del suroeste de Sudamérica.",
+    "explanation": "Machu Picchu sigue siendo el sitio arqueológico más famoso de Perú.",
+    "options": ["Bolivia", "Chile", "Perú", "Ecuador"]
+  },
+  "m12": {
+    "prompt": "Desde las orillas del Ganges hasta los áshrams de Rishikesh, aquí nació la práctica de unir mente y cuerpo. ¿Qué nación?",
+    "clue": "La cuna de la filosofía védica y la iluminación espiritual.",
+    "explanation": "El yoga se originó en la antigua India como una disciplina física y mental holística.",
+    "options": ["Nepal", "Tailandia", "India", "Camboya"]
+  },
+  "m13": {
+    "prompt": "Colgado de un acantilado a 3.000 metros de altura, el monasterio del 'Nido del Tigre' recibe a los peregrinos en el Reino del Dragón. Nombra el país.",
+    "clue": "En lo alto del Himalaya oriental, célebre por evitar la modernización acelerada.",
+    "explanation": "Paro Taktsang es un sagrado sitio budista en Bután.",
+    "options": ["Nepal", "Bután", "Región tibetana", "Birmania"]
+  },
+  "m14": {
+    "prompt": "Enterrado bajo tierra en vasijas qvevri, aquí se fermenta vino desde hace más de 8.000 años. ¿Qué joya del Cáucaso es esta?",
+    "clue": "Cerca del mar Negro, mezcla tradiciones europeas y asiáticas.",
+    "explanation": "Georgia es ampliamente reconocida como la cuna de la viticultura.",
+    "options": ["Armenia", "Azerbaiyán", "Georgia", "Rusia"]
+  },
+  "m15": {
+    "prompt": "Antiguas caravanas transportaban resinas aromáticas desde Dhofar hasta las cortes de Roma y Persia. ¿Qué sultanato moderno preserva esta ruta?",
+    "clue": "Controla la entrada estratégica al golfo Pérsico.",
+    "explanation": "Omán es históricamente célebre por producir el incienso de más alta calidad.",
+    "options": ["EAU", "Arabia Saudita", "Catar", "Omán"]
+  },
+  "m16": {
+    "prompt": "Entre los Andes y el mar se extiende el lugar no polar más árido de la Tierra, donde los astrónomos observan cielos perfectamente despejados. ¿Qué nación?",
+    "clue": "Geografía extremadamente estrecha que recorre Sudamérica en vertical.",
+    "explanation": "El desierto de Atacama, en Chile, casi no recibe lluvia, lo que lo hace ideal para los telescopios.",
+    "options": ["Perú", "Bolivia", "Argentina", "Chile"]
+  }
+}

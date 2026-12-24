@@ -1,16 +1,18 @@
 # CLAUDE.md — City Detective
 
-Offline-first, mobile-first geography, culture-trap & passport-detective game (English UI, Google Play target, zero paid backend).
+Offline-first, mobile-first geography, culture-trap & passport-detective game (8 languages, Google Play target, zero paid backend).
 
 ## Stack
-- React 18 + TypeScript + Vite 6 + Tailwind CSS 3
-- Framer Motion (tactile spring juice), `lucide-react` (utility icons)
+- React 18 + TypeScript + Vite 6 + Tailwind CSS 3 + Capacitor 6 (Android APK & native widgets)
+- Framer Motion (tactile spring juice), `lucide-react` (utility icons), `canvas-confetti` (combos, victory & chest bursts)
 - `d3-geo` + `topojson-client` + `world-atlas` (offline SVG world map & silhouettes)
 - `three` + `@react-three/fiber` v8 + `@react-three/drei` v9 (lazy-loaded **only** inside Charm 3D Inspector)
 - Web Audio API synthesizer (`src/services/soundService.ts`, legacy alias `audioService.ts`) — zero external MP3s
 
 ## Architecture
-- `src/data/*.json` — All game content (questions, countries, charms, ranks, hints, mascot lines, journey nodes). **Never hardcode content in React components.**
+- `src/data/*.json` — All game content (64 questions, 30 journey nodes / 6 units, countries, charms, ranks, hints, mascot lines). **Never hardcode content in React components.**
+- `src/data/locales/` — `ui.json` (8 locales: EN/TR/ES/DE/FR/PT/JA/KO) + lazy `questions_{tr,es,de,fr,pt,ja,ko}.json`
+- `src/types/` — `game.ts` (domain models) and `i18n.ts` (`LocaleCode`, `LocalizedQuestionFields`)
 - `src/services/*.ts` — Isolated logic layers:
   - `storageService.ts` — LocalStorage + `CloudSaveAdapter` stub (Google Play Games Saved Games ready)
   - `billingService.ts` — Mock instant-unlock store (`// TODO: Replace with Google Play Billing / RevenueCat before production release`)
@@ -18,9 +20,13 @@ Offline-first, mobile-first geography, culture-trap & passport-detective game (E
   - `heartsService.ts` — 5-heart passive regen (25 min/heart)
   - `streakService.ts` — Daily streak, Streak Freeze, mascot mood (`idle` | `happy` | `suspicious` | `angry`)
   - `gameEngine.ts` — Case builder, Haversine pin-drop scoring, XP/rank, charm drops
-  - `soundService.ts` — Synthesized SFX with persisted mute flag (`audioService.ts` re-exports legacy names)
-- `src/context/GameContext.tsx` — Thin state provider connecting services to UI (incl. journey node progress)
+  - `i18nService.ts` — Locale lookup (`t()`), lazy localized question loader & merge helper
+  - `confettiService.ts` — `canvas-confetti` presets for combo streaks, case victory & chest unlocks
+  - `notificationService.ts` — Owl reminder scheduling & Android widget bridge sync (`WidgetBridgePlugin`)
+  - `soundService.ts` — Synthesized SFX with pitch-scaled combo chimes & persisted mute flag (`audioService.ts` alias)
+- `src/context/GameContext.tsx` — Thin state provider connecting services to UI (incl. journey, daily quests, locale & reminders)
 - `src/components/` — Organized by domain: `ui/`, `layout/`, `modals/`, `home/`, `map/`, `game/`, `passport/`, `charms/`, `shop/`
+- `android/app/src/main/` — Native Android app + home screen widget (`CityDetectiveWidgetProvider.java`, `WidgetBridgePlugin.java`, widget XMLs)
 - `public/assets/art/` — Studio 3D WebP mascot & charm renders; `.glb` models in `public/assets/charms/`
 
 ## Strict Token-Saving Rules

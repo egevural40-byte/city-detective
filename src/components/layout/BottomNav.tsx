@@ -5,20 +5,20 @@ import { useGame } from '../../context/GameContext';
 import { playClick } from '../../services/soundService';
 import type { GameTab } from '../../types/game';
 
-const TABS: { id: GameTab; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { id: 'play', label: 'Play', icon: Compass },
-  { id: 'map', label: 'Map', icon: MapIcon },
-  { id: 'passport', label: 'Passport', icon: BookOpen },
-  { id: 'shop', label: 'Shop', icon: ShoppingBag },
+const TABS: { id: GameTab; labelKey: string; icon: React.ComponentType<{ className?: string }> }[] = [
+  { id: 'play', labelKey: 'navPlay', icon: Compass },
+  { id: 'map', labelKey: 'navMap', icon: MapIcon },
+  { id: 'passport', labelKey: 'navPassport', icon: BookOpen },
+  { id: 'shop', labelKey: 'navShop', icon: ShoppingBag },
 ];
 
 export const BottomNav: React.FC = () => {
-  const { activeTab, setActiveTab } = useGame();
+  const { activeTab, setActiveTab, t } = useGame();
 
   return (
     <nav className="safe-bottom fixed bottom-0 left-0 right-0 z-30 px-3 pb-2 pointer-events-none">
       <div className="pointer-events-auto mx-auto grid max-w-md grid-cols-4 gap-1 rounded-2xl border border-stone-200/90 bg-white/95 p-1.5 shadow-dock backdrop-blur-md">
-        {TABS.map(({ id, label, icon: Icon }) => {
+        {TABS.map(({ id, labelKey, icon: Icon }) => {
           const active = activeTab === id;
           return (
             <motion.button
@@ -39,7 +39,7 @@ export const BottomNav: React.FC = () => {
               >
                 <Icon className={`h-5 w-5 ${active ? 'text-emerald-700' : 'text-slate-400'}`} />
               </motion.span>
-              <span className="mt-1">{label}</span>
+              <span className="mt-1">{t(labelKey)}</span>
             </motion.button>
           );
         })}

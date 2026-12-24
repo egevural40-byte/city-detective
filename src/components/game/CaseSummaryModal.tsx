@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Award, Gem, Sparkles, Trophy } from 'lucide-react';
+import { useGame } from '../../context/GameContext';
+import { confettiService } from '../../services/confettiService';
 import { ALL_CHARMS } from '../../services/gameEngine';
 import type { CaseSummaryResult } from '../../types/game';
 import { CharmArtwork } from '../ui/CharmArtwork';
@@ -15,7 +17,11 @@ interface CaseSummaryModalProps {
 }
 
 export const CaseSummaryModal: React.FC<CaseSummaryModalProps> = ({ summary, onInspectCharm, onClose }) => {
-  useEffect(() => { playStampSlam(); }, []);
+  const { t } = useGame();
+  useEffect(() => {
+    playStampSlam();
+    confettiService.fireVictoryConfetti();
+  }, []);
   const newCharms = summary.newCharms.map(id => ALL_CHARMS.find(c => c.id === id)).filter(Boolean) as typeof ALL_CHARMS;
 
   return (
@@ -25,9 +31,9 @@ export const CaseSummaryModal: React.FC<CaseSummaryModalProps> = ({ summary, onI
           <motion.div
             initial={{ scale: 2.8, rotate: -22, opacity: 0 }} animate={{ scale: 1, rotate: -8, opacity: 1 }}
             transition={{ type: 'spring', stiffness: 480, damping: 20 }}
-            className="z-10 flex h-28 w-28 items-center justify-center rounded-full border-4 border-dashed border-emerald-600 bg-emerald-50/80 text-emerald-700 shadow-sm"
+            className="z-10 flex h-28 w-28 items-center justify-center rounded-full border-4 border-dashed border-emerald-600 bg-emerald-50/80 px-2 text-emerald-700 shadow-sm"
           >
-            <span className="font-display text-xs font-black uppercase tracking-tighter">Case<br/>Closed</span>
+            <span className="font-display text-xs font-black uppercase leading-tight tracking-tighter">{t('caseClosed')}</span>
           </motion.div>
           {[...Array(8)].map((_, i) => (
             <motion.div
@@ -39,9 +45,9 @@ export const CaseSummaryModal: React.FC<CaseSummaryModalProps> = ({ summary, onI
           ))}
         </div>
         <MascotSvg mood={summary.correctCount >= 3 ? 'happy' : 'suspicious'} size={80} className="mx-auto mb-2" />
-        <h2 className="font-display text-3xl font-black text-[#1E293B] mb-6">{summary.correctCount} / {summary.totalCount} Solved</h2>
+        <h2 className="font-display text-3xl font-black text-[#1E293B] mb-6">{summary.correctCount} / {summary.totalCount} {t('solved')}</h2>
         <div className="grid grid-cols-3 gap-3 mb-6">
-          {[ { icon: Award, val: summary.xpEarned, lab: 'XP', cls: 'bg-sky-50 text-sky-700' }, { icon: Sparkles, val: summary.charmsEarned, lab: 'Charms', cls: 'bg-emerald-50 text-emerald-700' }, { icon: Gem, val: summary.goldEarned, lab: 'Gold', cls: 'bg-amber-50 text-amber-700' } ].map((s, i) => (
+          {[ { icon: Award, val: summary.xpEarned, lab: t('xpLabel'), cls: 'bg-sky-50 text-sky-700' }, { icon: Sparkles, val: summary.charmsEarned, lab: t('charmsLabel'), cls: 'bg-emerald-50 text-emerald-700' }, { icon: Gem, val: summary.goldEarned, lab: t('goldLabel'), cls: 'bg-amber-50 text-amber-700' } ].map((s, i) => (
             <div key={i} className={`${s.cls} flex flex-col items-center justify-center p-3 rounded-2xl shadow-sm border border-white/50`}>
               <s.icon className="h-5 w-5" />
               <span className="font-mono text-lg font-black mt-1">+{s.val}</span>
@@ -51,12 +57,12 @@ export const CaseSummaryModal: React.FC<CaseSummaryModalProps> = ({ summary, onI
         </div>
         {summary.rankedUpTo && (
           <div className="mx-auto mb-6 flex items-center justify-center gap-2 p-3 rounded-2xl bg-amber-50 border border-amber-200 text-amber-800 font-black text-sm">
-            <Trophy className="h-4 w-4" /> RANK UP: {summary.rankedUpTo.title}
+            <Trophy className="h-4 w-4" /> {t('rankUp')} {summary.rankedUpTo.title}
           </div>
         )}
         {newCharms.length > 0 && (
           <div className="mb-6 p-3 rounded-2xl bg-stone-50 border border-stone-200">
-             <p className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-3">Unlocked Treasures</p>
+             <p className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-3">{t('unlockedTreasures')}</p>
              <div className="flex flex-wrap justify-center gap-2">
                {newCharms.map(c => (
                  <button key={c.id} onClick={() => onInspectCharm(c.id)} className="p-1.5 flex items-center gap-2 bg-white border border-stone-200 shadow-sm rounded-xl active:translate-y-0.5 transition-all">
@@ -67,7 +73,7 @@ export const CaseSummaryModal: React.FC<CaseSummaryModalProps> = ({ summary, onI
              </div>
           </div>
         )}
-        <TactileButton variant="emerald" size="lg" fullWidth onClick={onClose}>CONTINUE</TactileButton>
+        <TactileButton variant="emerald" size="lg" fullWidth onClick={onClose}>{t('continue')}</TactileButton>
       </motion.div>
     </motion.div>
   );

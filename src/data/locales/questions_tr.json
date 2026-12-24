@@ -1,0 +1,377 @@
+{
+  "t01": {
+    "prompt": "Saf beyaz ipek üzerine ortalanmış parlak kızıl bir güneş diski. Bu belgeyi hangi ulus damgaladı?",
+    "clue": "Yerel adı kelime anlamıyla 'Güneşin Doğduğu Yer' demektir.",
+    "explanation": "Japonya'nın Nisshōki bayrağı, Pasifik üzerinde yükselen güneşi tasvir eder; dünyadaki en sade tasarımlardan biridir.",
+    "options": ["Güney Kore", "Japonya", "Endonezya", "Tayland"]
+  },
+  "t02": {
+    "prompt": "Atlas üzerinden Fransa'ya dokunun; şüphelimiz Eyfel siluetini geçerek Seine nehri boyunca kaçtı.",
+    "clue": "Batı Avrupa'da, güneyde İspanya ve doğuda Almanya ile komşu olan yere bakın.",
+    "explanation": "Fransa'nın klasik altıgen şekli, Batı Avrupa'yı Atlantik ile Akdeniz arasında birbirine bağlar."
+  },
+  "t03": {
+    "prompt": "Sabah saat 11:00'den sonra cappuccino sipariş ettiğinizde tüm baristaların size imalı bakışlarını nereden alırsınız?",
+    "clue": "Ayakta içilen espressoları, Vespa'ları ve bot şeklinde bir yarımadayı düşünün.",
+    "explanation": "İtalya'da sütlü kahveler kesinlikle sabah ritüelleridir; öğle yemeğinden sonra yereller saf espressoya geçer.",
+    "options": ["Yunanistan", "İtalya", "Portekiz", "Fransa"]
+  },
+  "t04": {
+    "prompt": "Üç tarihi haç — İngiltere, İskoçya ve İrlanda — tek bir ikonik birlik sancağında katmanlanmış. Ülkenin adını söyleyin.",
+    "clue": "Başkentinde sağdan direksiyonlu taksiler ve kırmızı çift katlı otobüsler hakimdir.",
+    "explanation": "Union Jack; Aziz George'un kırmızı haçı, Aziz Andrew'un beyaz çaprazı ve Aziz Patrick'in kırmızı çaprazını birleştirir.",
+    "options": ["Avustralya", "Yeni Zelanda", "Birleşik Krallık", "Norveç"]
+  },
+  "t05": {
+    "prompt": "Amazon havzasını geçen bir kuryeyi yakalamak için haritada Brezilya'yı bulun.",
+    "clue": "Güney Amerika'nın en büyük ülkesidir ve Atlantik Okyanusu'na kıyısı vardır.",
+    "explanation": "Brezilya, Güney Amerika'nın neredeyse yarısını kaplar ve 10 komşu ülkeyle sınırı vardır."
+  },
+  "t06": {
+    "prompt": "Bir şüpheli, şehir sınırlarından çıkmadan tek bir feribot biletiyle Avrupa'dan Asya'ya geçti. Neredeler?",
+    "clue": "Lale şeklinde çay bardaklarına ve İstanbul Boğazı'na odaklanın.",
+    "explanation": "Türkiye'nin İstanbul şehri, Avrupa ve Asya'yı birbirine bağlar; insanlar günlük olarak feribot, köprü veya raylarla kıta değiştirir.",
+    "options": ["Mısır", "Yunanistan", "Türkiye", "Fas"]
+  },
+  "t07": {
+    "prompt": "Nil Deltası ve Kızıldeniz'i çevreleyen bu çöl gücünü tanımlayın.",
+    "clue": "Kuzeydoğu sınırı, Afrika'yı doğrudan Sina Yarımadası'na bağlar.",
+    "explanation": "Mısır, Süveyş Kanalı'nın Avrupa'yı Asya'ya bağladığı Kuzey Afrika'nın stratejik köşesinde yer alır.",
+    "options": ["Fas", "Mısır", "Kenya", "Umman"]
+  },
+  "t08": {
+    "prompt": "Avustralya'ya dokunun; sinyaller Sidney Limanı ve uçsuz bucaksız kırmızı Outbaсk yakınlarında tespit edildi.",
+    "clue": "Endonezya'nın güneydoğusunda yer alan kıta büyüklüğündeki ada ülkesi.",
+    "explanation": "Avustralya dünyanın en küçük kıtası ve toplam yüz ölçümü bakımından altıncı büyük ülkesidir."
+  },
+  "t09": {
+    "prompt": "Dünyada sadece iki egemen ülke kare bayrak kullanır. Kızıl zemin üzerine belirgin beyaz haçıyla Alplerdeki o ülkeyi bulun.",
+    "clue": "Hassas saatleri, dağ demiryolları ve dört resmi diliyle ünlüdür.",
+    "explanation": "İsviçre'nin kare sancağı (1:1 oran), egemen uluslar arasında sadece Vatikan ile benzerlik gösterir.",
+    "options": ["Norveç", "İsviçre", "Kanada", "Gürcistan"]
+  },
+  "t10": {
+    "prompt": "Hangi Akdeniz ülkesinde Ege Denizi'ne bakan, uçurum kenarlarındaki beyaz ve mavi kubbeli evleri görebilirsiniz?",
+    "clue": "Başkenti Akropolis'e ev sahipliği yapar ve tepeleri zeytinliklerle kaplıdır.",
+    "explanation": "Yunanistan, klasik tarihini Ege ve İyon denizlerine dağılmış 6.000'den fazla adayla birleştirir.",
+    "options": ["İtalya", "Portekiz", "Yunanistan", "Türkiye"]
+  },
+  "t11": {
+    "prompt": "Gizemli Mona Lisa dahil binlerce hazineye ev sahipliği yapan hangi Paris müzesinden bahsediyoruz?",
+    "clue": "Bir zamanlar kraliyet sarayıydı, şimdi ise dünyanın en çok ziyaret edilen sanat galerisi.",
+    "explanation": "Louvre, Paris'in kalbi ve küresel sanat mirasının nihai merkezidir.",
+    "options": ["Birleşik Krallık", "Fransa", "İtalya", "İspanya"]
+  },
+  "t12": {
+    "prompt": "New York Limanı'nda nöbet tutan bu bakır hanımefendi, Fransa'dan bir hediyeydi. Bugün ona hangi ulus ev sahipliği yapıyor?",
+    "clue": "Elli farklı eyaletiyle 'Fırsatlar Ülkesi' olarak bilinir.",
+    "explanation": "Özgürlük Heykeli, Amerika Birleşik Devletleri'nde bulunan ölümsüz bir özgürlük sembolüdür.",
+    "options": ["Kanada", "Amerika Birleşik Devletleri", "Meksika", "Fransa"]
+  },
+  "t13": {
+    "prompt": "Agra'da sonsuz aşkın anıtı olarak inşa edilen bu fildişi beyazı mermer mozole, hangi ülkenin siluetini tanımlar?",
+    "clue": "Baharat pazarları ve yogasıyla tanınan dünyanın en büyük demokrasisi.",
+    "explanation": "Tac Mahal, Babür Hindistanı'nın mimari bir mücevheridir.",
+    "options": ["Pakistan", "Hindistan", "Bangladeş", "Sri Lanka"]
+  },
+  "t14": {
+    "prompt": "Geç kışın buz tutmuş ağaçlardan toplanan tatlı altın, bu ulusun kreplerini efsanevi kılar. Neredeyiz?",
+    "clue": "Güneyde ABD ile sınırlıdır ve uçsuz bucaksız akçaağaç ormanlarıyla karakterizedir.",
+    "explanation": "Akçaağaç şurubu, ağırlıklı olarak Quebec ve Ontario'da üretilen Kanada'nın sıvı altınadır.",
+    "options": ["ABD", "Norveç", "İsveç", "Kanada"]
+  },
+  "t15": {
+    "prompt": "Samba davulları, gösterişli pullar ve devasa geçit arabaları, Rio de Janeiro'yu kapatan bir sokak partisinde buluşuyor. Burası hangi ülke?",
+    "clue": "Portekizce konuşulan en büyük ulustur ve Amazon yağmur ormanlarına ev sahipliği yapar.",
+    "explanation": "Karnaval, Brezilya'nın ritim ve renginin en temel kutlamasıdır.",
+    "options": ["Arjantin", "Kolombiya", "Brezilya", "Peru"]
+  },
+  "t16": {
+    "prompt": "Dalgıçlar 2.300 km'den fazla uzanan dünyanın en büyük mercan resifi sistemine dalıyor. Bunu hangi okyanus kıyılı ulus sahipleniyor?",
+    "clue": "Kanguruların olduğu ve başkenti Canberra olan ada kıtası.",
+    "explanation": "Büyük Bariyer Resifi, Avustralya'nın Queensland kıyılarında yer alan biyolojik bir mucizedir.",
+    "options": ["Endonezya", "Filipinler", "Avustralya", "Yeni Zelanda"]
+  },
+  "v01": {
+    "prompt": "KLASİK BAYRAK TUZAĞI! Bayrak direğinin yanındaki şeride (sol taraf) dikkatle bakın. Bu hangi ulustur?",
+    "clue": "Burada yeşil renk soldadır; Fildişi Sahili turuncuyu sola koyar.",
+    "explanation": "İrlanda, soldan sağa Yeşil-Beyaz-Turuncu renklerini taşır. Onu aynalarsanız yanlışlıkla Batı Afrika'daki Fildişi Sahili'ne düşersiniz!",
+    "options": ["Fildişi Sahili", "İrlanda", "İtalya", "Hindistan"]
+  },
+  "v02": {
+    "prompt": "Bir başka ayna tuzağı! Turuncu rengi sarıp sarmalamış, yeşil ise sağ kenarda dalgalanıyor. Bu kakao gücünün adını söyleyin.",
+    "clue": "Batı Afrika'da, Gana ve Liberya ile komşudur.",
+    "explanation": "Fildişi Sahili (Côte d'Ivoire) turuncuyu sola koyarken, İrlanda yeşil ile başlar.",
+    "options": ["İrlanda", "İtalya", "Fildişi Sahili", "Peru"]
+  },
+  "v03": {
+    "prompt": "İkiz bayrak düellosu: kobalt mavisi, sarı, kırmızı. Biraz daha açık mavi olan dikey üç renkli bayrak hangi Avrupa ulusuna aittir?",
+    "clue": "Karpat Dağları ve Transilvanya'nın evidir.",
+    "explanation": "Romanya'nın bayrağı Çad'ınkiyle neredeyse aynıdır; Çad sol bantta daha derin bir indigo mavisi kullanır.",
+    "options": ["Çad", "Romanya", "Fransa", "Gürcistan"]
+  },
+  "v04": {
+    "prompt": "Farkı görün: koyu mavi sancak, köşede Union Jack ve beyaz çerçeveli DÖRT kırmızı yıldız. Hangi ülke?",
+    "clue": "Avustralya'nın bayrağı, devasa 7 köşeli Milletler Yıldızı dahil olmak üzere 6 beyaz yıldız kullanır.",
+    "explanation": "Yeni Zelanda, Güney Haçı için 4 kırmızı merkezli yıldız taşır; Union Jack'in altında büyük bir Milletler Yıldızı yoktur.",
+    "options": ["Avustralya", "Yeni Zelanda", "Birleşik Krallık", "İzlanda"]
+  },
+  "v05": {
+    "prompt": "Görgü kuralları tuzağı! Restoranlarda cömert nakit bahşiş bırakmanın genellikle kafa karıştırıcı hatta hafifçe kaba kabul edildiği yer neresidir?",
+    "clue": "Ayrıca burada yemek çubuklarını pirinç kasesine dik şekilde saplamayın.",
+    "explanation": "Japonya'da üst düzey misafirperverlik fiyata dahildir; servis görevlileri 'unutulmuş' parayı geri vermek için sizi bloklarca kovalayabilir.",
+    "options": ["Amerika Birleşik Devletleri", "Mısır", "Japonya", "Kanada"]
+  },
+  "v06": {
+    "prompt": "Hangi ülkede yabancı birinin başına dokunmak veya ayak tabanlarınızı bir Buda heykeline yöneltmek ciddi bir gaf sayılır?",
+    "clue": "Hareketli başkenti Chao Phraya Nehri kıyısında yer alır ve acılı Tom Yum servis eder.",
+    "explanation": "Tay kültüründe baş vücudun en kutsal parçası, ayaklar ise en düşük kısmıdır.",
+    "options": ["Tayland", "Güney Kore", "Fas", "Brezilya"]
+  },
+  "v07": {
+    "prompt": "Hangi ulusun anında tanınabilen kıyı şeridi, üçgen bir adaya vuran topuklu bir ayakkabıya benzer?",
+    "clue": "İki mikro devlet — San Marino ve Vatikan Şehri — tamamen onun sınırları içinde yer alır.",
+    "explanation": "İtalya yarımadası, Sicilya'nın tam parmak ucunda konumlandığı Akdeniz'e doğru uzanır.",
+    "options": ["Yunanistan", "Şili", "İtalya", "Norveç"]
+  },
+  "v08": {
+    "prompt": "İki belirgin bant: üstte kırmızı, altta beyaz (Monako'nun 4:5 oranından daha geniş 2:3 oranı). Bu ada devini tanımlayın.",
+    "clue": "Hint ve Pasifik Okyanusları arasında ekvatorda yer alır.",
+    "explanation": "Endonezya'nın Sang Saka Merah Putih bayrağı Monako ile aynı renklere sahiptir; onu ele veren tek şey daha geniş boyut oranıdır.",
+    "options": ["Polonya", "Endonezya", "İsviçre", "Peru"]
+  },
+  "v09": {
+    "prompt": "Radar silüetini kontrol edin. İskandinavya'nın batı kenarına yaslanan derin, tırtıklı fiyordlar — burası neresi?",
+    "clue": "Komşusu İsveç doğuda düz bir şekilde yer alır; başkenti Oslo'dur.",
+    "explanation": "Norveç'in şekillendirilmiş kıyıları Arktik Çemberi boyunca uzanarak ünlü fiyordları ve kuzey ışıklarını korur.",
+    "options": ["İzlanda", "Norveç", "Kanada", "Şili"]
+  },
+  "v10": {
+    "prompt": "Kartviziti veya içeceği daima İKİ elinizle alın ve asla birinin adını kırmızı mürekkeple yazmayın. Hangi ulus?",
+    "clue": "Neon ışıklı başkenti Seul, Han Nehri kıyısındadır.",
+    "explanation": "Güney Kore'de kırmızı mürekkep geleneksel olarak ölenlerin isimlerini listelemek için ayrılmıştır, bu da onu keskin bir kültürel tuzak yapar.",
+    "options": ["Güney Kore", "Hindistan", "Arjantin", "Portekiz"]
+  },
+  "v11": {
+    "prompt": "Suşiden öte, bu canlı yeşil toz çay seremonisi farkındalık ve uyumu kutlar. Bunu hangi ulus mükemmelleştirdi?",
+    "clue": "Genellikle Zen Budizmi ve geleneksel çay odaları ile ilişkilendirilir.",
+    "explanation": "Japon Matcha'sı titizlikle öğütülür ve törensel içim için köpürtülene kadar çırpılır.",
+    "options": ["Çin", "Japonya", "Vietnam", "Kore"]
+  },
+  "v12": {
+    "prompt": "Dondurma evrensel olsa da, Floransa'da doğan daha yoğun ve sütlü zanaatkar versiyonu burada tamamen otantiktir. Ülkenin adını söyleyin.",
+    "clue": "Külahlarda veya kuplarda sunulur; Antep fıstığı ve fındık gibi doğal malzemelere odaklanır.",
+    "explanation": "İtalyan Gelato, daha düşük yağ içeriği ve daha az hava karışımı nedeniyle Amerikan dondurmasından ayrılır.",
+    "options": ["İspanya", "İtalya", "Fransa", "Avusturya"]
+  },
+  "v13": {
+    "prompt": "Belém'deki yüzyıllık fırınlarda pişirilen, tarçınla süslenmiş kremalı pastalar. Onları hangi denizci ulus yarattı?",
+    "clue": "Pasteis de Nata, Lizbon kafelerinin sevilen bir klasiğidir.",
+    "explanation": "Pastel de Nata, Portekiz'deki Jerónimos Manastırı'ndaki keşişlerden ortaya çıkmıştır.",
+    "options": ["İspanya", "Portekiz", "İtalya", "Brezilya"]
+  },
+  "v14": {
+    "prompt": "Bal ve Antep fıstığı ile katmanlanmış kağıt inceliğinde filo hamurları, hangi kıtalararası merkezin tatlılarını tanımlar?",
+    "clue": "Genellikle sert Türk kahvesi ile birlikte servis edilir.",
+    "explanation": "Baklava, Türkiye ve Levant bölgesindeki tatlı kültürünün temel taşıdır.",
+    "options": ["Yunanistan", "İran", "Suriye", "Türkiye"]
+  },
+  "v15": {
+    "prompt": "Tutku, gerilim ve dramatik bir kucaklaşma, Buenos Aires limanlarında doğan ritmik dansı tanımlar. Burası hangi ulustur?",
+    "clue": "Doğaçlama hareketler ve melankolik akordeon melodileriyle karakterizedir.",
+    "explanation": "Tango, Arjantin'in kıyı şehirlerindeki göçmenlerin eritme potasında ortaya çıkmıştır.",
+    "options": ["Brezilya", "Uruguay", "Şili", "Arjantin"]
+  },
+  "v16": {
+    "prompt": "Antik çağlardan beri toprak küplerde saklanan fermente sebzeler, hangi Doğu Asya ulusundaki her öğünün ruhudur?",
+    "clue": "Kimchi, sadece Çin lahanasının ötesinde yüzlerce çeşit barındırır.",
+    "explanation": "Kimchi, Kore kimliğinin ve yarımadadaki beslenme geleneğinin merkezindedir.",
+    "options": ["Çin", "Japonya", "Güney Kore", "Tayland"]
+  },
+  "f01": {
+    "prompt": "Bu lekeli Himalayalar giriş vizesini çözün. Bu damgayı hangi krallık koruyor?",
+    "clue": "İlerlemeyi saf GSYİH yerine Gayrisafi Milli Mutluluk ile ölçer.",
+    "explanation": "Butan'ın PBH havaalanı kodu, Doğu Himalayalarının derinliklerinde gizlenen Paro Vadisi'ne hizmet verir.",
+    "options": ["Nepal", "Butan", "Moğolistan", "Hindistan"]
+  },
+  "f02": {
+    "prompt": "Takip pininizi doğrudan Tokyo, Japonya'ya bırakın; dünyanın en kalabalık metropol alanı.",
+    "clue": "Honşu adasının doğu kenarı, Pasifik tarafında Tokyo Körfezi'ne bakar.",
+    "explanation": "Tokyo, Honşu üzerindeki Kanto Ovası'na demirlenmiştir (35.68°K, 139.65°D)."
+  },
+  "f03": {
+    "prompt": "Dijital bir e-İkamet vizesi Ajans sunucusuna ulaştı. Bu girişin arkasındaki Baltık ulusunu çözümleyin.",
+    "clue": "Başkenti Tallinn, Finlandiya Körfezi'nin hemen karşı tarafında Helsinki ile karşı karşıyadır.",
+    "explanation": "Estonya, ülke genelinde e-İkamet ve çevrimiçi oylamaya öncülük ederek Tallinn'i Avrupa'nın dijital karakolu haline getirmiştir.",
+    "options": ["Norveç", "İzlanda", "Estonya", "Gürcistan"]
+  },
+  "f04": {
+    "prompt": "Pininizi İstanbul, Türkiye'ye bırakın; tam burada Avrupa ve Asya Boğaz üzerinden ayrılır.",
+    "clue": "Türkiye'nin kuzeybatı ucu, Karadeniz ile Marmara Denizi arasındadır.",
+    "explanation": "İstanbul, Trakya ve Anadolu'yu birbirine bağlayan 41.01°K, 28.98°D koordinatlarında yer alır."
+  },
+  "f05": {
+    "prompt": "Körfez liman izni ele geçirildi! Bu kızıl liman damgasını hangi sultanlık yönetiyor?",
+    "clue": "Hürmüz Boğazı yanında Arap Yarımadası'nın güneydoğu köşesinde yer alır.",
+    "explanation": "Umman'ın Musandam eksklavı ve başkent Maskat, Umman Denizi'ndeki hayati deniz yollarını denetler.",
+    "options": ["Fas", "Mısır", "Umman", "Kenya"]
+  },
+  "f06": {
+    "prompt": "Kahire, Mısır'ı işaretleyin; yelpaze şeklindeki Nil Deltası'nın hemen güneyinde.",
+    "clue": "Kuzey Afrika'nın Akdeniz kıyısını takip ederek doğuya, Sina'ya doğru ilerleyin.",
+    "explanation": "Kahire, Nil Deltası'nın zirvesinde yer alır (30.04°K, 31.24°D)."
+  },
+  "f07": {
+    "prompt": "Kil amfora kasasının içine gizlenmiş bu Kafkas sınır damgasını çözümleyin.",
+    "clue": "Karadeniz ile Hazar koridoru arasında sıkışmış, Tiflis'in evidir.",
+    "explanation": "Gürcistan'ın qvevri adlı kil kaplarda şarap yapımı yaklaşık 8.000 yıl öncesine dayanır.",
+    "options": ["Gürcistan", "Yunanistan", "Romanya", "Türkiye"]
+  },
+  "f08": {
+    "prompt": "Takip pininizi Brezilya'nın geniş Atlantik kıvrımı boyunca Rio de Janeiro'ya bırakın.",
+    "clue": "Brezilya'nın güneydoğu kıyısı, Amazon ağzının oldukça güneyinde.",
+    "explanation": "Rio de Janeiro, Guanabara Körfezi'ne yaslanmış durumdadır (-22.91°G, -43.17°B)."
+  },
+  "f09": {
+    "prompt": "Radar, Brezilya ve Arjantin arasında yuvalanmış kompakt bir Güney Amerika cumhuriyetine kilitlendi. Adını söyleyin.",
+    "clue": "Başkent Montevideo, geniş Río de la Plata haliçine bakar.",
+    "explanation": "Uruguay, Güney Amerika'nın ikinci en küçük egemen ulusudur ve 1930'da ilk Dünya Kupası'na ev sahipliği yapmıştır.",
+    "options": ["Şili", "Uruguay", "Portekiz", "Peru"]
+  },
+  "f10": {
+    "prompt": "Dünyada dikdörtgen olmayı reddeden tek bir bayrak var — mavi çerçeveli iki üst üste binmiş kızıl üçgen. Adını söyleyin.",
+    "clue": "Kuzey sınırında Everest Dağı bulunur.",
+    "explanation": "Nepal'in ikiz flama bayrağı, Himalayaları ve iki tarihi yönetim soyunu temsil eder.",
+    "options": ["Butan", "Nepal", "Hindistan", "Tayland"]
+  },
+  "f11": {
+    "prompt": "Giza platosunun derinliklerinde, üç devasa yapı Antik Dünyanın Yedi Harikasının tek hayatta kalanlarıdır. Onları hangi ulus koruyor?",
+    "clue": "Kuzeydoğu Afrika'da, Nil'in akıntıları tarafından yönetilen bölgede yer alır.",
+    "explanation": "Giza'nın Büyük Piramitleri, Mısır mühendisliğinin anıtsal başarılarıdır.",
+    "options": ["Sudan", "Ürdün", "Mısır", "Libya"]
+  },
+  "f12": {
+    "prompt": "Akropolis'in kayalık çıkıntısının tepesinde, Athena'ya adanmış bir tapınak Atina'ya bakar. Demokrasinin hangi beşiği burası?",
+    "clue": "Ege kıyıları ve Olimpiyat ruhuyla tanımlanan bir Balkan bölgesi.",
+    "explanation": "Parthenon, Klasik Yunan mimarisinin taçlandırıcı görkemidir.",
+    "options": ["İtalya", "Yunanistan", "Kıbrıs", "Türkiye"]
+  },
+  "f13": {
+    "prompt": "Buzul oyuntuları granit kıyıları derinlemesine keserek turkuaz sulara dalan dik duvarlı girişler oluşturuyor. Hangi Nordik diyar?",
+    "clue": "Engebeli kıyı şeridi, düz bir çizginin önerdiğinden çok daha uzundur.",
+    "explanation": "Norveç'in fiyordları, tarih öncesi buzullar tarafından oyulmuş jeolojik mucizelerdir.",
+    "options": ["Danimarka", "Finlandiya", "İzlanda", "Norveç"]
+  },
+  "f14": {
+    "prompt": "Zümrüt ve menekşe rengi göksel perdeler, volkanik kraterler ve tüten gayzerlerle aydınlanmış bir gökyüzünde dalgalanıyor. Hangi ada ulusu?",
+    "clue": "'Ateş ve Buz Ülkesi' olarak bilinir.",
+    "explanation": "İzlanda'nın aurora borealis ve volkanik aktivite kombinasyonu gerçeküstü bir manzara yaratır.",
+    "options": ["Grönland", "Faroe Adaları", "İzlanda", "Norveç"]
+  },
+  "f15": {
+    "prompt": "Binlerce gnu, Serengeti zirvelerinden izlenen mevsimsel bir hac yolculuğunda altın savanlarda gürleyerek ilerliyor. Hangi ulus?",
+    "clue": "Doğu Afrika'da yer alır, devasa vahşi yaşam rezervleriyle ünlüdür.",
+    "explanation": "Kenya'daki Masai Mara, her yıl epik Büyük Göç'e ev sahipliği yapar.",
+    "options": ["Tanzanya", "Uganda", "Etiyopya", "Kenya"]
+  },
+  "f16": {
+    "prompt": "Rüzgar savrulmuş çakıllı ovalar ve şarkı söyleyen kumlar, hangi at binen göçebe imparatorluğun iç kısımlarında uzanıyor?",
+    "clue": "Devler Rusya ve Çin arasında yer alır.",
+    "explanation": "Gobi Çölü, Moğolistan'ın güney bölgelerine hakimdir.",
+    "options": ["Kazakistan", "Özbekistan", "Moğolistan", "Kırgızistan"]
+  },
+  "m01": {
+    "prompt": "GİZEMLİ KURAL: 'Gürültülü bir apartman tuvaletini asla sifonlamayın veya Pazar günü çimlerinizi biçmeyin — komşunuz sizi rapor edebilir.' Neresi?",
+    "clue": "Alp düzeni ciddiye alınır — katı 'Ruhestunden' sessizlik saatleri diyara hükmeder.",
+    "explanation": "İsviçre, konut kantonları genelinde efsanevi Pazar sessizliği etiğini (Ruhezeit) uygular.",
+    "options": ["Norveç", "İsviçre", "Estonya", "İzlanda"]
+  },
+  "m02": {
+    "prompt": "DÖNDÜRÜLMÜŞ RADAR! Bu incecik silüet gerçek kuzeyden 115° döndürüldü. Zaman dolmadan önce bunu tanımlayın!",
+    "clue": "And Dağları ile Pasifik arasına sıkışmış, dünyanın en uzun kuzey-güney şeridi.",
+    "explanation": "Şili, Atacama Çölü'nden buzlu Tierra del Fuego'ya kadar 4.270 km uzanır.",
+    "options": ["Norveç", "Peru", "Şili", "Japonya"]
+  },
+  "m03": {
+    "prompt": "YÜKSEK RİSKLİ PIN: Güney Peru Andlarının derinliklerindeki Cusco / Machu Picchu noktasına pini bırakın.",
+    "clue": "Güney-orta Peru, Pasifik kıyısının iç kesimleri ve Bolivya'nın batısı.",
+    "explanation": "Machu Picchu, Cusco yakınlarındaki Kutsal Vadi'nin üzerinde yükselir (-13.16°G, -72.55°B)."
+  },
+  "m04": {
+    "prompt": "SOKAK İPUCUSU: 'Sürücüler, akraba olmadıklarından emin olmak için flört etmeden önce resmi bir uygulamayı kontrol ederler ve evler lav borularıyla ısıtılır.'",
+    "clue": "Ayrılan iki tektonik plaka üzerinde yer alan Alt-Arktik ada.",
+    "explanation": "İzlanda, jeotermal bölge ısıtmasına büyük ölçüde güvenir ve küçük, birbirine bağlı bir nüfusa sahiptir.",
+    "options": ["Norveç", "İzlanda", "Kanada", "Estonya"]
+  },
+  "m05": {
+    "prompt": "DÖNDÜRÜLMÜŞ RADAR! 140° döndürüldü — bu batı Atlantik dikdörtgeni gezegenin doğal mantarının yarısını ihraç ediyor.",
+    "clue": "İber Yarımadası'nı sadece İspanya ile paylaşır.",
+    "explanation": "Portekiz, Lizbon ve Porto ile desteklenen İberya'nın güneşli batı kenarını kaplar.",
+    "options": ["Portekiz", "Uruguay", "İrlanda", "Umman"]
+  },
+  "m06": {
+    "prompt": "GİZLİ DAMGA: Atların insanlardan daha fazla olduğu uçsuz bucaksız çitsiz ovalardaki bu bozkır girişini çözümleyin.",
+    "clue": "Rusya ve Çin arasında denize kıyısı olmayan ülke; başkenti Ocak ayında ortalama -20°C'dir.",
+    "explanation": "Moğolistan'ın Ulan Batur'u, dünyanın en soğuk ulusal başkentidir ve Gobi Çölü'ne açılan kapıdır.",
+    "options": ["Butan", "Moğolistan", "Çad", "Nepal"]
+  },
+  "m07": {
+    "prompt": "HASSAS PIN: Safari başkenti ve Ekvator'un hemen yanındaki Nairobi, Kenya noktasını işaretleyin.",
+    "clue": "Doğu Afrika, Hint Okyanusu kıyısının iç kesimleri ve Etiyopya'nın güneyi.",
+    "explanation": "Nairobi, Kenya'nın yeşil yaylalarında, Ekvator'un hemen güneyinde yer alır (-1.29°G, 36.82°D)."
+  },
+  "m08": {
+    "prompt": "GİZEMLİ KURAL: 'Mate çayını yarım yamalak bir karıştırmayla asla doldurmayın — bitirene kadar teşekkür etmeden bombillayı doğrudan geri verin.'",
+    "clue": "Buenos Aires'te 'gracias' demek, artık yeniden doldurulmasını istemediğiniz anlamına gelir.",
+    "explanation": "Arjantin'in yerba mate ritüelinde, 'gracias' sözü dairedeki sıranızı bitirir.",
+    "options": ["Brezilya", "Arjantin", "Portekiz", "Fas"]
+  },
+  "m09": {
+    "prompt": "DÖNDÜRÜLMÜŞ RADAR! 200° döndürüldü — Avrupa'dan sadece 14 km uzaklıktaki boğazın karşısında hangi Kuzey Afrika krallığı yer alır?",
+    "clue": "Bir kenarında Atlantik dalgaları, Atlas Dağları'nın ardında Sahra kumulları.",
+    "explanation": "Fas, güney İspanyası'nın karşısındaki Cebelitarık Boğazı'nı korur.",
+    "options": ["Mısır", "Fas", "Kenya", "Umman"]
+  },
+  "m10": {
+    "prompt": "SON PATRON TUZAĞI: Sancaktaki daha koyu indigo mavisi, bu Orta Afrika ulusunu Romanya'dan ayırır. Adını söyleyin!",
+    "clue": "Sahel'in kalbinde, denize kıyısı olmayan, adını küçülen tarihi bir gölden alan ülke.",
+    "explanation": "Çad'ın indigo-sarı-kırmızı üç renkli bayrağı, 2004 yılında Romanya ile ünlü bir BM bayrak benzerliği tartışmasına yol açmıştır.",
+    "options": ["Romanya", "Çad", "Fildişi Sahili", "Gürcistan"]
+  },
+  "m11": {
+    "prompt": "And bulutlarının arasına gizlenmiş kuru taş işçiliğiyle yapılmış bir kale, İnka İmparatorluğu'nun kayıp başyapıtı olarak duruyor. Hangi ulus?",
+    "clue": "Güney Amerika'nın güneybatı yüksek bölgelerinde yer alır.",
+    "explanation": "Machu Picchu, Peru'daki en ünlü arkeolojik alan olmaya devam etmektedir.",
+    "options": ["Bolivya", "Şili", "Peru", "Ekvador"]
+  },
+  "m12": {
+    "prompt": "Ganj kıyılarından Rishikesh aşramlarına kadar, zihin ve bedeni birleştirme pratiği burada başladı. Hangi ulus?",
+    "clue": "Vedik felsefenin ve ruhsal aydınlanmanın doğum yeri.",
+    "explanation": "Yoga, antik Hindistan'da bütünsel bir fiziksel ve zihinsel disiplin olarak ortaya çıkmıştır.",
+    "options": ["Nepal", "Tayland", "Hindistan", "Kamboçya"]
+  },
+  "m13": {
+    "prompt": "3.000 metre yükseklikte bir uçuruma tutunmuş 'Kaplan Yuvası' manastırı, Ejderha Krallığı'na giren hacıları selamlar. Ülkenin adını söyleyin.",
+    "clue": "Doğu Himalayaları'nın yükseklerinde, modernleşmeden kaçınmasıyla ünlüdür.",
+    "explanation": "Paro Taktsang, Butan'daki kutsal bir Budist alanıdır.",
+    "options": ["Nepal", "Butan", "Tibet Bölgesi", "Myanmar"]
+  },
+  "m14": {
+    "prompt": "Qvevri kaplarında yer altına gömülmüş şarap, burada 8.000 yılı aşkın süredir fermente ediliyor. Bu Kafkas mücevheri hangisidir?",
+    "clue": "Karadeniz yakınlarında, Avrupa ve Asya geleneklerini harmanlar.",
+    "explanation": "Gürcistan, bağcılığın doğum yeri olarak yaygın şekilde kabul edilir.",
+    "options": ["Ermenistan", "Azerbaycan", "Gürcistan", "Rusya"]
+  },
+  "m15": {
+    "prompt": "Antik kervanlar, aromatik reçineleri Dhofar'dan Roma ve Pers saraylarına taşıdı. Bu yolu günümüzde hangi Sultanlık koruyor?",
+    "clue": "Basra Körfezi'nin stratejik girişini denetler.",
+    "explanation": "Umman, tarihsel olarak en yüksek kaliteli günlük reçinesi üretimiyle tanınır.",
+    "options": ["BAE", "Suudi Arabistan", "Katar", "Umman"]
+  },
+  "m16": {
+    "prompt": "And Dağları ile deniz arasında, astronomların kusursuzca berrak gökyüzlerinden baktığı, dünyanın kutuplar dışındaki en kurak yeri bulunur. Hangi ulus?",
+    "clue": "Güney Amerika'da dikey olarak uzanan son derece ince bir coğrafya.",
+    "explanation": "Şili'deki Atacama Çölü neredeyse hiç yağış almaz, bu da burayı teleskoplar için ideal kılar.",
+    "options": ["Peru", "Bolivya", "Arjantin", "Şili"]
+  }
+}

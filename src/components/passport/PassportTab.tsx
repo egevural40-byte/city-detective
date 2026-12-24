@@ -9,15 +9,15 @@ import { PassportBook } from './PassportBook';
 const SPRING = { stiffness: 420, damping: 22 };
 
 export const PassportTab: React.FC = () => {
-  const { progress } = useGame();
+  const { progress, t } = useGame();
   const [view, setView] = useState<'passport' | 'vault'>('passport');
 
   return (
     <div className="space-y-6 pb-24">
       <div className="flex items-baseline justify-between">
-        <h2 className="font-display text-2xl font-bold text-slate-800">Passport</h2>
+        <h2 className="font-display text-2xl font-bold text-slate-800">{t('passportTitle')}</h2>
         <span className="rounded-full bg-stone-200/80 px-3 py-1 text-[11px] font-semibold text-slate-600">
-          {view === 'passport' ? `${Object.keys(progress.stamps).length} stamps` : `${progress.unlockedCharms.length}/${ALL_CHARMS.length} charms`}
+          {view === 'passport' ? `${Object.keys(progress.stamps).length} ${t('stampsTab')}` : `${progress.unlockedCharms.length}/${ALL_CHARMS.length} ${t('charmsTab')}`}
         </span>
       </div>
 
@@ -31,7 +31,7 @@ export const PassportTab: React.FC = () => {
             }`}
           >
             {mode === 'passport' ? <BookOpen className="h-3.5 w-3.5" /> : <Sparkles className="h-3.5 w-3.5" />}
-            {mode === 'passport' ? 'Stamps' : 'Charms'}
+            {mode === 'passport' ? t('stampsTab') : t('charmsTab')}
             {view === mode && (
               <motion.div
                 layoutId="passport-tab-pill"

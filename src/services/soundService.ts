@@ -58,10 +58,11 @@ export function playClick(): void {
   playTone(560, 0.045, 'triangle', 0.04, 0, 400);
 }
 
-export function playCorrectChime(): void {
-  playTone(523.25, 0.14, 'triangle', 0.075, 0);
-  playTone(659.25, 0.16, 'triangle', 0.075, 0.07);
-  playTone(783.99, 0.24, 'sine', 0.085, 0.14);
+export function playCorrectChime(combo = 1): void {
+  const shift = 1 + Math.min(combo - 1, 6) * 0.08;
+  playTone(523.25 * shift, 0.14, 'triangle', 0.075, 0);
+  playTone(659.25 * shift, 0.16, 'triangle', 0.075, 0.07);
+  playTone(783.99 * shift, 0.24, 'sine', 0.085, 0.14);
 }
 
 export function playWrongBuzzer(): void {
@@ -87,6 +88,14 @@ export function playPurchaseFanfare(): void {
 export function playNodePop(): void {
   playTone(420, 0.09, 'sine', 0.07, 0, 720);
   playTone(880, 0.08, 'triangle', 0.04, 0.045);
+}
+
+/** Bright sparkling ascending arpeggio for chest openings. */
+export function playChestOpen(): void {
+  playTone(1046.5, 0.1, 'sine', 0.06, 0);
+  playTone(1318.52, 0.1, 'sine', 0.06, 0.05);
+  playTone(1567.98, 0.1, 'sine', 0.06, 0.10);
+  playTone(2093.00, 0.2, 'triangle', 0.08, 0.15);
 }
 
 /** Exposed for legacy alias compositions in audioService.ts only. */

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2, HeartCrack, Shield, ArrowRight } from 'lucide-react';
+import { useGame } from '../../context/GameContext';
 import { MascotSvg } from '../ui/MascotSvg';
 import { TactileButton } from '../ui/TactileButton';
 import { ConfettiBurst } from './ConfettiBurst';
@@ -19,7 +20,9 @@ export interface FeedbackDrawerProps {
 
 export const FeedbackDrawer: React.FC<FeedbackDrawerProps> = ({
   open, wasCorrect, title, explanation, charmsEarned, goldEarned, shieldSaved, isLast, onNext
-}) => (
+}) => {
+  const { t } = useGame();
+  return (
   <AnimatePresence>
     {open && (
       <motion.div
@@ -55,7 +58,7 @@ export const FeedbackDrawer: React.FC<FeedbackDrawerProps> = ({
             </h3>
             {!wasCorrect && shieldSaved && (
               <span className="inline-block px-2 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold uppercase rounded-md border border-amber-200 mt-1">
-                Second Chance shield saved your Heart!
+                {t('shieldSaved')}
               </span>
             )}
           </div>
@@ -72,10 +75,11 @@ export const FeedbackDrawer: React.FC<FeedbackDrawerProps> = ({
           onClick={onNext}
           className="group"
         >
-          <span className="font-display">{isLast ? 'FINISH' : 'CONTINUE'}</span>
+          <span className="font-display">{isLast ? t('finish') : t('continue')}</span>
           {!isLast && <ArrowRight size={20} className="ml-2 group-hover:translate-x-1 transition-transform" />}
         </TactileButton>
       </motion.div>
     )}
   </AnimatePresence>
-);
+  );
+};

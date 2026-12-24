@@ -7,7 +7,7 @@ import { TactileButton } from '../ui/TactileButton';
 import { UnlockModal } from './UnlockModal';
 
 export const ShopTab: React.FC = () => {
-  const { progress, buyStoreProduct, buyStreakFreeze, triggerAd, grantCharms, lastReceipt, clearReceipt, showToast } = useGame();
+  const { progress, t, buyStoreProduct, buyStreakFreeze, triggerAd, grantCharms, lastReceipt, clearReceipt, showToast } = useGame();
   const vip = BILLING_CATALOG.find((p) => p.kind === 'vip_sub')!;
   const noAds = BILLING_CATALOG.find((p) => p.kind === 'remove_ads')!;
   const packs = BILLING_CATALOG.filter((p) => p.kind === 'gold_pack');
@@ -15,7 +15,7 @@ export const ShopTab: React.FC = () => {
   return (
     <div className="space-y-4 pb-28">
       <div>
-        <h2 className="font-display text-2xl font-bold text-slate-800">Travel Shop</h2>
+        <h2 className="font-display text-2xl font-bold text-slate-800">{t('shopTitle')}</h2>
       </div>
 
       <div className="surface-card-warm bg-[#FFFDF7] border border-amber-200 rounded-3xl p-5 shadow-sm">
@@ -42,7 +42,7 @@ export const ShopTab: React.FC = () => {
           onClick={() => buyStoreProduct(vip.id)}
           className="mt-4"
         >
-          {progress.isVip ? 'PASS ACTIVE' : `UNLOCK VIP — ${vip.priceLabel}`}
+          {progress.isVip ? t('vipActive') : `${t('unlockVip')} — ${vip.priceLabel}`}
         </TactileButton>
       </div>
 
@@ -62,12 +62,12 @@ export const ShopTab: React.FC = () => {
           disabled={progress.adsRemoved}
           onClick={() => buyStoreProduct(noAds.id)}
         >
-          {progress.adsRemoved ? 'OWNED' : noAds.priceLabel.split(' ')[0]}
+          {progress.adsRemoved ? t('owned') : noAds.priceLabel.split(' ')[0]}
         </TactileButton>
       </div>
 
       <div className="space-y-2">
-        <h3 className="font-display text-xs font-bold uppercase tracking-wider text-slate-400 ml-1">Gold Charm Vaults</h3>
+        <h3 className="font-display text-xs font-bold uppercase tracking-wider text-slate-400 ml-1">{t('goldVaults')}</h3>
         <div className="grid grid-cols-3 gap-2">
           {packs.map((pack) => (
             <div key={pack.id} className="surface-card bg-white border border-stone-200 relative flex flex-col items-center rounded-2xl p-3 text-center shadow-card-sm">
@@ -86,17 +86,17 @@ export const ShopTab: React.FC = () => {
       <div className="grid grid-cols-2 gap-2.5">
         <button onClick={buyStreakFreeze} className="surface-card bg-white border border-stone-200 flex flex-col items-start rounded-2xl p-3.5 shadow-card-sm active:scale-95 transition-all">
           <Snowflake className="h-5 w-5 text-sky-400" />
-          <p className="mt-1.5 font-display text-xs font-bold text-slate-800">Streak Freeze</p>
-          <p className="font-mono text-[10px] text-amber-600">20 Gold • Own {progress.streakFreezes}</p>
+          <p className="mt-1.5 font-display text-xs font-bold text-slate-800">{t('streakFreeze')}</p>
+          <p className="font-mono text-[10px] text-amber-600">20 {t('goldLabel')} • {t('owned')} {progress.streakFreezes}</p>
         </button>
-        <button onClick={() => triggerAd('bonus_charms', () => { grantCharms(30, 0); showToast('+30 Soft Charms dropped!', 'teal'); })} className="surface-card bg-white border border-stone-200 flex flex-col items-start rounded-2xl p-3.5 shadow-card-sm active:scale-95 transition-all">
+        <button onClick={() => triggerAd('bonus_charms', () => { grantCharms(30, 0); showToast(`+30 ${t('charmsLabel')}!`, 'teal'); })} className="surface-card bg-white border border-stone-200 flex flex-col items-start rounded-2xl p-3.5 shadow-card-sm active:scale-95 transition-all">
           <Tv className="h-5 w-5 text-teal-500" />
-          <p className="mt-1.5 font-display text-xs font-bold text-slate-800">Free Supply Ad</p>
-          <p className="font-mono text-[10px] text-teal-600 flex items-center gap-0.5"><Sparkles className="h-2.5 w-2.5" /> +30 Charms</p>
+          <p className="mt-1.5 font-display text-xs font-bold text-slate-800">{t('freeSupplyAd')}</p>
+          <p className="font-mono text-[10px] text-teal-600 flex items-center gap-0.5"><Sparkles className="h-2.5 w-2.5" /> +30 {t('charmsLabel')}</p>
         </button>
       </div>
 
-      <p className="text-[11px] text-slate-400 text-center py-2">Test store — unlocks apply locally.</p>
+      <p className="text-[11px] text-slate-400 text-center py-2">{t('offlineNote')}</p>
       <AnimatePresence><UnlockModal receipt={lastReceipt} onClose={clearReceipt} /></AnimatePresence>
     </div>
   );

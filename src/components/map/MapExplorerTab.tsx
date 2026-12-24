@@ -10,7 +10,7 @@ import { FlagIcon } from '../ui/FlagIcon';
 const REGIONS = ['All', 'Europe', 'Asia', 'Americas', 'Africa', 'Oceania'];
 
 export const MapExplorerTab: React.FC = () => {
-  const { progress, startCase } = useGame();
+  const { progress, startCase, t } = useGame();
   const [region, setRegion] = useState('All');
   const [selectedCode, setSelectedCode] = useState<string | null>(null);
 
@@ -26,11 +26,11 @@ export const MapExplorerTab: React.FC = () => {
     <div className="space-y-4 pb-28">
       <div className="flex items-end justify-between">
         <div>
-          <h2 className="font-display text-2xl font-bold text-slate-800">World Atlas</h2>
+          <h2 className="font-display text-2xl font-bold text-slate-800">{t('worldAtlas')}</h2>
         </div>
         <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-right">
           <p className="font-mono text-sm font-bold text-emerald-600">
-            {stampedInRegion}/{filteredCountries.length} stamped
+            {stampedInRegion}/{filteredCountries.length} {t('stamped')}
           </p>
         </div>
       </div>
@@ -95,7 +95,7 @@ export const MapExplorerTab: React.FC = () => {
                     </span>
                     {stampedSet.has(selectedCountry.code) && (
                       <span className="flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-600 border border-emerald-100">
-                        <ShieldCheck className="h-3 w-3" /> STAMPED
+                        <ShieldCheck className="h-3 w-3" /> {t('stamped')}
                       </span>
                     )}
                   </div>
@@ -116,7 +116,7 @@ export const MapExplorerTab: React.FC = () => {
               onClick={() => startCase(stampedSet.has(selectedCountry.code) ? 'field_agent' : 'tourist')}
               className="mt-3 flex items-center justify-center gap-2"
             >
-              <Play className="h-3.5 w-3.5 fill-current" /> Launch Case Dossier
+              <Play className="h-3.5 w-3.5 fill-current" /> {t('launchDossier')}
             </TactileButton>
           </motion.div>
         )}

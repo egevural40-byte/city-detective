@@ -49,29 +49,29 @@ jobs:
 
       - name: Prepare APK asset
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk CityDetective-v1.1.0.apk
-          ls -lh CityDetective-v1.1.0.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk CityDetective-v2.0.0.apk
+          ls -lh CityDetective-v2.0.0.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: CityDetective-APK
-          path: CityDetective-v1.1.0.apk
+          path: CityDetective-v2.0.0.apk
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.1.0
-          name: City Detective v1.1.0
+          tag_name: v2.0.0
+          name: City Detective v2.0.0
           make_latest: true
-          files: CityDetective-v1.1.0.apk
+          files: CityDetective-v2.0.0.apk
           body: |
-            ### City Detective v1.1.0 (Android APK)
+            ### City Detective v2.0.0 (Android APK)
 
-            Yeni güneş ışığı teması, stüdyo kalitesinde 3D maskot ve tılsım sanatları, gerçek vektör bayraklar ve yenilenmiş dünya haritasıyla güncellendi!
+            8 dil desteği (Türkçe dahil en çok kazandıran Play dilleri), 6 ünite / 30 seviye + 64 genel kültür sorusu, gerçek konfeti ve kombo sistemi, ana ekran Android widget'ı ve Baykuş hatırlatıcısı bildirimleri.
 
             #### Telefona Kurulum
-            1. **`CityDetective-v1.1.0.apk`** dosyasını indirip açın.
+            1. **`CityDetective-v2.0.0.apk`** dosyasını indirip açın.
             2. Gerekirse *"Bilinmeyen uygulamalara izin ver"* onayını verip **Yükle**'ye dokunun.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

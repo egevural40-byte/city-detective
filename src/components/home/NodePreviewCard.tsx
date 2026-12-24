@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Gem, MapPin, Play, Sparkles, Stamp, Star, X } from 'lucide-react';
+import { useGame } from '../../context/GameContext';
 import { TIER_LIST } from '../../services/gameEngine';
 import type { JourneyNode, JourneyNodeStatus } from '../../types/game';
 import { TactileButton } from '../ui/TactileButton';
@@ -15,8 +16,10 @@ interface NodePreviewCardProps {
 const SPRING = { type: 'spring' as const, stiffness: 420, damping: 22 };
 
 export const NodePreviewCard: React.FC<NodePreviewCardProps> = ({ node, status, onClose, onStart }) => {
+  const { t } = useGame();
   const tier = TIER_LIST.find((t) => t.id === node.tier);
   const completed = status === 'completed';
+
 
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center sm:items-center">
@@ -55,9 +58,10 @@ export const NodePreviewCard: React.FC<NodePreviewCardProps> = ({ node, status, 
           </span>
           {completed && (
             <span className="ml-auto flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-600 border border-emerald-100">
-              <Stamp className="h-3 w-3" /> Cleared
+              <Stamp className="h-3 w-3" /> {t('cleared')}
             </span>
           )}
+
         </div>
 
         <h3 className="mt-3 pr-8 font-display text-xl font-bold leading-tight text-slate-800">{node.title}</h3>
@@ -71,17 +75,18 @@ export const NodePreviewCard: React.FC<NodePreviewCardProps> = ({ node, status, 
 
         <div className="mt-5 grid grid-cols-3 gap-3">
           <div className="rounded-2xl bg-amber-50 p-2 text-center border border-amber-100">
-            <Star className="mx-auto h-3.5 w-3.5 text-amber-500" /><p className="mt-1 font-mono text-xs font-bold text-amber-700">+{node.xpBonus} XP</p>
+            <Star className="mx-auto h-3.5 w-3.5 text-amber-500" /><p className="mt-1 font-mono text-xs font-bold text-amber-700">+{node.xpBonus} {t('xpLabel')}</p>
           </div>
           <div className="rounded-2xl bg-emerald-50 p-2 text-center border border-emerald-100">
-            <Sparkles className="mx-auto h-3.5 w-3.5 text-emerald-500" /><p className="mt-1 font-mono text-xs font-bold text-emerald-700">+{node.charmBonus} Charms</p>
+            <Sparkles className="mx-auto h-3.5 w-3.5 text-emerald-500" /><p className="mt-1 font-mono text-xs font-bold text-emerald-700">+{node.charmBonus} {t('charmsLabel')}</p>
           </div>
           {node.goldBonus > 0 && (
             <div className="rounded-2xl bg-sky-50 p-2 text-center border border-sky-100">
-              <Gem className="mx-auto h-3.5 w-3.5 text-sky-500" /><p className="mt-1 font-mono text-xs font-bold text-sky-700">+{node.goldBonus} Gold</p>
+              <Gem className="mx-auto h-3.5 w-3.5 text-sky-500" /><p className="mt-1 font-mono text-xs font-bold text-sky-700">+{node.goldBonus} {t('goldLabel')}</p>
             </div>
           )}
         </div>
+
 
         <TactileButton
           variant="emerald"
@@ -91,8 +96,9 @@ export const NodePreviewCard: React.FC<NodePreviewCardProps> = ({ node, status, 
           className="mt-6 text-lg"
         >
           <Play className="h-5 w-5 mr-2 fill-current" />
-          {completed ? 'Replay Case' : 'Start Case'}
+          {completed ? t('replayCase') : t('startCase')}
         </TactileButton>
+
       </motion.div>
     </div>
   );

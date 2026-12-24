@@ -1,5 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
+import { useGame } from '../../context/GameContext';
+import { confettiService } from '../../services/confettiService';
 import { playPurchaseFanfare } from '../../services/soundService';
 import { ConfettiBurst } from '../game/ConfettiBurst';
 import { MascotSvg } from '../ui/MascotSvg';
@@ -11,8 +13,12 @@ interface UnlockModalProps {
 }
 
 export const UnlockModal: React.FC<UnlockModalProps> = ({ receipt, onClose }) => {
+  const { t } = useGame();
   useEffect(() => {
-    if (receipt) playPurchaseFanfare();
+    if (receipt) {
+      playPurchaseFanfare();
+      confettiService.fireChestConfetti();
+    }
   }, [receipt]);
 
   if (!receipt) return null;
@@ -37,12 +43,12 @@ export const UnlockModal: React.FC<UnlockModalProps> = ({ receipt, onClose }) =>
           <MascotSvg mood="happy" size={76} />
         </div>
         <div className="mb-2 inline-block rounded-full bg-amber-400 px-3 py-1 font-display text-xs font-black text-white">
-          Unlocked
+          {t('unlockedTitle')}
         </div>
         <h3 className="font-display text-2xl font-bold text-slate-800">{receipt.title}</h3>
         <p className="mt-2 font-sans text-sm text-slate-600">{receipt.summary}</p>
         <TactileButton variant="emerald" size="lg" fullWidth onClick={onClose} className="mt-6">
-          Awesome
+          {t('awesome')}
         </TactileButton>
       </motion.div>
     </motion.div>

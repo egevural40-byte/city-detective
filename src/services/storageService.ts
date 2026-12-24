@@ -1,4 +1,6 @@
 import type { PlayerProgress } from '../types/game';
+import { detectBrowserLocale } from './i18nService';
+import { getLocalDateKey } from './streakService';
 
 const STORAGE_KEY = 'city_detective_save_v1';
 
@@ -32,8 +34,10 @@ function generatePassportId(): string {
 }
 
 export function createInitialProgress(now = Date.now()): PlayerProgress {
+  const today = getLocalDateKey();
   return {
     passportId: generatePassportId(),
+    locale: detectBrowserLocale(),
     xp: 0,
     charms: 60,
     goldCharms: 15,
@@ -49,6 +53,18 @@ export function createInitialProgress(now = Date.now()): PlayerProgress {
     solvedQuestionIds: [],
     casesCompleted: 0,
     completedNodeIds: [],
+    nodeStars: {},
+    claimedChests: [],
+    abandonedNodeId: null,
+    notificationsEnabled: false,
+    dailyQuests: {
+      dateKey: today,
+      answered: 0,
+      casesCleared: 0,
+      maxCombo: 0,
+      claimedIds: [],
+    },
+    streakDays: [],
     tierClears: {
       tourist: 0,
       traveler: 0,
@@ -71,7 +87,9 @@ export function loadProgress(now = Date.now()): PlayerProgress {
     if (!raw) return createInitialProgress(now);
     const parsed = JSON.parse(raw) as Partial<PlayerProgress>;
     const defaults = createInitialProgress(now);
-    return {
+    const today = getLocalDateKey();
+
+    const merged = {
       ...defaults,
       ...parsed,
       stamps: parsed.stamps ?? defaults.stamps,
@@ -86,6 +104,15 @@ export function loadProgress(now = Date.now()): PlayerProgress {
       },
       ownedProductIds: parsed.ownedProductIds ?? defaults.ownedProductIds,
     };
+
+    if (merged.dailyQuests?.dateKey !== today) {
+      merged.dailyQuests = {
+        ...defaults.dailyQuests,
+        dateKey: today,
+      };
+    }
+
+    return merged;
   } catch {
     return createInitialProgress(now);
   }

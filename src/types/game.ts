@@ -1,3 +1,6 @@
+import type { LocaleCode } from './i18n';
+export type { LocaleCode };
+
 export type DifficultyTier = 'tourist' | 'traveler' | 'field_agent' | 'master_detective';
 
 export type QuestionType =
@@ -102,6 +105,9 @@ export interface HintConfig {
 export interface JourneyNode {
   id: string;
   tier: DifficultyTier;
+  unit: number;
+  unitTitleKey: string;
+  kind: 'case' | 'chest';
   title: string;
   shortCode: string;
   region: string;
@@ -148,8 +154,17 @@ export interface BillingProduct {
   perks: string[];
 }
 
+export interface DailyQuestState {
+  dateKey: string;
+  answered: number;
+  casesCleared: number;
+  maxCombo: number;
+  claimedIds: string[];
+}
+
 export interface PlayerProgress {
   passportId: string;
+  locale: LocaleCode;
   xp: number;
   charms: number;
   goldCharms: number;
@@ -165,6 +180,12 @@ export interface PlayerProgress {
   solvedQuestionIds: string[];
   casesCompleted: number;
   completedNodeIds: string[];
+  nodeStars: Record<string, number>;
+  claimedChests: string[];
+  abandonedNodeId: string | null;
+  notificationsEnabled: boolean;
+  dailyQuests: DailyQuestState;
+  streakDays: string[];
   tierClears: Record<DifficultyTier, number>;
   totalCorrect: number;
   totalAnswered: number;

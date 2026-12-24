@@ -1,0 +1,377 @@
+{
+  "t01": {
+    "prompt": "Eine leuchtend purpurrote Sonnenscheibe auf reinweißer Seide. Welche Nation hat dieses Manifest gestempelt?",
+    "clue": "Ihr lokaler Name bedeutet wörtlich 'Ursprung der Sonne'.",
+    "explanation": "Japans Nisshōki-Flagge zeigt die aufgehende Sonne über dem Pazifik – eines der klarsten Designs der Erde.",
+    "options": ["Südkorea", "Japan", "Indonesien", "Thailand"]
+  },
+  "t02": {
+    "prompt": "Tippe Frankreich auf dem Atlas an – unser Verdächtiger floh an der Skyline des Eiffelturms entlang der Seine.",
+    "clue": "Suche in Westeuropa an der Grenze zu Spanien im Süden und Deutschland im Osten.",
+    "explanation": "Frankreichs klassischer Hexagon verankert Westeuropa zwischen dem Atlantik und dem Mittelmeer."
+  },
+  "t03": {
+    "prompt": "Wo erntet man mit einer Cappuccino-Bestellung nach 11:00 Uhr einen spielerischen Seitenblick von jedem Barista?",
+    "clue": "Denk an Espresso an der Theke, Vespas und eine stiefelförmige Halbinsel.",
+    "explanation": "In Italien ist Kaffee mit Milch streng ein morgendliches Frühstücksritual; nach dem Mittagessen wechseln die Einheimischen zum puren Espresso.",
+    "options": ["Griechenland", "Italien", "Portugal", "Frankreich"]
+  },
+  "t04": {
+    "prompt": "Drei historische Kreuze – England, Schottland und Irland – vereint in einem ikonischen Union-Banner. Nenne das Land.",
+    "clue": "Rechtslenker-Taxis und rote Doppeldeckerbusse dominieren seine Hauptstadt.",
+    "explanation": "Der Union Jack vereint das rote Kreuz des Hl. Georg, den weißen Andreaskreuz des Hl. Andreas und das rote Andreaskreuz des Hl. Patrick.",
+    "options": ["Australien", "Neuseeland", "Vereinigtes Königreich", "Norwegen"]
+  },
+  "t05": {
+    "prompt": "Lokalisiere Brasilien auf der Karte, um einen Kurier abzufangen, der das Amazonasbecken durchquert.",
+    "clue": "Es ist die größte Nation Südamerikas und liegt am Atlantischen Ozean.",
+    "explanation": "Brasilien nimmt fast die Hälfte Südamerikas ein und grenzt an 10 Nachbarländer."
+  },
+  "t06": {
+    "prompt": "Ein Verdächtiger überquerte mit einem einzigen Fährenticket von Europa nach Asien, ohne die Stadtgrenzen zu verlassen. Wo befinden sie sich?",
+    "clue": "Halte Ausschau nach tulpenförmigen Teegläsern und dem Bosporus.",
+    "explanation": "Istanbul, Türkei, verbindet Europa und Asien – Pendler wechseln täglich per Fähre, Brücke oder Untergrundbahn den Kontinent.",
+    "options": ["Ägypten", "Griechenland", "Türkei", "Marokko"]
+  },
+  "t07": {
+    "prompt": "Identifiziere diese Wüstenmacht, welche das Nildelta und das Rote Meer einrahmt.",
+    "clue": "Ihre nordöstliche Grenze verbindet Afrika direkt mit der Sinai-Halbinsel.",
+    "explanation": "Ägypten liegt an der strategischen Ecke Nordafrikas, wo der Sueskanal Europa mit Asien verbindet.",
+    "options": ["Marokko", "Ägypten", "Kenia", "Oman"]
+  },
+  "t08": {
+    "prompt": "Tippe Australien an – Signale wurden nahe dem Hafen von Sydney und im riesigen roten Outback empfangen.",
+    "clue": "Das kontinentalgroße Inselreich südöstlich von Indonesien.",
+    "explanation": "Australien ist der kleinste Kontinent der Welt und das sechstgrößte Land nach Gesamtfläche."
+  },
+  "t09": {
+    "prompt": "Nur zwei souveräne Nationen führen eine quadratische Flagge. Finde die alpine Variante mit einem markanten weißen Kreuz auf Karminrot.",
+    "clue": "Berühmt für Präzisionsuhren, Bergbahnen und vier Amtssprachen.",
+    "explanation": "Die quadratische Flagge der Schweiz (Verhältnis 1:1) wird unter den souveränen Staaten nur vom Vatikan geteilt.",
+    "options": ["Norwegen", "Schweiz", "Kanada", "Georgien"]
+  },
+  "t10": {
+    "prompt": "In welchem Mittelmeerland findet man weiß-blaue Kuppeln an Steilküsten mit Blick auf die Ägäis?",
+    "clue": "Seine Hauptstadt beherbergt die Akropolis, und Olivenhaine bedecken seine Hügel.",
+    "explanation": "Griechenland verbindet klassische Geschichte mit über 6.000 Inseln in der Ägäis und dem Ionischen Meer.",
+    "options": ["Italien", "Portugal", "Griechenland", "Türkei"]
+  },
+  "t11": {
+    "prompt": "Welches Pariser Museum verwaltet Tausende von Schätzen, darunter die rätselhafte Mona Lisa?",
+    "clue": "Einst ein königlicher Palast, ist es heute die meistbesuchte Kunstgalerie der Welt.",
+    "explanation": "Der Louvre ist das Herz von Paris und das definitive Haus des weltweiten Kunsterbes.",
+    "options": ["Großbritannien", "Frankreich", "Italien", "Spanien"]
+  },
+  "t12": {
+    "prompt": "Diese kupferne Dame bewacht den Hafen von New York und war ein Geschenk aus Frankreich. Welche Nation beherbergt sie heute?",
+    "clue": "Bekannt als das Land der Möglichkeiten mit fünfzig vielfältigen Bundesstaaten.",
+    "explanation": "Die Freiheitsstatue ist ein dauerhaftes Symbol der Freiheit in den Vereinigten Staaten.",
+    "options": ["Kanada", "Vereinigte Staaten", "Mexiko", "Frankreich"]
+  },
+  "t13": {
+    "prompt": "Gebaut als Monument ewiger Liebe in Agra – welches Land besitzt dieses elfenbeinweiße Marmormausoleum in seiner Skyline?",
+    "clue": "Die größte Demokratie der Welt, bekannt für Gewürzmärkte und Yoga.",
+    "explanation": "Das Taj Mahal ist ein architektonisches Juwel des Mogul-Indiens.",
+    "options": ["Pakistan", "Indien", "Bangladesch", "Sri Lanka"]
+  },
+  "t14": {
+    "prompt": "Süßes Gold, das im späten Winter von frostigen Bäumen geerntet wird, macht die Pfannkuchen dieser Nation legendär. Wo sind wir?",
+    "clue": "Im Süden an die USA angrenzend und geprägt von riesigen Ahornwäldern.",
+    "explanation": "Ahornsirup ist Kanadas flüssiges Gold, primär produziert in Québec und Ontario.",
+    "options": ["USA", "Norwegen", "Schweden", "Kanada"]
+  },
+  "t15": {
+    "prompt": "Samba-Trommeln, aufwendige Pailletten und riesige Wagen treffen sich bei einer Straßenparty, die Rio de Janeiro lahmlegt. Welches Land ist das?",
+    "clue": "Größte portugiesischsprachige Nation, Heimat des Amazonas-Regenwaldes.",
+    "explanation": "Karneval ist die Quintessenz der brasilianischen Feier von Rhythmus und Farbe.",
+    "options": ["Argentinien", "Kolumbien", "Brasilien", "Peru"]
+  },
+  "t16": {
+    "prompt": "Taucher steigen in das weltweit größte Korallenriffsystem hinab, das sich über 2.300 km erstreckt. Welche ozeanumgebende Nation beansprucht es?",
+    "clue": "Inselkontinent mit Kängurus und einer Hauptstadt namens Canberra.",
+    "explanation": "Das Great Barrier Reef ist ein biologisches Wunder vor der Küste von Queensland in Australien.",
+    "options": ["Indonesien", "Philippinen", "Australien", "Neuseeland"]
+  },
+  "v01": {
+    "prompt": "KLASSISCHE FLAGGENFALLE! Schau genau auf den Streifen neben dem Fahnenmast (linke Seite). Welche Nation ist das?",
+    "clue": "Hier ist Grün am Mast (links) – die Elfenbeinküste setzt Orange nach links.",
+    "explanation": "Irland führt Grün-Weiß-Orange von links nach rechts. Spiegelst du das, landest du versehentlich an der Elfenbeinküste in Westafrika!",
+    "options": ["Elfenbeinküste", "Irland", "Italien", "Indien"]
+  },
+  "v02": {
+    "prompt": "Eine weitere Spiegelfalle! Orange schmiegt sich an den Mast, Grün weht am rechten Rand. Nenne diesen Kakaogiganten.",
+    "clue": "Liegt in Westafrika an der Grenze zu Ghana und Liberia.",
+    "explanation": "Die Elfenbeinküste (Côte d'Ivoire) setzt Orange an den Mast, während Irland mit Grün beginnt.",
+    "options": ["Irland", "Italien", "Elfenbeinküste", "Peru"]
+  },
+  "v03": {
+    "prompt": "Duell der Zwillingsflaggen: Kobaltblau, Gelb, Rot. Welcher europäischen Nation gehört die vertikale Trikolore mit dem etwas helleren Blau?",
+    "clue": "Heimat der Karpaten und Siebenbürgens.",
+    "explanation": "Rumäniens Flagge ist nahezu identisch mit der des Tschad – der Tschad verwendet ein tieferes Indigoblau im linken Band.",
+    "options": ["Tschad", "Rumänien", "Frankreich", "Georgien"]
+  },
+  "v04": {
+    "prompt": "Finde den Unterschied: dunkelblauer Ensign, Union Jack in der Ecke und VIER rote Sterne mit weißem Rand. Welches Land?",
+    "clue": "Australiens Flagge nutzt sechs weiße Sterne, inklusive eines riesigen siebenzackigen Commonwealth-Sterns.",
+    "explanation": "Neuseeland führt vier rotzentrierte Sterne für das Kreuz des Südens – keinen großen Commonwealth-Stern unter dem Union Jack.",
+    "options": ["Australien", "Neuseeland", "Vereinigtes Königreich", "Island"]
+  },
+  "v05": {
+    "prompt": "Knigge-Falle! Wo wird es oft als verwirrend oder sogar leicht unhöflich empfunden, in einem Restaurant ein großzügiges Trinkgeld zu hinterlassen?",
+    "clue": "Stecke hier auch niemals Essstäbchen senkrecht aufrecht in eine Reisschüssel.",
+    "explanation": "In Japan ist erstklassige Gastfreundschaft im Preis enthalten – das Servicepersonal läuft dir eventuell hinterher, um 'vergessenes' Geld zurückzugeben.",
+    "options": ["Vereinigte Staaten", "Ägypten", "Japan", "Kanada"]
+  },
+  "v06": {
+    "prompt": "In welchem Land ist es ein schweres Fauxpas, den Kopf eines Fremden zu berühren oder mit den Fußsohlen auf eine Buddha-Statue zu zeigen?",
+    "clue": "Seine geschäftige Hauptstadt liegt am Fluss Chao Phraya und serviert scharfes Tom Yum.",
+    "explanation": "In der thailändischen Kultur ist der Kopf der heiligste Teil des Körpers und die Füße stehen am niedrigsten.",
+    "options": ["Thailand", "Südkorea", "Marokko", "Brasilien"]
+  },
+  "v07": {
+    "prompt": "Welcher Nation gehört die sofort erkennbare Küstenlinie, die wie ein Absatzstiefel aussieht, der eine dreieckige Insel anstößt?",
+    "clue": "Zwei Zwergstaaten – San Marino und Vatikanstadt – liegen vollständig innerhalb ihrer Grenzen.",
+    "explanation": "Italiens Halbinsel ragt ins Mittelmeer hinein, wobei Sizilien direkt vor ihrem Zeh thront.",
+    "options": ["Griechenland", "Chile", "Italien", "Norwegen"]
+  },
+  "v08": {
+    "prompt": "Zwei kräftige Streifen: Rot oben, Weiß unten (breiteres Verhältnis 2:3 als Monacos 4:5). Identifiziere diesen Inselriesen.",
+    "clue": "Überspannt den Äquator zwischen dem Indischen und dem Pazifischen Ozean.",
+    "explanation": "Indonesiens Sang Saka Merah Putih teilt die Farben mit Monaco – nur das breitere Seitenverhältnis verrät es.",
+    "options": ["Polen", "Indonesien", "Schweiz", "Peru"]
+  },
+  "v09": {
+    "prompt": "Prüfe die Radarsilhouette. Tiefe, gezackte Fjorde am westlichen Rand Skandinaviens – wer ist das?",
+    "clue": "Sein Nachbar Schweden liegt glatter im Osten; die Hauptstadt ist Oslo.",
+    "explanation": "Norwegens skulpturierte Küste erstreckt sich über den Polarkreis und bewahrt berühmte Fjorde sowie Polarlichter.",
+    "options": ["Island", "Norwegen", "Kanada", "Chile"]
+  },
+  "v10": {
+    "prompt": "Empfange Visitenkarten oder Getränke immer mit BEIDEN Händen – und schreibe niemals den Namen von jemandem mit roter Tinte. Welche Nation?",
+    "clue": "Seine neonbeleuchtete Hauptstadt Seoul liegt am Fluss Han.",
+    "explanation": "In Südkorea ist rote Tinte traditionell für Listen Verstorbener reserviert, was sie zu einer gefährlichen kulturellen Falle macht.",
+    "options": ["Südkorea", "Indien", "Argentinien", "Portugal"]
+  },
+  "v11": {
+    "prompt": "Abseits von Sushi feiert diese Zeremonie mit lebhaft grünem Pulvertee Achtsamkeit und Harmonie. Welche Nation hat sie perfektioniert?",
+    "clue": "Wird häufig mit dem Zen-Buddhismus und traditionellen Teehäusern assoziiert.",
+    "explanation": "Japanischer Matcha wird akribisch gemahlen und für den zeremoniellen Genuss schaumig geschlagen.",
+    "options": ["China", "Japan", "Vietnam", "Korea"]
+  },
+  "v12": {
+    "prompt": "Während Eiscreme universell ist, ist die dichtere, milchigere Artisan-Version aus Florenz hier absolut authentisch. Nenne das Land.",
+    "clue": "Serviert in Waffeln oder Bechern, mit Fokus auf natürliche Zutaten wie Pistazie und Haselnuss.",
+    "explanation": "Italienisches Gelato unterscheidet sich vom amerikanischen Eis durch einen geringeren Fettgehalt und weniger Luft beim Aufschlagen.",
+    "options": ["Spanien", "Italien", "Frankreich", "Österreich"]
+  },
+  "v13": {
+    "prompt": "Cremige Puddingtörtchen mit Zimt, gebacken in jahrhundertealten Öfen in Belém. Welche Seefahrernation hat sie erschaffen?",
+    "clue": "Die Pastéis de Nata sind ein geliebter Klassiker in Lissaboner Cafés.",
+    "explanation": "Pastel de Nata entstand durch Mönche im Hieronymites-Kloster in Portugal.",
+    "options": ["Spanien", "Portugal", "Italien", "Brasilien"]
+  },
+  "v14": {
+    "prompt": "Papierdünne Blätter aus Filoteig, gefüllt mit Honig und Pistazien, definieren die Süßwaren welches transkontinentalen Zentrums?",
+    "clue": "Wird oft mit starkem türkischem Kaffee serviert.",
+    "explanation": "Baklava ist ein Grundpfeiler der Dessertkultur in der gesamten Türkei und im Libanon.",
+    "options": ["Griechenland", "Iran", "Syrien", "Türkei"]
+  },
+  "v15": {
+    "prompt": "Leidenschaft, Spannung und eine dramatische Umarmung definieren den rhythmischen Tanz, der in den Häfen von Buenos Aires geboren wurde. Welche Nation ist das?",
+    "clue": "Geprägt durch improvisationsreiche Bewegungen und melancholische Akkordeonmelodien.",
+    "explanation": "Tango entstand aus dem Schmelztiegel der Einwanderer in Argentiniens Küstenstädten.",
+    "options": ["Brasilien", "Uruguay", "Chile", "Argentinien"]
+  },
+  "v16": {
+    "prompt": "Fermentiertes Gemüse, seit antiken Zeiten in Tonkrügen gelagert, ist die Seele jeder Mahlzeit in welcher ostasiatischen Nation?",
+    "clue": "Kimchi gibt es in Hunderten von Varianten, weit über Chinakohl hinaus.",
+    "explanation": "Kimchi ist zentral für die koreanische Identität und Ernährungstradition auf der ganzen Halbinsel.",
+    "options": ["China", "Japan", "Südkorea", "Thailand"]
+  },
+  "f01": {
+    "prompt": "Entziffere dieses verschmierten Himalaya-Einreisevisums. Welches Königreich hütet diesen Stempel?",
+    "clue": "Misst Fortschritt mit dem Bruttonationalglück statt reinem BIP.",
+    "explanation": "Bhutans Flughafen PBH bedient das Paro-Tal, tief eingebettet im östlichen Himalaya.",
+    "options": ["Nepal", "Bhutan", "Mongolei", "Indien"]
+  },
+  "f02": {
+    "prompt": "Setze deinen Tracking-Pin direkt auf Tokio, Japan – das bevölkerungsreichste Metropolgebiet der Welt.",
+    "clue": "Östlicher Rand der Insel Honshū, mit Blick auf die Bucht von Tokio zur Pazifikseite.",
+    "explanation": "Tokio verankert die Kantō-Ebene auf Honshū (35,68°N, 139,65°O)."
+  },
+  "f03": {
+    "prompt": "Ein digitales e-Residency-Visum hat den Server der Agentur erreicht. Dekodiere die baltische Nation hinter diesem Eintrag.",
+    "clue": "Seine Hauptstadt Tallinn liegt direkt gegenüber von Helsinki am Finnischen Meerbusen.",
+    "explanation": "Estland war Vorreiter bei der landesweiten e-Residency und Online-Wahl und machte TLL zum digitalen Außenposten Europas.",
+    "options": ["Norwegen", "Island", "Estland", "Georgien"]
+  },
+  "f04": {
+    "prompt": "Setze deinen Pin auf Istanbul, Türkei – genau dort, wo Europa und Asien am Bosporus getrennt werden.",
+    "clue": "Nordwestrand der Türkei, zwischen dem Schwarzen Meer und dem Marmarameer.",
+    "explanation": "Istanbul liegt bei 41,01°N, 28,98°O und verbindet Thrakien und Anatolien."
+  },
+  "f05": {
+    "prompt": "Abgefangene Hafenfreigabe aus dem Golf! Welches Sultanat beaufsichtigt diesen karminroten Hafenstempel?",
+    "clue": "Liegt an der südöstlichen Ecke der Arabischen Halbinsel neben der Straße von Hormus.",
+    "explanation": "Omans Exklave Mussandam und die Hauptstadt Maskat kontrollieren wichtige Schifffahrtswege im Arabischen Meer.",
+    "options": ["Marokko", "Ägypten", "Oman", "Kenia"]
+  },
+  "f06": {
+    "prompt": "Markiere Kairo, Ägypten – kurz südlich des fächerförmigen Nildeltas.",
+    "clue": "Folge der Mittelmeerküste Nordafrikas nach Osten Richtung Sinai.",
+    "explanation": "Kairo ruht an der Spitze des Nildeltas (30,04°N, 31,24°O)."
+  },
+  "f07": {
+    "prompt": "Dekodiere diesen Kaukasus-Grenzstempel, der in einer Amphore aus Ton gefunden wurde.",
+    "clue": "Eingeklemmt zwischen dem Schwarzen Meer und dem Kaspischen Korridor, Heimat von Tiflis.",
+    "explanation": "Georgiens Weinbau in Qvevri-Tongefäßen reicht etwa 8.000 Jahre zurück.",
+    "options": ["Georgien", "Griechenland", "Rumänien", "Türkei"]
+  },
+  "f08": {
+    "prompt": "Setze deinen Tracking-Pin auf Rio de Janeiro an Brasiliens weiter Atlantikkurve.",
+    "clue": "Südostküste Brasiliens, weit südlich der Mündung des Amazonas.",
+    "explanation": "Rio de Janeiro liegt eingebettet an der Guanabara-Bucht (-22,91°S, -43,17°W)."
+  },
+  "f09": {
+    "prompt": "Radar fixiert auf eine kompakte südamerikanische Republik zwischen Brasilien und Argentinien. Nenne sie.",
+    "clue": "Hauptstadt Montevideo blickt auf das weite Ästuar des Río de la Plata.",
+    "explanation": "Uruguay ist die zweitkleinste souveräne Nation Südamerikas und Gastgeber der ersten Weltmeisterschaft 1930.",
+    "options": ["Chile", "Uruguay", "Portugal", "Peru"]
+  },
+  "f10": {
+    "prompt": "Nur eine Flagge auf der Erde weigert sich, rechteckig zu sein – zwei übereinandergestapelte karminrote Dreiecke mit blauem Rand. Nenne sie.",
+    "clue": "Beinhaltet den Mount Everest an seiner nördlichen Grenze.",
+    "explanation": "Nepals Doppelbanner repräsentiert den Himalaya und zwei historische Herrschaftslinien.",
+    "options": ["Bhutan", "Nepal", "Indien", "Thailand"]
+  },
+  "f11": {
+    "prompt": "Tief im Gizeh-Plateau bleiben drei kolossale Bauwerke die einzigen Überlebenden der sieben Weltwunder der Antike. Welche Nation beschützt sie?",
+    "clue": "Liegt in Nordostafrika, regiert von den Strömungen des Nils.",
+    "explanation": "Die Großen Pyramiden von Gizeh sind monumentale Errungenschaften ägyptischer Ingenieurskunst.",
+    "options": ["Sudan", "Jordanien", "Ägypten", "Libyen"]
+  },
+  "f12": {
+    "prompt": "Auf dem felsigen Vorsprung der Akropolis blickt ein Tempel für Athene über Athen. Welche Wiege der Demokratie ist dies?",
+    "clue": "Ein Balkanterritorium definiert durch ägäische Küsten und olympischen Geist.",
+    "explanation": "Das Parthenon ist die Krönung der klassischen griechischen Architektur.",
+    "options": ["Italien", "Griechenland", "Zypern", "Türkei"]
+  },
+  "f13": {
+    "prompt": "Gletscherkaskaden haben sich tief in die Granitküsten gegraben und steilwandige Buchten geschaffen, die in türkisfarbenes Wasser stürzen. Welches nordische Reich?",
+    "clue": "Seine zerklüftete Küstenlinie ist viel länger, als eine gerade Linie vermuten lässt.",
+    "explanation": "Norwegens Fjorde sind geologische Wunder, die von prähistorischen Gletschern geformt wurden.",
+    "options": ["Dänemark", "Finnland", "Island", "Norwegen"]
+  },
+  "f14": {
+    "prompt": "Himmlische Vorhänge aus Smaragd und Violett wogen über einem Himmel, der von Vulkankratern und dampfenden Geysiren beleuchtet wird. Welche Inselnation?",
+    "clue": "Bekannt als das Land aus Feuer und Eis.",
+    "explanation": "Islands Kombination aus Aurora Borealis und vulkanischer Aktivität schafft eine surreale Landschaft.",
+    "options": ["Grönland", "Färöer", "Island", "Norwegen"]
+  },
+  "f15": {
+    "prompt": "Tausende von Gnus donnern über goldene Savannen in einer saisonalen Pilgerfahrt, beobachtet von den Höhen der Serengeti-Gipfel. Welche Nation?",
+    "clue": "Liegt in Ostafrika, berühmt für seine gewaltigen Wildreservate.",
+    "explanation": "Die Masai Mara in Kenia beherbergt jährlich die epische große Migration.",
+    "options": ["Tansania", "Uganda", "Äthiopien", "Kenia"]
+  },
+  "f16": {
+    "prompt": "Windgepeitschte Kiesebenen und singender Sand erstrecken sich über das Innere welchen pferdereitenden Nomadenreiches?",
+    "clue": "Situiert zwischen den Giganten Russland und China.",
+    "explanation": "Die Gobi-Wüste dominiert die südlichen Ausläufer der Mongolei.",
+    "options": ["Kasachstan", "Usbekistan", "Mongolei", "Kirgisistan"]
+  },
+  "m01": {
+    "prompt": "KRYPTISCHE REGEL: 'Spüle niemals laut die Toilette in einer Wohnung oder mähe sonntags deinen Rasen – dein Nachbar könnte dich melden.' Wo?",
+    "clue": "Alpine Ordnung wird ernst genommen – strenge Ruhezeiten bestimmen das Land.",
+    "explanation": "Die Schweiz setzt eine legendäre Sonntagsruhe (Ruhezeit) in den Wohnkantonen durch.",
+    "options": ["Norwegen", "Schweiz", "Estland", "Island"]
+  },
+  "m02": {
+    "prompt": "ROTIERTES RADAR! Diese rasend dünne Silhouette wurde um 115° von Nord gedreht. Identifiziere sie, bevor die Zeit abläuft!",
+    "clue": "Weltweit längstes Nord-Süd-Band, eingequetscht zwischen den Anden und dem Pazifik.",
+    "explanation": "Chile erstreckt sich über 4.270 km – von der Atacama-Wüste bis zum eisigen Feuerland.",
+    "options": ["Norwegen", "Peru", "Chile", "Japan"]
+  },
+  "m03": {
+    "prompt": "HOHEINSATZ-DROP: Markiere Cusco / Machu Picchu tief in den südlichen peruanischen Anden.",
+    "clue": "Südzentrales Peru, im Landesinneren von der Pazifikküste entfernt und westlich von Bolivien.",
+    "explanation": "Machu Picchu thront über dem Heiligen Tal nahe Cusco (-13,16°S, -72,55°W)."
+  },
+  "m04": {
+    "prompt": "STRASSENHINWEIS: 'Fahrer prüfen eine offizielle App vor dem Dating, um sicherzustellen, dass sie nicht verwandt sind – und Häuser werden durch Lavarohre beheizt.'",
+    "clue": "Subarktische Insel, die zwei sich trennenden tektonischen Platten überbrückt.",
+    "explanation": "Island verlässt sich stark auf geothermische Fernwärme und hat eine kleine, eng vernetzte Bevölkerung.",
+    "options": ["Norwegen", "Island", "Kanada", "Estland"]
+  },
+  "m05": {
+    "prompt": "ROTIERTES RADAR! Um 140° gedreht – dieses Rechteck am westlichen Atlantik exportiert die Hälfte des weltweiten Naturkorks.",
+    "clue": "Teilt sich die Iberische Halbinsel exklusiv mit Spanien.",
+    "explanation": "Portugal besetzt den sonnigen westlichen Rand Iberiens, verankert durch Lissabon und Porto.",
+    "options": ["Portugal", "Uruguay", "Irland", "Oman"]
+  },
+  "m06": {
+    "prompt": "GEHEIMER STEMPEL: Dekodiere diesen Steppen-Eintrag, wo Pferde die Menschen in riesigen ungezäunten Ebenen zahlenmäßig übertreffen.",
+    "clue": "Binnenstaat zwischen Russland und China; die Hauptstadt hat im Januar durchschnittlich -20°C.",
+    "explanation": "Ulaanbaatar in der Mongolei ist die kälteste nationale Hauptstadt der Erde und Tor zur Gobi-Wüste.",
+    "options": ["Bhutan", "Mongolei", "Tschad", "Nepal"]
+  },
+  "m07": {
+    "prompt": "PRÄZISIONS-DROP: Markiere Nairobi, Kenia – die Safari-Hauptstadt direkt am Äquator.",
+    "clue": "Ostafrika, im Landesinneren von der indischen Küste entfernt und südlich von Äthiopien.",
+    "explanation": "Nairobi liegt in den grünen Highlands Kenias knapp südlich des Äquators (-1,29°S, 36,82°O)."
+  },
+  "m08": {
+    "prompt": "KRYPTISCHE REGEL: 'Gieß niemals Mate-Tee mit halbherzigem Rühren – gib die Bombilla direkt zurück, ohne Danke zu sagen, bis du fertig bist.'",
+    "clue": "Ein 'Gracias' signalisiert in Buenos Aires, dass man keinen weiteren Nachfülltee möchte.",
+    "explanation": "Im argentinischen Yerba-Mate-Ritual beendet ein 'Gracias' deine Runde im Kreis.",
+    "options": ["Brasilien", "Argentinien", "Portugal", "Marokko"]
+  },
+  "m09": {
+    "prompt": "ROTIERTES RADAR! Um 200° gedreht – welches nordafrikanische Königreich liegt nur 14 km über die Straße getrennt von Europa?",
+    "clue": "Atlantikbrandung an einer Seite, Sahara-Dünen hinter dem Atlasgebirge.",
+    "explanation": "Marokko bewacht die Straße von Gibraltar gegenüber von Südspanien.",
+    "options": ["Ägypten", "Marokko", "Kenia", "Oman"]
+  },
+  "m10": {
+    "prompt": "ENDBOSS-FALLE: Dunkleres Indigoblau am Mast trennt diese zentralafrikanische Nation von Rumänien. Nenne sie!",
+    "clue": "Binnenstaat im Herzen der Sahelzone, benannt nach einem schrumpfenden historischen See.",
+    "explanation": "Die Indigo-Gelb-Rote Trikolore des Tschad löste 2004 einen berühmten Streit bei der UN wegen der Ähnlichkeit mit Rumänien aus.",
+    "options": ["Rumänien", "Tschad", "Elfenbeinküste", "Georgien"]
+  },
+  "m11": {
+    "prompt": "Verborgen zwischen Andenwolken steht eine Zitadelle aus Trockenmauerwerk als verlassenes Meisterwerk des Inka-Reiches. Welche Nation?",
+    "clue": "Liegt im Hochland Amerikas im Südwesten.",
+    "explanation": "Machu Picchu bleibt die berühmteste archäologische Stätte Perus.",
+    "options": ["Bolivien", "Chile", "Peru", "Ecuador"]
+  },
+  "m12": {
+    "prompt": "Von den Ufern des Ganges bis zu den Ashrams von Rishikesh begann hier die Praxis, Geist und Körper zu vereinen. Welche Nation?",
+    "clue": "Die Geburtsstätte der vedischen Philosophie und spirituellen Erleuchtung.",
+    "explanation": "Yoga entstand im alten Indien als ganzheitliche körperliche und geistige Disziplin.",
+    "options": ["Nepal", "Thailand", "Indien", "Kambodscha"]
+  },
+  "m13": {
+    "prompt": "An einer 3.000 Meter hohen Felswand begrüßt das Kloster 'Tigers Nest' Pilger, die in das Drachenkönigreich eintreten. Nenne das Land.",
+    "clue": "Hoch im östlichen Himalaya, berühmt dafür, Modernisierung zu vermeiden.",
+    "explanation": "Paro Taktsang ist eine heilige buddhistische Stätte in Bhutan.",
+    "options": ["Nepal", "Bhutan", "Tibetische Region", "Myanmar"]
+  },
+  "m14": {
+    "prompt": "Unterirdisch in Qvevri-Gefäßen wird Wein hier seit über 8.000 Jahren fermentiert. Welches kaukasisches Juwel ist dies?",
+    "clue": "Nahe dem Schwarzen Meer, eine Mischung aus europäischen und asiatischen Traditionen.",
+    "explanation": "Georgien gilt weithin als die Geburtsstätte des Weinbaus.",
+    "options": ["Armenien", "Aserbaidschan", "Georgien", "Russland"]
+  },
+  "m15": {
+    "prompt": "Antike Karawanen transportierten aromatische Harze von Dhofar an die Höfe von Rom und Persien. Welches moderne Sultanat bewahrt diesen Weg?",
+    "clue": "Kontrolliert den strategischen Eingang zum Persischen Golf.",
+    "explanation": "Oman ist historisch bekannt für die Produktion hochwertigsten Weihrauchs.",
+    "options": ["VAE", "Saudi-Arabien", "Katar", "Oman"]
+  },
+  "m16": {
+    "prompt": "Zwischen den Anden und dem Meer liegt der trockenste nicht-polare Ort der Erde, wo Astronomen durch perfekt klare Himmel blicken. Welche Nation?",
+    "clue": "Extrem schmale Geografie, die sich vertikal über Südamerika erstreckt.",
+    "explanation": "Die Atacama-Wüste in Chile ist praktisch regenfrei, was sie ideal für Teleskope macht.",
+    "options": ["Peru", "Bolivien", "Argentinien", "Chile"]
+  }
+}
